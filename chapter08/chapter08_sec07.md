@@ -370,16 +370,13 @@ denn $|1+3\mathrm{i}|>1$.
 
 $$r=\left|z_3\right|=\sqrt{\left(\frac{1}{2}\right)^{2}+\left(-\frac{\sqrt{3}}{2}\right)^{2}}=\sqrt{\frac{1}{4}+\frac{3}{4}}=1.$$
 
-$z_3$ liegt also auf dem Einheitskreis. Wegen $x=\frac{1}{2}>0$ und $y=-\frac{\sqrt{3}}{2}<0$ liegt $z_3$ im 4. Quadranten. Dort ist $\varphi=\arctan\left(\frac{y}{x}\right)+2\pi$:
+$z_3$ liegt also auf dem Einheitskreis. Für Punkte auf dem Einheitskreis ist der Realteil der Cosinus und der Imaginärteil der Sinus des Winkels:
 
-$$
-\begin{aligned}
-\varphi&=\arctan\left(\frac{-\frac{\sqrt{3}}{2}}{\frac{1}{2}}\right)+2\pi=\arctan\left(-\sqrt{3}\right)+2\pi \\
-&=-\frac{\pi}{3}+2\pi=\frac{5\pi}{3}
-\end{aligned}
-$$
+$$\cos(\varphi)=x=\frac{1}{2}\qquad\text{und}\qquad\sin(\varphi)=y=-\frac{\sqrt{3}}{2}.$$
 
-Probe mit dem Hinweis: $\cos\left(\frac{5\pi}{3}\right)=\cos\left(-\frac{\pi}{3}\right)=\frac{1}{2}=x$. ✓
+Nach dem Hinweis ist $\cos\left(\frac{\pi}{3}\right)=\frac{1}{2}$. Der Winkel $\frac{\pi}{3}$ gehört aber zu einem Punkt im 1. Quadranten. Wegen $x>0$ und $y<0$ liegt $z_3$ dagegen im 4. Quadranten. Er ist das Spiegelbild dieses Punktes an der reellen Achse. Den Winkel erhält man deshalb, indem man $\frac{\pi}{3}$ von einer vollen Umdrehung abzieht:
+
+$$\varphi=2\pi-\frac{\pi}{3}=\frac{5\pi}{3}$$
 
 Also ist
 
