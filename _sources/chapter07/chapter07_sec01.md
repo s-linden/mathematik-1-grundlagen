@@ -23,13 +23,16 @@ Bevor wir Determinanten ausrechnen, überlegen wir, was sie geometrisch bedeuten
 Dazu greifen wir auf das Spatprodukt aus Abschnitt 4.6 zurück.
 
 Die drei Spalten einer $(3\times 3)$-Matrix können wir als drei Vektoren
-$\vec{a}$, $\vec{b}$ und $\vec{c}$ im $\mathbb{R}^3$ auffassen. Diese drei
-Vektoren spannen einen Spat auf ({numref}`Abb. %s <spat>`). Sein orientiertes
-Volumen ist das Spatprodukt $\left(\vec{a}\times\vec{b}\right)\cdot\vec{c}$.
-Genau diese Zahl ist die Determinante der Matrix mit den Spalten $\vec{a}$,
-$\vec{b}$ und $\vec{c}$:
+$\vec{a}$, $\vec{b}$ und $\vec{c}$ im $\mathbb{R}^3$ auffassen:
 
-$$\det\left(\vec{a}\;\;\vec{b}\;\;\vec{c}\right) = \left(\vec{a}\times\vec{b}\right)\cdot\vec{c}.$$
+$$\mathbf{A} = \Bigg(\underbrace{\begin{matrix} a_{11} \\ a_{21} \\ a_{31} \end{matrix}}_{\vec{a}}\quad\underbrace{\begin{matrix} a_{12} \\ a_{22} \\ a_{32} \end{matrix}}_{\vec{b}}\quad\underbrace{\begin{matrix} a_{13} \\ a_{23} \\ a_{33} \end{matrix}}_{\vec{c}}\Bigg).$$
+
+Diese drei Vektoren spannen einen Spat auf ({numref}`Abb. %s <spat>`). Sein
+orientiertes Volumen ist das Spatprodukt
+$\left(\vec{a}\times\vec{b}\right)\cdot\vec{c}$. Genau diese Zahl ist die
+Determinante von $\mathbf{A}$:
+
+$$\det(\mathbf{A}) = \left(\vec{a}\times\vec{b}\right)\cdot\vec{c}.$$
 
 Die Determinante einer $(3\times 3)$-Matrix ist also das orientierte Volumen
 des Spats, den ihre Spalten aufspannen.
