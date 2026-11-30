@@ -2,6 +2,42 @@
 
 ```{admonition} Übung 7.1
 :class: miniexercise
+Berechnen Sie die Determinanten der folgenden Matrizen:
+
+a) $\displaystyle\mathbf{A}=\begin{pmatrix} 4 & 2 & 1 \\ -2 & 1 & 0 \\ 1 & 0 & 5 \end{pmatrix}$
+
+b) $\displaystyle\mathbf{B}=\begin{pmatrix} -1 & 3 & 1 \\ 1 & 1 & 1 \\ -2 & 18 & 8 \end{pmatrix}$
+```
+
+````{admonition} Lösung
+:class: miniexercise, toggle
+
+a) $\det(\mathbf{A})=39$
+
+b) $\det(\mathbf{B})=0$
+
+```{dropdown} Lösungsweg
+a)
+
+Entwicklung nach 3. Zeile:
+
+$$\det(\mathbf{A})=1\cdot(+1)\begin{vmatrix} 2 & 1 \\ 1 & 0 \end{vmatrix}+5\cdot(+1)\begin{vmatrix} 4 & 2 \\ -2 & 1 \end{vmatrix}=1\left( 2\cdot0-1\cdot1 \right)+5\left( 4\cdot1-(-2)\cdot2 \right)=-1+20+20=39$$
+
+b)
+
+Zum Beispiel Entwicklung nach der 1. Spalte:
+
+$$
+\begin{aligned}
+\det(\mathbf{B})&=(-1)\cdot(+1)\cdot\begin{vmatrix} 1 & 1 \\ 18 & 8 \end{vmatrix}+(1)\cdot(-1)\begin{vmatrix} 3 & 1 \\ 18 & 8 \end{vmatrix}+(-2)\cdot(+1)\cdot\begin{vmatrix} 3 & 1 \\ 1 & 1 \end{vmatrix} \\
+&=-(1\cdot8-18\cdot1)-(3\cdot8-18\cdot1)-2(3\cdot1-1\cdot1)=10-6-4=0
+\end{aligned}
+$$
+```
+````
+
+```{admonition} Übung 7.2
+:class: miniexercise
 Berechnen Sie, wenn möglich, die inverse Matrix zu folgenden Matrizen:
 
 a) $\mathbf{A}=\begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}$
@@ -35,94 +71,46 @@ $\det(\mathbf{C})=3\cdot(-1)-(-1\cdot3)={\color{red} 0}\ \Rightarrow\ \mathbf{C}
 ```
 ````
 
-```{admonition} Übung 7.2
-:class: miniexercise
-Berechnen Sie die Determinante der Matrix
-
-$$\mathbf{A}=\begin{pmatrix} 4 & 2 & 1 \\ -2 & 1 & 0 \\ 1 & 0 & 5 \end{pmatrix}$$
-```
-
-````{admonition} Lösung
-:class: miniexercise, toggle
-
-$$\det(\mathbf{A})=39$$
-
-```{dropdown} Lösungsweg
-Entwicklung nach 3. Zeile:
-
-$$\det(\mathbf{A})=1\cdot(+1)\begin{vmatrix} 2 & 1 \\ 1 & 0 \end{vmatrix}+5\cdot(+1)\begin{vmatrix} 4 & 2 \\ -2 & 1 \end{vmatrix}=1\left( 2\cdot0-1\cdot1 \right)+5\left( 4\cdot1-(-2)\cdot2 \right)=-1+20+20=39$$
-```
-````
-
 ```{admonition} Übung 7.3
 :class: miniexercise
-Berechnen Sie die Determinanten der folgenden Matrizen:
+Ein Vektor $\vec{a}$ wurde aus Versehen mit der Rotationsmatrix
 
-a) $\displaystyle \begin{pmatrix} -1 & 3 & 1 \\ 1 & 1 & 1 \\ -2 & 18 & 8 \end{pmatrix}$
+$$\mathbf{R}=\begin{pmatrix} \cos\varphi & -\sin\varphi & 0 \\ \sin\varphi & \cos\varphi & 0 \\ 0 & 0 & 1 \end{pmatrix}$$
 
-b) $\displaystyle \begin{pmatrix} 2 & 5 & 18 & -1 \\ 4 & -3 & 5 & 6 \\ -6 & 3 & -9 & 3 \\ 0 & 2 & 5 & 0 \end{pmatrix}$
+um den Winkel $\varphi=30^\circ$ um die $3$-Achse gedreht. Er hat nun die Komponenten
 
-c) $\displaystyle \begin{pmatrix} 0 & 1 & 0 & 0 & 0 \\ 1 & 0 & 1 & 0 & 0 \\ 0 & 1 & 0 & 1 & 0 \\ 0 & 0 & 1 & 0 & 1 \\ 0 & 0 & 0 & 1 & 0 \end{pmatrix}$
+$$\vec{a}_\mathrm{rot}=\begin{pmatrix} \sqrt{3} \\ 1 \\ 1 \end{pmatrix}.$$
+
+a) Geben Sie die Matrix an, mit der der Vektor zurückgedreht wird.
+
+b) Drehen Sie ihn zurück und geben Sie die Komponenten des ursprünglichen Vektors $\vec{a}$ an.
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $0$
+a) $\displaystyle\mathbf{R}^{-1}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}$
 
-b) $0$
-
-c) $0$
+b) $\displaystyle\vec{a}=\begin{pmatrix} 2 \\ 0 \\ 1 \end{pmatrix}$
 
 ```{dropdown} Lösungsweg
 a)
 
-Zum Beispiel Entwicklung nach der 1. Spalte:
+Zurückdrehen heißt, um den Winkel $-\varphi=-30^\circ$ um die $3$-Achse zu drehen. Wir setzen also $-\varphi$ in die Rotationsmatrix ein und nutzen $\cos(-\varphi)=\cos\varphi$ und $\sin(-\varphi)=-\sin\varphi$:
 
-$$
-\begin{aligned}
-\begin{vmatrix} -1 & 3 & 1 \\ 1 & 1 & 1 \\ -2 & 18 & 8 \end{vmatrix}&=(-1)\cdot(+1)\cdot\begin{vmatrix} 1 & 1 \\ 18 & 8 \end{vmatrix}+(1)\cdot(-1)\begin{vmatrix} 3 & 1 \\ 18 & 8 \end{vmatrix}+(-2)\cdot(+1)\cdot\begin{vmatrix} 3 & 1 \\ 1 & 1 \end{vmatrix} \\
-&=-(1\cdot8-18\cdot1)-(3\cdot8-18\cdot1)-2(3\cdot1-1\cdot1)=10-6-4=0
-\end{aligned}
-$$
+$$\mathbf{R}^{-1}=\begin{pmatrix} \cos(-\varphi) & -\sin(-\varphi) & 0 \\ \sin(-\varphi) & \cos(-\varphi) & 0 \\ 0 & 0 & 1 \end{pmatrix}=\begin{pmatrix} \cos\varphi & \sin\varphi & 0 \\ -\sin\varphi & \cos\varphi & 0 \\ 0 & 0 & 1 \end{pmatrix}.$$
+
+Mit $\cos 30^\circ=\frac{\sqrt{3}}{2}$ und $\sin 30^\circ=\frac{1}{2}$ erhalten wir
+
+$$\mathbf{R}^{-1}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}.$$
 
 b)
 
-Entwicklung nach 4. Zeile
-
-$$
-\begin{aligned}
-\begin{vmatrix} 2 & 5 & 18 & -1 \\ 4 & -3 & 5 & 6 \\ -6 & 3 & -9 & 3 \\ 0 & 2 & 5 & 0 \end{vmatrix}&=2\begin{vmatrix} 2 & 18 & -1 \\ 4 & 5 & 6 \\ -6 & -9 & 3 \end{vmatrix}-5\begin{vmatrix} 2 & 5 & -1 \\ 4 & -3 & 6 \\ -6 & 3 & 3 \end{vmatrix} \\
-\begin{vmatrix} 2 & 18 & -1 \\ 4 & 5 & 6 \\ -6 & -9 & 3 \end{vmatrix}&=2\cdot5\cdot3+18\cdot6\cdot(-6)+(-1)\cdot4\cdot(-9)-[(-6)\cdot5\cdot(-1)+(-9)\cdot6\cdot2+3\cdot4\cdot18]=-720 \\
-\begin{vmatrix} 2 & 5 & -1 \\ 4 & -3 & 6 \\ -6 & 3 & 3 \end{vmatrix}&=2\cdot(-3)\cdot3+5\cdot6\cdot(-6)+(-1)\cdot4\cdot3-[(-6)\cdot(-3)\cdot(-1)+3\cdot6\cdot2+3\cdot4\cdot5]=-288 \\
-&\Rightarrow\,\begin{vmatrix} 2 & 5 & 18 & -1 \\ 4 & -3 & 5 & 6 \\ -6 & 3 & -9 & 3 \\ 0 & 2 & 5 & 0 \end{vmatrix}=2\cdot(-720)-5\cdot(-288)=0
-\end{aligned}
-$$
-
-c)
-
-$$\begin{vmatrix} {\color{red} 0} & 1 & 0 & 0 & 0 \\ {\color{red} 1} & {\color{red} 0} & {\color{red} 1} & {\color{red} 0} & {\color{red} 0} \\ {\color{red} 0} & 1 & 0 & 1 & 0 \\ {\color{red} 0} & 0 & 1 & 0 & 1 \\ {\color{red} 0} & 0 & 0 & 1 & 0 \end{vmatrix}=-1\begin{vmatrix} {\color{green} 1} & {\color{green} 0} & {\color{green} 0} & {\color{green} 0} \\ {\color{green} 1} & 0 & 1 & 0 \\ {\color{green} 0} & 1 & 0 & 1 \\ {\color{green} 0} & 0 & 1 & 0 \end{vmatrix}=-1\cdot1\begin{vmatrix} {\color{blue} 0} & {\color{blue} 1} & {\color{blue} 0} \\ 1 & {\color{blue} 0} & 1 \\ 0 & {\color{blue} 1} & 0 \end{vmatrix}=(-1)\cdot1\cdot(-1)\begin{vmatrix} 1 & 1 \\ 0 & 0 \end{vmatrix}=(-1)\cdot1\cdot(-1)\cdot0=0$$
+$$\vec{a}=\mathbf{R}^{-1}\cdot\vec{a}_\mathrm{rot}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}\cdot\begin{pmatrix} \sqrt{3} \\ 1 \\ 1 \end{pmatrix}=\begin{pmatrix} \frac{\sqrt{3}}{2}\cdot\sqrt{3}+\frac{1}{2}\cdot 1+0\cdot 1 \\ -\frac{1}{2}\cdot\sqrt{3}+\frac{\sqrt{3}}{2}\cdot 1+0\cdot 1 \\ 0\cdot\sqrt{3}+0\cdot 1+1\cdot 1 \end{pmatrix}=\begin{pmatrix} \frac{3}{2}+\frac{1}{2} \\ 0 \\ 1 \end{pmatrix}=\begin{pmatrix} 2 \\ 0 \\ 1 \end{pmatrix}$$
 ```
 ````
 
 ```{admonition} Übung 7.4
-:class: miniexercise
-Berechnen Sie die inverse Matrix für die folgende $(3\times3)$-Matrix:
-
-$$\mathbf{A}=\begin{pmatrix} -1 & 2 & 1 \\ 0 & 1 & -2 \\ 1 & 4 & -1 \end{pmatrix}$$
-```
-
-````{admonition} Lösung
-:class: miniexercise, toggle
-
-$$\mathbf{A}^{-1}=\frac{1}{12}\begin{pmatrix} -7 & -6 & 5 \\ 2 & 0 & 2 \\ 1 & -6 & 1 \end{pmatrix}$$
-
-```{dropdown} Lösungsweg
-$$\mathbf{A}^{-1}=\frac{1}{12}\begin{pmatrix} -7 & -6 & 5 \\ 2 & 0 & 2 \\ 1 & -6 & 1 \end{pmatrix}$$
-```
-````
-
-```{admonition} Übung 7.5
 :class: miniexercise
 Bestimmen Sie die Eigenwerte und Eigenvektoren für folgende Matrizen:
 
@@ -130,7 +118,7 @@ a) $\mathbf{A}=\begin{pmatrix} 1 & 2 \\ 2 & -2 \end{pmatrix}$
 
 b) $\mathbf{B}=\begin{pmatrix} -3 & -3 & -3 \\ -3 & 1 & -1 \\ -3 & -1 & 1 \end{pmatrix}$
 
-Hinweis: Nutzen Sie Computer-Unterstützung, um die kubische Gleichung in 7.5 b) zu lösen.
+Hinweis: Nutzen Sie Computer-Unterstützung, um die kubische Gleichung in 7.4 b) zu lösen.
 ```
 
 ````{admonition} Lösung
@@ -268,7 +256,7 @@ Ein EV zu ${\lambda}_{3}$ ist damit $\vec{v}_{3}=\begin{pmatrix} -1 \\ 1 \\ 1 \e
 ```
 ````
 
-```{admonition} Übung 7.6
+```{admonition} Übung 7.5
 :class: miniexercise, vernetzend
 Gegeben seien die Matrix
 
