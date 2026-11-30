@@ -1,6 +1,6 @@
 # Mathematik 1: Grundlagen
 
-Sebastian Linden
+Dr. Sebastian Linden
 
 **Zu diesem Skript &middot;** Dies ist das Vorlesungsskript zur Veranstaltung „Mathematik 1: Grundlagen“ für Studierende im Studiengang Mechatronik. Nach einer Wiederholung von Schulstoff behandeln wir in diesem Semester die vier großen Themenblöcke Vektoren, Matrizen, komplexe Zahlen und Analysis. Der Stoff ist hier unterteilt in 12 Kapitel. Jedes Kapitel entspricht einer Vorlesung von 6 SWS mit einer Übung von 2 SWS.
 

@@ -193,7 +193,7 @@ $$
 :class: miniexercise
 Gehen Sie auf die Seite
 https://o-mathe.de/analytische-geometrie/skalarprodukt/skalarprodukt/untersuchungen/lernstrecke
-und machen Sie Aufgabe 1.
+und lösen Sie dort die Aufgabe 1.
 ```
 
 Aus dieser Beziehung können einige Schlussfolgerungen gezogen werden, die wir
