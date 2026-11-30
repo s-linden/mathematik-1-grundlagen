@@ -311,9 +311,9 @@ $$z_3=\frac{1}{2}-\frac{\sqrt{3}}{2}\,\mathrm{i}.$$
 
 (i) Geben Sie $z_3$ in Exponentialform $r\,\mathrm{e}^{\mathrm{i}\varphi}$ mit $\varphi\in[0,2\pi)$ an.
 
-(ii) Berechnen Sie ${z_3}^{4}$ und geben Sie das Ergebnis in Normalform an.
+(ii) Berechnen Sie ${z_3}^{3}$.
 
-Hinweis: Es ist $\cos\left(\frac{\pi}{3}\right)=\frac{1}{2}$, $\cos\left(\frac{2\pi}{3}\right)=-\frac{1}{2}$ und $\sin\left(\frac{2\pi}{3}\right)=\frac{\sqrt{3}}{2}$.
+Hinweis: Es ist $\cos\left(\frac{\pi}{3}\right)=\frac{1}{2}$.
 ```
 
 `````{admonition} Lösung
@@ -327,7 +327,7 @@ a) (i) $z_1=2+\mathrm{i}$, $z_2=5+5\mathrm{i}$
 
 b) (i) $z_3=\mathrm{e}^{\mathrm{i}\frac{5\pi}{3}}$
 
-(ii) ${z_3}^{4}=-\dfrac{1}{2}+\dfrac{\sqrt{3}}{2}\,\mathrm{i}$
+(ii) ${z_3}^{3}=-1$
 
 ````{dropdown} Lösungsweg a)
 (i) Einen Bruch bringt man in Normalform, indem man mit dem konjugiert Komplexen des Nenners erweitert. Für $z_1$ wird also mit $1-\mathrm{i}$ erweitert:
@@ -387,10 +387,10 @@ $$z_3=\mathrm{e}^{\mathrm{i}\frac{5\pi}{3}}.$$
 
 (ii) In der Exponentialform wird potenziert, indem man den Betrag potenziert und den Winkel mit dem Exponenten multipliziert: $\left(r\,\mathrm{e}^{\mathrm{i}\varphi}\right)^{n}=r^{n}\,\mathrm{e}^{\mathrm{i}n\varphi}$. Hier ist
 
-$${z_3}^{4}=1^{4}\cdot\mathrm{e}^{\mathrm{i}\cdot4\cdot\frac{5\pi}{3}}=\mathrm{e}^{\mathrm{i}\frac{20\pi}{3}}.$$
+$${z_3}^{3}=1^{3}\cdot\mathrm{e}^{\mathrm{i}\cdot3\cdot\frac{5\pi}{3}}=\mathrm{e}^{\mathrm{i}\,5\pi}.$$
 
-Da sich der Winkel nach jeder vollen Umdrehung $2\pi$ wiederholt, ziehen wir Vielfache von $2\pi$ ab. Wegen $\frac{20\pi}{3}=6\pi+\frac{2\pi}{3}$ ist mit den Werten aus dem Hinweis
+Da sich der Winkel nach jeder vollen Umdrehung $2\pi$ wiederholt, ziehen wir Vielfache von $2\pi$ ab. Wegen $5\pi=4\pi+\pi$ ist
 
-$${z_3}^{4}=\mathrm{e}^{\mathrm{i}\frac{2\pi}{3}}=\cos\left(\frac{2\pi}{3}\right)+\mathrm{i}\sin\left(\frac{2\pi}{3}\right)=-\frac{1}{2}+\frac{\sqrt{3}}{2}\,\mathrm{i}.$$
+$${z_3}^{3}=\mathrm{e}^{\mathrm{i}\pi}=\cos\left(\pi\right)+\mathrm{i}\sin\left(\pi\right)=-1+\mathrm{i}\cdot0=-1.$$
 ````
 `````
