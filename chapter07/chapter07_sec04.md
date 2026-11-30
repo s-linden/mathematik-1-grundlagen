@@ -1,4 +1,4 @@
-# 7.4 Lineare Gleichungssysteme mit Matrizenrechnung lösen
+# 7.4 Lineare Gleichungssysteme mit Matrizenrechnung lösen\*
 
 Die Lösung linearer Gleichungssysteme haben wir im 5. Part kennengelernt als es
 darum ging, Schnitte von Geraden und Ebenen zu bestimmen. Da wir
