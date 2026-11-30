@@ -2,7 +2,7 @@
 # Learn more at https://jupyterbook.org/customize/config.html
 
 title: "Mathematik 1: Grundlagen"
-author: Sebastian Linden
+author: Dr. Sebastian Linden
 copyright: "2026. Dieses Skript steht unter der CC BY-NC-SA 4.0-Lizenz"
 logo: images/logo-sl.png
 
@@ -31,6 +31,7 @@ sphinx:
     nummerierung: _ext/   # Abbildungen, Tabellen und Formeln kapitelweise nummerieren (Abb. 2.1, Tab. 6.1, (7.3))
   config:
     html_static_path: ["_static"]
+    templates_path: ["_templates"]   # eigene Fußzeile (author.html: Name mit ORCID-Link)
     togglebutton_hint: ""       # kein "Click to show" an den Lösungen
     numfig_format:              # Bildunterschriften "Abb. 1:" statt "Fig. 1"
       figure: "Abb. %s:"
