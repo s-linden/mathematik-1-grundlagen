@@ -9,20 +9,68 @@ Anwendungen hat, die sogenannte Determinante.
 
 ```{admonition} Lernziele
 :class: goals
+* Sie wissen, dass die Determinante das **orientierte Volumen** bzw. den
+  **orientierten Flächeninhalt** angibt, den die Spalten der Matrix aufspannen.
 * Sie können die **Determinante** einer $(2\times 2)$-Matrix berechnen.
 * Sie können die Determinante einer $(3\times 3)$-Matrix mit der **Regel von Sarrus** berechnen.
 * Sie können die Determinante einer $(n\times n)$-Matrix mit $n>2$ berechnen,
   indem Sie den **Laplaceschen Entwicklungssatz** anwenden.
 ```
 
-## Determinante von $(2\times 2)$-Matrizen
+## Was misst die Determinante?
 
-Die Determinante gibt es nur für quadratische Matrizen. Für eine $2\times
-2$-Matrix
+Bevor wir Determinanten ausrechnen, überlegen wir, was sie geometrisch bedeuten.
+Dazu greifen wir auf das Spatprodukt aus Abschnitt 4.6 zurück.
+
+Die drei Spalten einer $(3\times 3)$-Matrix können wir als drei Vektoren
+$\vec{a}$, $\vec{b}$ und $\vec{c}$ im $\mathbb{R}^3$ auffassen. Diese drei
+Vektoren spannen einen Spat auf ({numref}`Abb. %s <spat>`). Sein orientiertes
+Volumen ist das Spatprodukt $\left(\vec{a}\times\vec{b}\right)\cdot\vec{c}$.
+Genau diese Zahl ist die Determinante der Matrix mit den Spalten $\vec{a}$,
+$\vec{b}$ und $\vec{c}$:
+
+$$\det\left(\vec{a}\;\;\vec{b}\;\;\vec{c}\right) = \left(\vec{a}\times\vec{b}\right)\cdot\vec{c}.$$
+
+Die Determinante einer $(3\times 3)$-Matrix ist also das orientierte Volumen
+des Spats, den ihre Spalten aufspannen.
+
+Für eine $(2\times 2)$-Matrix
 
 $$\mathbf{A} = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$$
 
-wird die Determinante durch den Ausdruck $a\cdot d - c\cdot b$ berechnet.Die
+spannen die beiden Spalten in der Ebene ein Parallelogramm auf. Wir legen
+dieses Parallelogramm in die $1$-$2$-Ebene des Raums und setzen als dritten
+Vektor den Einheitsvektor $\vec{e}_3$ darauf. So entsteht ein Spat mit dem
+Parallelogramm als Grundfläche und der Höhe $1$. Sein Volumen ist deshalb gleich
+dem Flächeninhalt des Parallelogramms. Mit dem Vektorprodukt aus Abschnitt 4.5
+erhalten wir
+
+$$\left(\begin{pmatrix} a \\ c \\ 0 \end{pmatrix}\times\begin{pmatrix} b \\ d \\ 0 \end{pmatrix}\right)\cdot\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \\ a\cdot d - c\cdot b \end{pmatrix}\cdot\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix} = a\cdot d - c\cdot b.$$
+
+Diese Zahl ist die Determinante von $\mathbf{A}$. Die Determinante einer
+$(2\times 2)$-Matrix ist also der orientierte Flächeninhalt des
+Parallelogramms, das ihre Spalten aufspannen.
+
+Auch für größere quadratische Matrizen gibt die Determinante ein solches
+orientiertes Volumen an, nur dass wir es uns ab vier Dimensionen nicht mehr
+vorstellen können. Die Rechenregeln für diesen allgemeinen Fall lernen wir
+weiter unten mit dem Laplaceschen Entwicklungssatz kennen.
+
+Besonders wichtig ist der Fall, dass die Determinante null ist. Dann ist das
+Parallelogramm bzw. der Spat platt: Die Spalten liegen auf einer Geraden bzw. in
+einer Ebene. Diesen Fall werden wir mehrfach nutzen. In Abschnitt 7.2 sehen wir,
+dass eine Matrix genau dann invertierbar ist, wenn ihre Determinante nicht null
+ist. In Abschnitt 7.5 bestimmen wir die Eigenwerte einer Matrix mithilfe einer
+Determinante.
+
+## Determinante von $(2\times 2)$-Matrizen
+
+Die Determinante gibt es nur für quadratische Matrizen. Für eine
+$(2\times 2)$-Matrix
+
+$$\mathbf{A} = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$$
+
+wird die Determinante durch den Ausdruck $a\cdot d - c\cdot b$ berechnet. Die
 Determinante ordnet jeder quadratischen Matrix eine reelle Zahl zu. Diese
 Eigenschaft ist also eine Funktion und wird in der Regel mit $\det$ abgekürzt.
 Es gilt also
