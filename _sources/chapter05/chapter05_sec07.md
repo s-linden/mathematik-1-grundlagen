@@ -194,20 +194,20 @@ $$
 :class: miniexercise
 Gegeben seien die Punkte $P=(3,1,2)$ und $Q=(1,-2,-4)$.
 
-a) Bestimmen Sie die Normalengleichung der Ebene, die durch $Q$ verläuft und die senkrecht auf dem Vektor $\overrightarrow{PQ}$ steht.
+**a)** Bestimmen Sie die Normalengleichung der Ebene, die durch $Q$ verläuft und die senkrecht auf dem Vektor $\overrightarrow{PQ}$ steht.
 
-b) Bestimmen Sie den Abstand ${d}_{R}$ des Punktes $R=(-1,1,1)$ zu dieser Ebene.
+**b)** Bestimmen Sie den Abstand ${d}_{R}$ des Punktes $R=(-1,1,1)$ zu dieser Ebene.
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $E:2x+3y+6z=-28$
+**a)** $E:2x+3y+6z=-28$
 
-b) ${d}_{R}=5$
+**b)** ${d}_{R}=5$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 Der Vektor $\overrightarrow{PQ}$ ist auch sofort der Normalenvektor der Ebene: $\vec{n}=\overrightarrow{PQ}=\begin{pmatrix} 1 \\ -2 \\ -4 \end{pmatrix}-\begin{pmatrix} 3 \\ 1 \\ 2 \end{pmatrix}=\begin{pmatrix} -2 \\ -3 \\ -6 \end{pmatrix}$
 
@@ -219,7 +219,7 @@ Somit lautet die Normalengleichung für die Ebene:
 
 $$\begin{array}{lrcl} & -2x-3y-6z & = & 28 \\ \Rightarrow & 2x+3y+6z & = & -28 \end{array}$$
 
-b)
+**b)**
 
 Aus der Vorlesung kennen Sie die Formel
 
@@ -333,13 +333,13 @@ $$g:\ \vec{r}(t)=\begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix}+t\begin{pmatrix} 1 \\
 
 gegeben.
 
-a) Bestimmen Sie einen Normalenvektor der Ebene $E_a$.
+**a)** Bestimmen Sie einen Normalenvektor der Ebene $E_a$.
 
-b) Bestimmen Sie alle Werte von $a$, für die der Punkt $P$ in der Ebene $E_a$ liegt.
+**b)** Bestimmen Sie alle Werte von $a$, für die der Punkt $P$ in der Ebene $E_a$ liegt.
 
-c) Untersuchen Sie, ob es Punkte gibt, die unabhängig vom Parameter $a$ auf jeder Ebene der Schar liegen. Bestimmen Sie gegebenenfalls die Menge aller dieser Punkte.
+**c)** Untersuchen Sie, ob es Punkte gibt, die unabhängig vom Parameter $a$ auf jeder Ebene der Schar liegen. Bestimmen Sie gegebenenfalls die Menge aller dieser Punkte.
 
-d) Untersuchen Sie die Lage der Geraden $g$ bezüglich der Ebene $E_a$. Bestimmen Sie die Werte von $a$, für die
+**d)** Untersuchen Sie die Lage der Geraden $g$ bezüglich der Ebene $E_a$. Bestimmen Sie die Werte von $a$, für die
 - die Gerade die Ebene schneidet,
 - die Gerade parallel zur Ebene verläuft.
 
@@ -349,13 +349,13 @@ Begründen Sie Ihre Ergebnisse und bestimmen Sie für $a=3$ den Schnittpunkt.
 `````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\vec{n}_a=\begin{pmatrix} 1 \\ 2 \\ a \end{pmatrix}$
+**a)** $\vec{n}_a=\begin{pmatrix} 1 \\ 2 \\ a \end{pmatrix}$
 
-b) $a=2$
+**b)** $a=2$
 
-c) Ja. Alle Ebenen der Schar enthalten die Gerade $h:\ \vec{x}(s)=\begin{pmatrix} 3 \\ 0 \\ 0 \end{pmatrix}+s\begin{pmatrix} -2 \\ 1 \\ 0 \end{pmatrix},\ s\in\mathbb{R}$.
+**c)** Ja. Alle Ebenen der Schar enthalten die Gerade $h:\ \vec{x}(s)=\begin{pmatrix} 3 \\ 0 \\ 0 \end{pmatrix}+s\begin{pmatrix} -2 \\ 1 \\ 0 \end{pmatrix},\ s\in\mathbb{R}$.
 
-d) Für $a\neq 1$ schneidet $g$ die Ebene $E_a$ in genau einem Punkt, für $a=1$ verläuft $g$ (echt) parallel zu $E_1$. Für $a=3$ ist der Schnittpunkt $S=(2,\,-1,\,1)$.
+**d)** Für $a\neq 1$ schneidet $g$ die Ebene $E_a$ in genau einem Punkt, für $a=1$ verläuft $g$ (echt) parallel zu $E_1$. Für $a=3$ ist der Schnittpunkt $S=(2,\,-1,\,1)$.
 
 ````{dropdown} Lösungsweg a)
 Eine Ebene in Koordinatenform $n_1x+n_2y+n_3z=d$ hat den Normalenvektor $\vec{n}=(n_1,\,n_2,\,n_3)$. Man liest also einfach die Koeffizienten vor $x$, $y$ und $z$ ab:

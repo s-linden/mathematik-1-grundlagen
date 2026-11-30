@@ -4,68 +4,68 @@
 :class: miniexercise
 Berechnen oder begründen Sie das Ergebnis. Es ist $n\in\mathbb{N}$.
 
-a) $\displaystyle \lim_{n\to\infty}\frac{1}{n}$
+**a)** $\displaystyle \lim_{n\to\infty}\frac{1}{n}$
 
-b) $\displaystyle \lim_{n\to\infty}\frac{n-2}{n}$
+**b)** $\displaystyle \lim_{n\to\infty}\frac{n-2}{n}$
 
-c) $\displaystyle \lim_{n\to\infty}\frac{n+1}{{n}^{2}}$
+**c)** $\displaystyle \lim_{n\to\infty}\frac{n+1}{{n}^{2}}$
 
-d) $\displaystyle \lim_{n\to\infty}\frac{{n}^{2}+2n+1}{{n}^{2}-1},\quad n>1$
+**d)** $\displaystyle \lim_{n\to\infty}\frac{{n}^{2}+2n+1}{{n}^{2}-1},\quad n>1$
 
-e) $\displaystyle \lim_{n\to\infty}\frac{2n+1}{3n-1}$
+**e)** $\displaystyle \lim_{n\to\infty}\frac{2n+1}{3n-1}$
 
-f) $\displaystyle \lim_{n\to\infty}\frac{2-4n}{3n+9}$
+**f)** $\displaystyle \lim_{n\to\infty}\frac{2-4n}{3n+9}$
 
-g) $\displaystyle \lim_{n\to\infty}\frac{4{n}^{2}-6n+10}{2{n}^{2}+100}$
+**g)** $\displaystyle \lim_{n\to\infty}\frac{4{n}^{2}-6n+10}{2{n}^{2}+100}$
 
-h) $\displaystyle \lim_{n\to\infty}\frac{{n}^{4}+3{n}^{2}}{{n}^{2}+10n}$
+**h)** $\displaystyle \lim_{n\to\infty}\frac{{n}^{4}+3{n}^{2}}{{n}^{2}+10n}$
 
-i) $\displaystyle \lim_{n\to\infty}\frac{1+\sqrt{n}}{3+\sqrt{n}}$
+**i)** $\displaystyle \lim_{n\to\infty}\frac{1+\sqrt{n}}{3+\sqrt{n}}$
 
-j) $\displaystyle \lim_{n\to\infty}\frac{3n-\sqrt{n}}{2\sqrt{n}+5n}$
+**j)** $\displaystyle \lim_{n\to\infty}\frac{3n-\sqrt{n}}{2\sqrt{n}+5n}$
 
-k) $\displaystyle \lim_{n\to\infty}\frac{2{n}^{2}(n-3+4{n}^{2})}{5{(n-1)}^{3}(3n+4)}$
+**k)** $\displaystyle \lim_{n\to\infty}\frac{2{n}^{2}(n-3+4{n}^{2})}{5{(n-1)}^{3}(3n+4)}$
 
-l) $\displaystyle \lim_{n\to\infty}\frac{\sqrt{32n}+7}{13-\sqrt{2n}}$
+**l)** $\displaystyle \lim_{n\to\infty}\frac{\sqrt{32n}+7}{13-\sqrt{2n}}$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $0$
+**a)** $0$
 
-b) $1$
+**b)** $1$
 
-c) $0$
+**c)** $0$
 
-d) $1$
+**d)** $1$
 
-e) $\frac{2}{3}$
+**e)** $\frac{2}{3}$
 
-f) $-\frac{4}{3}$
+**f)** $-\frac{4}{3}$
 
-g) $2$
+**g)** $2$
 
-h) $\infty$
+**h)** $\infty$
 
-i) $1$
+**i)** $1$
 
-j) $\frac{3}{5}$
+**j)** $\frac{3}{5}$
 
-k) $\frac{8}{15}$
+**k)** $\frac{8}{15}$
 
-l) $-4$
+**l)** $-4$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $0$ (monoton fallend und nach unten durch $0$ beschränkt).
 
-b)
+**b)**
 
 $$\lim_{n\to\infty}\frac{n-2}{n}=\lim_{n\to\infty}\left(\frac{n}{n}-\frac{2}{n}\right)=1-0=1$$
 
-c)
+**c)**
 
 $0$ (monoton fallend und nach unten durch $0$ beschränkt).
 
@@ -73,37 +73,37 @@ alternativ:
 
 $$\lim_{n\to\infty}\frac{n+1}{{n}^{2}}=\lim_{n\to\infty}\left(\frac{n}{{n}^{2}}+\frac{1}{{n}^{2}}\right)=\lim_{n\to\infty}\left(\frac{1}{n}+\frac{1}{{n}^{2}}\right)=0+0=0$$
 
-d)
+**d)**
 
 Es ist $n>1$
 
 $$\lim_{n\to\infty}\frac{{n}^{2}+2n+1}{{n}^{2}-1}=\lim_{n\to\infty}\frac{{n}^{2}(1+\frac{{\color{red} 2}}{n}+\frac{1}{{n}^{2}})}{{n}^{2}(1-\frac{1}{{n}^{2}})}=\lim_{n\to\infty}\frac{(1+\frac{{\color{red} 2}}{n}+\frac{1}{{n}^{2}})}{(1-\frac{1}{{n}^{2}})}=\frac{1+0+0}{1-0}=1$$
 
-e)
+**e)**
 
 $$\lim_{n\to\infty}\frac{2n+1}{3n-1}=\lim_{n\to\infty}\frac{n(2+\frac{1}{n})}{n(3-\frac{1}{n})}=\frac{2}{3}$$
 
-f)
+**f)**
 
 $$\lim_{n\to\infty}\frac{2-4n}{3n+9}=\lim_{n\to\infty}\frac{n(\frac{2}{n}-4)}{n(3+\frac{9}{n})}=\frac{-4}{3}$$
 
-g)
+**g)**
 
 $$\lim_{n\to\infty}\frac{4{n}^{2}-6n+10}{2{n}^{2}+100}=\lim_{n\to\infty}\frac{{n}^{2}(4-\frac{6}{n}+\frac{10}{{n}^{2}})}{{n}^{2}(2+\frac{100}{{n}^{2}})}=2$$
 
-h)
+**h)**
 
 $$\lim_{n\to\infty}\frac{{n}^{4}+3{n}^{2}}{{n}^{2}+10n}=\lim_{n\to\infty}\frac{{n}^{4}\left( 1+\frac{3}{{n}^{2}} \right)}{{n}^{2}\left( 1+\frac{10}{n} \right)}=\lim_{n\to\infty}\frac{{n}^{2}\left( 1+\frac{3}{{n}^{2}} \right)}{\left( 1+\frac{10}{n} \right)}=\frac{\infty}{1}=\infty$$
 
-i)
+**i)**
 
 $$\lim_{n\to\infty}\frac{1+\sqrt{n}}{3+\sqrt{n}}=\lim_{n\to\infty}\frac{\sqrt{n}\left( \frac{1}{\sqrt{n}}+1 \right)}{\sqrt{n}\left( \frac{3}{\sqrt{n}}+1 \right)}=1$$
 
-j)
+**j)**
 
 $$\lim_{n\to\infty}\frac{3n-\sqrt{n}}{2\sqrt{n}+5n}=\lim_{n\to\infty}\frac{n(3-\frac{1}{\sqrt{n}})}{n(5+\frac{2}{\sqrt{n}})}=\frac{3}{5}$$
 
-k)
+**k)**
 
 $$
 \begin{aligned}
@@ -113,7 +113,7 @@ $$
 \end{aligned}
 $$
 
-l)
+**l)**
 
 $$\lim_{n\to\infty}\frac{\sqrt{32n}+7}{13-\sqrt{2n}}=\lim_{n\to\infty}\frac{{n}^{1/2}(\sqrt{32}+\frac{7}{{n}^{1/2}})}{{n}^{1/2}(\frac{13}{{n}^{1/2}}-\sqrt{2})}=\frac{\sqrt{32}}{-\sqrt{2}}=-\sqrt{\frac{32}{2}}=-\sqrt{16}=-4$$
 ```
@@ -123,34 +123,34 @@ $$\lim_{n\to\infty}\frac{\sqrt{32n}+7}{13-\sqrt{2n}}=\lim_{n\to\infty}\frac{{n}^
 :class: miniexercise
 Berechnen oder begründen Sie das Ergebnis. Es ist $x\in\mathbb{R}$.
 
-a) $\displaystyle \lim_{x\to\infty}\left(x-\frac{{x}^{2}}{x-3}\right)$
+**a)** $\displaystyle \lim_{x\to\infty}\left(x-\frac{{x}^{2}}{x-3}\right)$
 
-b) $\displaystyle \lim_{x\to\pm\infty}-\frac{x}{\left| x \right|}$ (Einmal Limes gegen $+\infty$ und einmal gegen $-\infty$)
+**b)** $\displaystyle \lim_{x\to\pm\infty}-\frac{x}{\left| x \right|}$ (Einmal Limes gegen $+\infty$ und einmal gegen $-\infty$)
 
-c) $\displaystyle \lim_{x\to\infty}\frac{x+1}{{x}^{2}-1}$
+**c)** $\displaystyle \lim_{x\to\infty}\frac{x+1}{{x}^{2}-1}$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $-3$
+**a)** $-3$
 
-b) $\displaystyle \lim_{x\to+\infty}-\frac{x}{\left|x\right|}=-1$ und $\displaystyle \lim_{x\to-\infty}-\frac{x}{\left|x\right|}=1$
+**b)** $\displaystyle \lim_{x\to+\infty}-\frac{x}{\left|x\right|}=-1$ und $\displaystyle \lim_{x\to-\infty}-\frac{x}{\left|x\right|}=1$
 
-c) $0$
+**c)** $0$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$\lim_{x\to\infty}\left(x-\frac{{x}^{2}}{x-3}\right)=\lim_{x\to\infty}\frac{x(x-3)-{x}^{2}}{x-3}=\lim_{x\to\infty}\frac{-3x}{x-3}=-3$$
 
-b)
+**b)**
 
 $$x>0:\,\lim_{x\to+\infty}-\frac{x}{\left|x\right|}=\lim_{x\to+\infty}-\frac{x}{x}=-1$$
 
 $$x<0:\,\lim_{x\to-\infty}-\frac{x}{\left|x\right|}=\lim_{x\to-\infty}-\frac{x}{-x}=1$$
 
-c)
+**c)**
 
 $$\lim_{x\to\infty}\frac{x+1}{{x}^{2}-1}=\lim_{x\to\infty}\frac{x+1}{(x-1)(x+1)}=\lim_{x\to\infty}\frac{1}{x-1}=0$$
 ```
@@ -160,34 +160,34 @@ $$\lim_{x\to\infty}\frac{x+1}{{x}^{2}-1}=\lim_{x\to\infty}\frac{x+1}{(x-1)(x+1)}
 :class: miniexercise
 Berechnen Sie. Es ist $x\in\mathbb{R}$.
 
-a) $\displaystyle \lim_{x\to{x}_{0}}\frac{{x}^{2}-1}{x+1}$ bei ${x}_{0}=-1$.
+**a)** $\displaystyle \lim_{x\to{x}_{0}}\frac{{x}^{2}-1}{x+1}$ bei ${x}_{0}=-1$.
 
-b) $\displaystyle \lim_{x\to{x}_{0}}\frac{{x}^{2}-x-6}{x+2}$ bei ${x}_{0}=-2$ und ${x}_{0}=3$.
+**b)** $\displaystyle \lim_{x\to{x}_{0}}\frac{{x}^{2}-x-6}{x+2}$ bei ${x}_{0}=-2$ und ${x}_{0}=3$.
 
-c) $\displaystyle \lim_{x\to{x}_{0}}x\left|x-1\right|$ bei ${x}_{0}=1$.
+**c)** $\displaystyle \lim_{x\to{x}_{0}}x\left|x-1\right|$ bei ${x}_{0}=1$.
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $-2$
+**a)** $-2$
 
-b) $-5$ bei $x_0=-2$ und $0$ bei $x_0=3$
+**b)** $-5$ bei $x_0=-2$ und $0$ bei $x_0=3$
 
-c) $0$
+**c)** $0$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$\lim_{x\to-1}\frac{{x}^{2}-1}{x+1}=\lim_{x\to-1}\frac{(x-1)(x+1)}{x+1}=\lim_{x\to-1}(x-1)=-2$$
 
-b)
+**b)**
 
 $$\lim_{x\to-2}\frac{{x}^{2}-x-6}{x+2}=\lim_{x\to-2}\frac{(x+2)(x-3)}{x+2}=\lim_{x\to-2}(x-3)=-5$$
 
 $$\lim_{x\to3}\frac{{x}^{2}-x-6}{x+2}=\lim_{x\to3}\frac{(x+2)(x-3)}{x+2}=\lim_{x\to3}(x-3)=0$$
 
-c)
+**c)**
 
 $\lim_{x\to1}x\left|x-1\right|$: Aufteilen in einseitige Grenzwerte!
 

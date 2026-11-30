@@ -10,48 +10,48 @@ $$\vec{u}=\begin{pmatrix} 4 \\ 0 \\ -2 \end{pmatrix},\quad \vec{v}=\begin{pmatri
 
 Berechnen Sie die folgenden Ausdrücke. Ist das Ergebnis eine Zahl oder ein Vektor?
 
-a) $\vec{u}\cdot\vec{v}$
+**a)** $\vec{u}\cdot\vec{v}$
 
-b) $\vec{v}\cdot\vec{s}$
+**b)** $\vec{v}\cdot\vec{s}$
 
-c) $\vec{e}_{w}$
+**c)** $\vec{e}_{w}$
 
-d) $(\vec{v}\cdot\vec{s})\cdot\vec{e}_{u}$
+**d)** $(\vec{v}\cdot\vec{s})\cdot\vec{e}_{u}$
 
-e) $(\vec{u}\cdot\vec{w})\cdot(\vec{v}\cdot\vec{s})$
+**e)** $(\vec{u}\cdot\vec{w})\cdot(\vec{v}\cdot\vec{s})$
 
-f) $(\vec{u}\cdot\vec{e}_{1})\cdot\vec{v}+(\vec{w}\cdot\vec{s})\cdot\vec{e}_{3}$
+**f)** $(\vec{u}\cdot\vec{e}_{1})\cdot\vec{v}+(\vec{w}\cdot\vec{s})\cdot\vec{e}_{3}$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\vec{u}\cdot\vec{v}=14$
+**a)** $\vec{u}\cdot\vec{v}=14$
 
-b) $\vec{v}\cdot\vec{s}=6$
+**b)** $\vec{v}\cdot\vec{s}=6$
 
-c) $\vec{e}_{w}=\frac{1}{\sqrt{41}}\begin{pmatrix} 2 \\ 1 \\ 6 \end{pmatrix}$
+**c)** $\vec{e}_{w}=\frac{1}{\sqrt{41}}\begin{pmatrix} 2 \\ 1 \\ 6 \end{pmatrix}$
 
-d) $(\vec{v}\cdot\vec{s})\vec{e}_{u}=\frac{1}{\sqrt{5}}\begin{pmatrix} 12 \\ 0 \\ -6 \end{pmatrix}$
+**d)** $(\vec{v}\cdot\vec{s})\vec{e}_{u}=\frac{1}{\sqrt{5}}\begin{pmatrix} 12 \\ 0 \\ -6 \end{pmatrix}$
 
-e) $(\vec{u}\cdot\vec{w})(\vec{v}\cdot\vec{s})=-24$
+**e)** $(\vec{u}\cdot\vec{w})(\vec{v}\cdot\vec{s})=-24$
 
-f) $(\vec{u}\cdot\vec{e}_{1})\vec{v}+(\vec{w}\cdot\vec{s})\vec{e}_{3}=\begin{pmatrix} 12 \\ 4 \\ 8 \end{pmatrix}$
+**f)** $(\vec{u}\cdot\vec{e}_{1})\vec{v}+(\vec{w}\cdot\vec{s})\vec{e}_{3}=\begin{pmatrix} 12 \\ 4 \\ 8 \end{pmatrix}$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$\vec{u}\cdot\vec{v}=\begin{pmatrix} 4 \\ 0 \\ -2 \end{pmatrix}\cdot\begin{pmatrix} 3 \\ 1 \\ -1 \end{pmatrix}=4\cdot3+0\cdot1+(-2)(-1)=14$$
 
-b)
+**b)**
 
 $$\vec{v}\cdot\vec{s}=\begin{pmatrix} 3 \\ 1 \\ -1 \end{pmatrix}\cdot\begin{pmatrix} 1 \\ 4 \\ 1 \end{pmatrix}=3\cdot1+1\cdot4+(-1)\cdot1=6$$
 
-c)
+**c)**
 
 $$\vec{e}_{w}=\frac{1}{|\vec{w}|}\vec{w}=\frac{1}{\sqrt{{2}^{2}+{1}^{2}+{6}^{2}}}\begin{pmatrix} 2 \\ 1 \\ 6 \end{pmatrix}=\frac{1}{\sqrt{41}}\begin{pmatrix} 2 \\ 1 \\ 6 \end{pmatrix}$$
 
-d)
+**d)**
 
 $$
 \begin{aligned}
@@ -60,11 +60,11 @@ $$
 \end{aligned}
 $$
 
-e)
+**e)**
 
 $$(\vec{u}\cdot\vec{w})(\vec{v}\cdot\vec{s})=\begin{pmatrix} 4 \\ 0 \\ -2 \end{pmatrix}\cdot\begin{pmatrix} 2 \\ 1 \\ 6 \end{pmatrix}\cdot6=[4\cdot2+(-2)\cdot6]\cdot6=-24$$
 
-f)
+**f)**
 
 $$
 \begin{aligned}
@@ -81,32 +81,32 @@ $$
 :class: miniexercise
 Gegeben seien $\vec{u}$, $\vec{v}$, $\vec{w}$ und $\vec{s}$ wie in Aufgabe 4.1. Berechnen Sie
 
-a) den Winkel zwischen $\vec{u}$ und $\vec{w}$,
+**a)** den Winkel zwischen $\vec{u}$ und $\vec{w}$,
 
-b) den Winkel zwischen $\vec{v}$ und $\vec{s}$,
+**b)** den Winkel zwischen $\vec{v}$ und $\vec{s}$,
 
-c) den Wert $\lambda$, für den $\vec{u}+\lambda\vec{e}_{3}$ und $\vec{v}-\lambda\vec{e}_{1}$ senkrecht aufeinander stehen,
+**c)** den Wert $\lambda$, für den $\vec{u}+\lambda\vec{e}_{3}$ und $\vec{v}-\lambda\vec{e}_{1}$ senkrecht aufeinander stehen,
 
-d) den Wert $\mu$, für den $\vec{w}+\mu\vec{e}_{1}$ und $\vec{s}-\mu\vec{e}_{1}$ senkrecht aufeinander stehen.
+**d)** den Wert $\mu$, für den $\vec{w}+\mu\vec{e}_{1}$ und $\vec{s}-\mu\vec{e}_{1}$ senkrecht aufeinander stehen.
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\varphi=98{,}03^\circ\quad \text{oder}\quad 1{,}7111\,\mathrm{rad}$
+**a)** $\varphi=98{,}03^\circ\quad \text{oder}\quad 1{,}7111\,\mathrm{rad}$
 
-b) $\varphi=64{,}76^\circ\quad \text{oder}\quad 1{,}130\,\mathrm{rad}$
+**b)** $\varphi=64{,}76^\circ\quad \text{oder}\quad 1{,}130\,\mathrm{rad}$
 
-c) $\lambda=\frac{14}{5}$
+**c)** $\lambda=\frac{14}{5}$
 
-d) ${\mu}_{1}=3,\quad {\mu}_{2}=-4$
+**d)** ${\mu}_{1}=3,\quad {\mu}_{2}=-4$
 
 ```{dropdown} Lösungsweg
 Der Winkel $\varphi$ zwischen zwei Vektoren $\vec{a}$ und $\vec{b}$ lässt sich mithilfe folgender Formel berechnen:
 
 $$\cos (\varphi)=\frac{\mathbf{a}\cdot\mathbf{b}}{|\mathbf{a}|\cdot|\mathbf{b}|}$$
 
-a)
+**a)**
 
 $$
 \begin{aligned}
@@ -115,7 +115,7 @@ $$
 \end{aligned}
 $$
 
-b)
+**b)**
 
 $$
 \begin{aligned}
@@ -124,7 +124,7 @@ $$
 \end{aligned}
 $$
 
-c)
+**c)**
 
 $$
 \begin{aligned}
@@ -137,7 +137,7 @@ Die Vektoren stehen senkrecht aufeinander, wenn das Skalarprodukt zu null wird.
 
 $$\begin{array}{lrcl} & (\vec{u}+\lambda\vec{e}_{3})\cdot(\vec{v}-\lambda\vec{e}_{1}) & = & 0 \\ \Rightarrow & \begin{pmatrix} 4 \\ 0 \\ -2+\lambda \end{pmatrix}\cdot\begin{pmatrix} 3-\lambda \\ 1 \\ -1 \end{pmatrix} & = & 0 \\ \Rightarrow & 4\cdot(3-\lambda)+(-2+\lambda)(-1) & = & 0 \\ \Rightarrow & 12-4\lambda+2-\lambda & = & 0 \\ \Rightarrow & 14 & = & 5\lambda \\ \Rightarrow & \lambda & = & \frac{14}{5} \end{array}$$
 
-d)
+**d)**
 
 Gesucht wird der Wert $\mu$, für den $\vec{w}+\mu\vec{e}_{1}$ und $\vec{s}-\mu\vec{e}_{1}$ senkrecht aufeinander stehen.
 
@@ -158,28 +158,28 @@ $$\Rightarrow\quad {\mu}_{1}=3,\quad {\mu}_{2}=-4$$
 :class: miniexercise
 Gegeben sei die Richtung $\vec{a}=(3,\,2,\,1)$.
 
-a) Berechnen Sie $\vec{e}_{a}$.
+**a)** Berechnen Sie $\vec{e}_{a}$.
 
-b) Welche Komponenten hat der Vektor $\vec{b}$ in Richtung von $\vec{e}_{a}$, der die Länge 5 hat?
+**b)** Welche Komponenten hat der Vektor $\vec{b}$ in Richtung von $\vec{e}_{a}$, der die Länge 5 hat?
 
-c) Berechnen Sie den Vektor, der durch die Projektion von $\vec{b}$ in Richtung von $\vec{c}=(2,\,-3,\,1)$ entsteht.
+**c)** Berechnen Sie den Vektor, der durch die Projektion von $\vec{b}$ in Richtung von $\vec{c}=(2,\,-3,\,1)$ entsteht.
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\vec{e}_{a}=\frac{1}{\sqrt{14}}\begin{pmatrix} 3 \\ 2 \\ 1 \end{pmatrix}$
+**a)** $\vec{e}_{a}=\frac{1}{\sqrt{14}}\begin{pmatrix} 3 \\ 2 \\ 1 \end{pmatrix}$
 
-b) $\vec{b}=\frac{5}{\sqrt{14}}\begin{pmatrix} 3 \\ 2 \\ 1 \end{pmatrix}$
+**b)** $\vec{b}=\frac{5}{\sqrt{14}}\begin{pmatrix} 3 \\ 2 \\ 1 \end{pmatrix}$
 
-c) $(\vec{e}_{c}\cdot\vec{b})\vec{e}_{c}=\frac{5}{14\sqrt{14}}\begin{pmatrix} 2 \\ -3 \\ 1 \end{pmatrix}$
+**c)** $(\vec{e}_{c}\cdot\vec{b})\vec{e}_{c}=\frac{5}{14\sqrt{14}}\begin{pmatrix} 2 \\ -3 \\ 1 \end{pmatrix}$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$\vec{e}_{a}=\frac{1}{|\vec{a}|}\vec{a}=\frac{1}{\sqrt{{3}^{2}+{2}^{2}+{1}^{2}}}\begin{pmatrix} 3 \\ 2 \\ 1 \end{pmatrix}=\frac{1}{\sqrt{14}}\begin{pmatrix} 3 \\ 2 \\ 1 \end{pmatrix}$$
 
-b)
+**b)**
 
 $$
 \begin{aligned}
@@ -200,7 +200,7 @@ Also muss gelten:
 
 $$\vec{b}=5\vec{e}_{a}$$
 
-c)
+**c)**
 
 Dafür wird $\vec{e}_{c}$ benötigt:
 
@@ -260,60 +260,60 @@ $$0=\vec{a}\cdot\vec{b}=1\cdot(-1)+1\cdot(-3)+1\cdot4=-1-3+4=0$$
 :class: miniexercise
 Gegeben seien $\vec{p}=(1,\,1,\,1)$, $\vec{q}=(0,\,-1,\,2)$ und $\vec{r}=(2,\,2,\,1)$. Berechnen Sie die folgenden Ausdrücke. Ist das Ergebnis eine Zahl oder ein Vektor?
 
-a) $\vec{p}\times\vec{q}$
+**a)** $\vec{p}\times\vec{q}$
 
-b) $\vec{p}\times\vec{r}$
+**b)** $\vec{p}\times\vec{r}$
 
-c) $\vec{r}\times\vec{q}$
+**c)** $\vec{r}\times\vec{q}$
 
-d) $(\vec{p}\times\vec{r})\cdot\vec{q}$
+**d)** $(\vec{p}\times\vec{r})\cdot\vec{q}$
 
-e) $\vec{q}\cdot(\vec{r}\times\vec{p})$
+**e)** $\vec{q}\cdot(\vec{r}\times\vec{p})$
 
-f) $(\vec{p}\times\vec{r})\times\vec{q}$
+**f)** $(\vec{p}\times\vec{r})\times\vec{q}$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) Vektor: $\vec{p}\times\vec{q}=\begin{pmatrix} 3 \\ -2 \\ -1 \end{pmatrix}$
+**a)** Vektor: $\vec{p}\times\vec{q}=\begin{pmatrix} 3 \\ -2 \\ -1 \end{pmatrix}$
 
-b) Vektor: $\vec{p}\times\vec{r}=\begin{pmatrix} -1 \\ 1 \\ 0 \end{pmatrix}$
+**b)** Vektor: $\vec{p}\times\vec{r}=\begin{pmatrix} -1 \\ 1 \\ 0 \end{pmatrix}$
 
-c) Vektor: $\vec{r}\times\vec{q}=\begin{pmatrix} 5 \\ -4 \\ -2 \end{pmatrix}$
+**c)** Vektor: $\vec{r}\times\vec{q}=\begin{pmatrix} 5 \\ -4 \\ -2 \end{pmatrix}$
 
-d) Skalar: $(\vec{p}\times\vec{r})\cdot\vec{q}=-1$
+**d)** Skalar: $(\vec{p}\times\vec{r})\cdot\vec{q}=-1$
 
-e) Skalar: $\vec{q}\cdot(\vec{r}\times\vec{p})=1$
+**e)** Skalar: $\vec{q}\cdot(\vec{r}\times\vec{p})=1$
 
-f) Vektor: $(\vec{p}\times\vec{r})\times\vec{q}=\begin{pmatrix} 2 \\ 2 \\ 1 \end{pmatrix}$
+**f)** Vektor: $(\vec{p}\times\vec{r})\times\vec{q}=\begin{pmatrix} 2 \\ 2 \\ 1 \end{pmatrix}$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 Das Vektorprodukt liefert einen Vektor:
 
 $$\vec{p}\times\vec{q}=\begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix}\times\begin{pmatrix} 0 \\ -1 \\ 2 \end{pmatrix}=\begin{pmatrix} 3 \\ -2 \\ -1 \end{pmatrix}$$
 
-b)
+**b)**
 
 Ebenfalls ein Vektor:
 
 $$\vec{p}\times\vec{r}=\begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix}\times\begin{pmatrix} 2 \\ 2 \\ 1 \end{pmatrix}=\begin{pmatrix} -1 \\ 1 \\ 0 \end{pmatrix}$$
 
-c)
+**c)**
 
 Ebenfalls ein Vektor:
 
 $$\vec{r}\times\vec{q}=\begin{pmatrix} 2 \\ 2 \\ 1 \end{pmatrix}\times\begin{pmatrix} 0 \\ -1 \\ 2 \end{pmatrix}=\begin{pmatrix} 5 \\ -4 \\ -2 \end{pmatrix}$$
 
-d)
+**d)**
 
 Das Vektorprodukt multipliziert mit einem Vektor ergibt ein Skalar. Mit $\vec{p}\times\vec{r}$ aus b):
 
 $$(\vec{p}\times\vec{r})\cdot\vec{q}=\begin{pmatrix} -1 \\ 1 \\ 0 \end{pmatrix}\cdot\begin{pmatrix} 0 \\ -1 \\ 2 \end{pmatrix}=-1$$
 
-e)
+**e)**
 
 Fast das gleiche wie bei d), allerdings in anderer Reihenfolge:
 
@@ -323,7 +323,7 @@ Der Term lässt sich durch Umformen direkt zu Beginn vereinfachen:
 
 $$\vec{q}\cdot(\vec{r}\times\vec{p})=\vec{q}\cdot(-1)(\vec{p}\times\vec{r})=-\vec{q}\cdot(\vec{p}\times\vec{r})=-(\vec{p}\times\vec{r})\cdot\vec{q}\overset{\text{Teilaufgabe d)}}{=}-(-1)=1$$
 
-f)
+**f)**
 
 Die zweifache Anwendung des Vektorprodukts ergibt wiederum einen Vektor:
 

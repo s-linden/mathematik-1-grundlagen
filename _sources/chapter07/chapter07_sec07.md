@@ -4,26 +4,26 @@
 :class: miniexercise
 Berechnen Sie die Determinanten der folgenden Matrizen:
 
-a) $\displaystyle\mathbf{A}=\begin{pmatrix} 4 & 2 & 1 \\ -2 & 1 & 0 \\ 1 & 0 & 5 \end{pmatrix}$
+**a)** $\displaystyle\mathbf{A}=\begin{pmatrix} 4 & 2 & 1 \\ -2 & 1 & 0 \\ 1 & 0 & 5 \end{pmatrix}$
 
-b) $\displaystyle\mathbf{B}=\begin{pmatrix} -1 & 3 & 1 \\ 1 & 1 & 1 \\ -2 & 18 & 8 \end{pmatrix}$
+**b)** $\displaystyle\mathbf{B}=\begin{pmatrix} -1 & 3 & 1 \\ 1 & 1 & 1 \\ -2 & 18 & 8 \end{pmatrix}$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\det(\mathbf{A})=39$
+**a)** $\det(\mathbf{A})=39$
 
-b) $\det(\mathbf{B})=0$
+**b)** $\det(\mathbf{B})=0$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 Entwicklung nach 3. Zeile:
 
 $$\det(\mathbf{A})=1\cdot(+1)\begin{vmatrix} 2 & 1 \\ 1 & 0 \end{vmatrix}+5\cdot(+1)\begin{vmatrix} 4 & 2 \\ -2 & 1 \end{vmatrix}=1\left( 2\cdot0-1\cdot1 \right)+5\left( 4\cdot1-(-2)\cdot2 \right)=-1+20+20=39$$
 
-b)
+**b)**
 
 Zum Beispiel Entwicklung nach der 1. Spalte:
 
@@ -40,32 +40,32 @@ $$
 :class: miniexercise
 Berechnen Sie, wenn möglich, die inverse Matrix zu folgenden Matrizen:
 
-a) $\mathbf{A}=\begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}$
+**a)** $\mathbf{A}=\begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}$
 
-b) $\mathbf{B}=\begin{pmatrix} 2 & 3 \\ -1 & -2 \end{pmatrix}$
+**b)** $\mathbf{B}=\begin{pmatrix} 2 & 3 \\ -1 & -2 \end{pmatrix}$
 
-c) $\mathbf{C}=\begin{pmatrix} 3 & 3 \\ -1 & -1 \end{pmatrix}$
+**c)** $\mathbf{C}=\begin{pmatrix} 3 & 3 \\ -1 & -1 \end{pmatrix}$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\displaystyle\mathbf{A}^{-1}=\begin{pmatrix} 1 & -2 \\ 0 & 1 \end{pmatrix}$
+**a)** $\displaystyle\mathbf{A}^{-1}=\begin{pmatrix} 1 & -2 \\ 0 & 1 \end{pmatrix}$
 
-b) $\displaystyle\mathbf{B}^{-1}=\begin{pmatrix} 2 & 3 \\ -1 & -2 \end{pmatrix}$
+**b)** $\displaystyle\mathbf{B}^{-1}=\begin{pmatrix} 2 & 3 \\ -1 & -2 \end{pmatrix}$
 
-c) $\mathbf{C}^{-1}$ existiert nicht, da $\det(\mathbf{C})=0$.
+**c)** $\mathbf{C}^{-1}$ existiert nicht, da $\det(\mathbf{C})=0$.
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$\mathbf{A}^{-1}=\frac{1}{\det(\mathbf{A})}\cdot\begin{pmatrix} 1 & -2 \\ 0 & 1 \end{pmatrix}=\frac{1}{1\cdot1-0\cdot2}\cdot\begin{pmatrix} 1 & -2 \\ 0 & 1 \end{pmatrix}=\begin{pmatrix} 1 & -2 \\ 0 & 1 \end{pmatrix}$$
 
-b)
+**b)**
 
 $$\mathbf{B}^{-1}=\frac{1}{\det(\mathbf{B})}\cdot\begin{pmatrix} -2 & -3 \\ 1 & 2 \end{pmatrix}=\frac{1}{2\cdot(-2)-(-1\cdot3)}\cdot\begin{pmatrix} -2 & -3 \\ 1 & 2 \end{pmatrix}=-1\cdot\begin{pmatrix} -2 & -3 \\ 1 & 2 \end{pmatrix}=\begin{pmatrix} 2 & 3 \\ -1 & -2 \end{pmatrix}$$
 
-c)
+**c)**
 
 $\det(\mathbf{C})=3\cdot(-1)-(-1\cdot3)={\color{red} 0}\ \Rightarrow\ \mathbf{C}^{-1}$ existiert nicht.
 ```
@@ -81,20 +81,20 @@ um den Winkel $\varphi=30^\circ$ um die $3$-Achse gedreht. Er hat nun die Kompon
 
 $$\vec{a}_\mathrm{rot}=\begin{pmatrix} \sqrt{3} \\ 1 \\ 1 \end{pmatrix}.$$
 
-a) Geben Sie die Matrix an, mit der der Vektor zurückgedreht wird.
+**a)** Geben Sie die Matrix an, mit der der Vektor zurückgedreht wird.
 
-b) Drehen Sie ihn zurück und geben Sie die Komponenten des ursprünglichen Vektors $\vec{a}$ an.
+**b)** Drehen Sie ihn zurück und geben Sie die Komponenten des ursprünglichen Vektors $\vec{a}$ an.
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\displaystyle\mathbf{R}^{-1}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}$
+**a)** $\displaystyle\mathbf{R}^{-1}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}$
 
-b) $\displaystyle\vec{a}=\begin{pmatrix} 2 \\ 0 \\ 1 \end{pmatrix}$
+**b)** $\displaystyle\vec{a}=\begin{pmatrix} 2 \\ 0 \\ 1 \end{pmatrix}$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 Zurückdrehen heißt, um den Winkel $-\varphi=-30^\circ$ um die $3$-Achse zu drehen. Wir setzen also $-\varphi$ in die Rotationsmatrix ein und nutzen $\cos(-\varphi)=\cos\varphi$ und $\sin(-\varphi)=-\sin\varphi$:
 
@@ -108,7 +108,7 @@ Alternativer Lösungsweg: Rotationsmatrizen sind orthogonal. Für orthogonale Ma
 
 $$\mathbf{R}^{-1}=\mathbf{R}^T=\begin{pmatrix} \cos\varphi & \sin\varphi & 0 \\ -\sin\varphi & \cos\varphi & 0 \\ 0 & 0 & 1 \end{pmatrix}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}.$$
 
-b)
+**b)**
 
 $$\vec{a}=\mathbf{R}^{-1}\cdot\vec{a}_\mathrm{rot}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}\cdot\begin{pmatrix} \sqrt{3} \\ 1 \\ 1 \end{pmatrix}=\begin{pmatrix} \frac{\sqrt{3}}{2}\cdot\sqrt{3}+\frac{1}{2}\cdot 1+0\cdot 1 \\ -\frac{1}{2}\cdot\sqrt{3}+\frac{\sqrt{3}}{2}\cdot 1+0\cdot 1 \\ 0\cdot\sqrt{3}+0\cdot 1+1\cdot 1 \end{pmatrix}=\begin{pmatrix} \frac{3}{2}+\frac{1}{2} \\ 0 \\ 1 \end{pmatrix}=\begin{pmatrix} 2 \\ 0 \\ 1 \end{pmatrix}$$
 ```
@@ -118,9 +118,9 @@ $$\vec{a}=\mathbf{R}^{-1}\cdot\vec{a}_\mathrm{rot}=\begin{pmatrix} \frac{\sqrt{3
 :class: miniexercise
 Bestimmen Sie die Eigenwerte und Eigenvektoren für folgende Matrizen:
 
-a) $\mathbf{A}=\begin{pmatrix} 1 & 2 \\ 2 & -2 \end{pmatrix}$
+**a)** $\mathbf{A}=\begin{pmatrix} 1 & 2 \\ 2 & -2 \end{pmatrix}$
 
-b) $\mathbf{B}=\begin{pmatrix} -3 & -3 & -3 \\ -3 & 1 & -1 \\ -3 & -1 & 1 \end{pmatrix}$
+**b)** $\mathbf{B}=\begin{pmatrix} -3 & -3 & -3 \\ -3 & 1 & -1 \\ -3 & -1 & 1 \end{pmatrix}$
 
 Hinweis: Nutzen Sie Computer-Unterstützung, um die kubische Gleichung in 7.4 b) zu lösen.
 ```
@@ -128,13 +128,13 @@ Hinweis: Nutzen Sie Computer-Unterstützung, um die kubische Gleichung in 7.4 b)
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\lambda_1=-3$, $\lambda_2=2$
+**a)** $\lambda_1=-3$, $\lambda_2=2$
 
 Eigenvektor zu $\lambda_1$: $\vec{v}_1=s\cdot\begin{pmatrix} 1 \\ -2 \end{pmatrix}$.
 
 Eigenvektor zu $\lambda_2$: $\vec{v}_2=t\cdot\begin{pmatrix} 2 \\ 1 \end{pmatrix}$.
 
-b) $\lambda_1=-6$, $\lambda_2=2$, $\lambda_3=3$
+**b)** $\lambda_1=-6$, $\lambda_2=2$, $\lambda_3=3$
 
 Eigenvektor zu $\lambda_1$: $\vec{v}_1=r\cdot\begin{pmatrix} 2 \\ 1 \\ 1 \end{pmatrix}$.
 
@@ -143,7 +143,7 @@ Eigenvektor zu $\lambda_2$: $\vec{v}_2=s\cdot\begin{pmatrix} 0 \\ 1 \\ -1 \end{p
 Eigenvektor zu $\lambda_3$: $\vec{v}_3=t\cdot\begin{pmatrix} -1 \\ 1 \\ 1 \end{pmatrix}$.
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$\mathbf{A}=\begin{pmatrix} 1 & 2 \\ 2 & -2 \end{pmatrix}$$
 
@@ -178,7 +178,7 @@ Die zweite Gleichung folgt aus der ersten durch Multiplikation mit -2. Die erste
 
 Damit erhalten wir ${v}_{22}={v}_{21}/2=1$. Ein EV zu ${\lambda}_{2}$ ist damit $\vec{v}_{2}=\begin{pmatrix} 2 \\ 1 \end{pmatrix}$.
 
-b)
+**b)**
 
 $$\mathbf{B}=\begin{pmatrix} -3 & -3 & -3 \\ -3 & 1 & -1 \\ -3 & -1 & 1 \end{pmatrix}$$
 
@@ -270,25 +270,25 @@ sowie die Vektoren
 
 $$\vec{w}_{1}=\begin{pmatrix} 1 \\ 1 \\ 0 \end{pmatrix}\qquad\text{und}\qquad\vec{w}_{2}=\begin{pmatrix} 1 \\ -1 \\ 0 \end{pmatrix}.$$
 
-a) Bestimmen Sie die Determinante der Matrix $\mathbf{A}$. Untersuchen Sie, ob die Matrix $\mathbf{A}$ invertierbar ist.
+**a)** Bestimmen Sie die Determinante der Matrix $\mathbf{A}$. Untersuchen Sie, ob die Matrix $\mathbf{A}$ invertierbar ist.
 
-b) Zeigen Sie, dass die Vektoren $\vec{w}_{1}$ und $\vec{w}_{2}$ Eigenvektoren von $\mathbf{A}$ sind. Bestimmen Sie die zugehörigen Eigenwerte.
+**b)** Zeigen Sie, dass die Vektoren $\vec{w}_{1}$ und $\vec{w}_{2}$ Eigenvektoren von $\mathbf{A}$ sind. Bestimmen Sie die zugehörigen Eigenwerte.
 
-c) Überprüfen Sie, ob die Eigenvektoren $\vec{w}_{1}$ und $\vec{w}_{2}$ orthogonal zueinander sind.
+**c)** Überprüfen Sie, ob die Eigenvektoren $\vec{w}_{1}$ und $\vec{w}_{2}$ orthogonal zueinander sind.
 
-d) Bestimmen Sie einen Eigenvektor zum dritten Eigenwert.
+**d)** Bestimmen Sie einen Eigenvektor zum dritten Eigenwert.
 ```
 
 `````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\det(\mathbf{A})=-12\neq 0$, also ist $\mathbf{A}$ invertierbar.
+**a)** $\det(\mathbf{A})=-12\neq 0$, also ist $\mathbf{A}$ invertierbar.
 
-b) $\mathbf{A}\vec{w}_{1}=3\,\vec{w}_{1}$ und $\mathbf{A}\vec{w}_{2}=-1\cdot\vec{w}_{2}$. Die Eigenwerte sind $\lambda_{1}=3$ und $\lambda_{2}=-1$.
+**b)** $\mathbf{A}\vec{w}_{1}=3\,\vec{w}_{1}$ und $\mathbf{A}\vec{w}_{2}=-1\cdot\vec{w}_{2}$. Die Eigenwerte sind $\lambda_{1}=3$ und $\lambda_{2}=-1$.
 
-c) Ja, denn $\vec{w}_{1}\cdot\vec{w}_{2}=0$.
+**c)** Ja, denn $\vec{w}_{1}\cdot\vec{w}_{2}=0$.
 
-d) Der dritte Eigenwert ist $\lambda_{3}=4$, ein zugehöriger Eigenvektor ist $\vec{w}_{3}=\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix}$.
+**d)** Der dritte Eigenwert ist $\lambda_{3}=4$, ein zugehöriger Eigenvektor ist $\vec{w}_{3}=\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix}$.
 
 ````{dropdown} Lösungsweg a)
 Die dritte Zeile enthält zwei Nullen. Deshalb lohnt sich die Entwicklung nach der 3. Zeile, denn dann bleibt nur ein Summand übrig:

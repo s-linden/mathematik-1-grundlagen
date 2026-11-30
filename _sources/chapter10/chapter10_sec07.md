@@ -6,64 +6,64 @@ Hinweis: Wenn zu der Anwendung einer bestimmten Regel aufgefordert wird, schlie�
 
 Berechnen Sie die Ableitung $f'(x)$ mit der Produktregel.
 
-a) $\displaystyle f(x)={x}^{2}(1-3{x}^{2})$
+**a)** $\displaystyle f(x)={x}^{2}(1-3{x}^{2})$
 
-b) $\displaystyle f(x)=({x}^{5}-{x}^{2})({x}^{2}-{x}^{4})$
+**b)** $\displaystyle f(x)=({x}^{5}-{x}^{2})({x}^{2}-{x}^{4})$
 
-c) $\displaystyle f(x)=({x}^{2}-1)\sqrt{x}$
+**c)** $\displaystyle f(x)=({x}^{2}-1)\sqrt{x}$
 
-d) $\displaystyle f(x)=({x}^{4}-3{x}^{3})\sqrt{x}$
+**d)** $\displaystyle f(x)=({x}^{4}-3{x}^{3})\sqrt{x}$
 
-e) $\displaystyle f(x)=\frac{1}{{x}^{2}}\left( =\frac{1}{x}\frac{1}{x} \right)$
+**e)** $\displaystyle f(x)=\frac{1}{{x}^{2}}\left( =\frac{1}{x}\frac{1}{x} \right)$
 
-f) $\displaystyle f(x)=\frac{1}{{x}^{3}}$
+**f)** $\displaystyle f(x)=\frac{1}{{x}^{3}}$
 
-g) $\displaystyle f(x)=\sin x\cdot\cos x$
+**g)** $\displaystyle f(x)=\sin x\cdot\cos x$
 
-h) $\displaystyle f(x)={(\sin x)}^{2}$
+**h)** $\displaystyle f(x)={(\sin x)}^{2}$
 
-i) $\displaystyle f(x)={(\cos x)}^{2}$
+**i)** $\displaystyle f(x)={(\cos x)}^{2}$
 
-j) $\displaystyle f(x)={(\sin x)}^{3}$
+**j)** $\displaystyle f(x)={(\sin x)}^{3}$
 
-k) $\displaystyle f(x)={(\cos x)}^{3}$
+**k)** $\displaystyle f(x)={(\cos x)}^{3}$
 
-l) $\displaystyle f(x)=({x}^{5}-1)\sin x$
+**l)** $\displaystyle f(x)=({x}^{5}-1)\sin x$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\displaystyle f'(x)=2x-12{x}^{3}$
+**a)** $\displaystyle f'(x)=2x-12{x}^{3}$
 
-b) $\displaystyle f'(x)=-9{x}^{8}+7{x}^{6}+6{x}^{5}-4{x}^{3}$
+**b)** $\displaystyle f'(x)=-9{x}^{8}+7{x}^{6}+6{x}^{5}-4{x}^{3}$
 
-c) $\displaystyle f'(x)=\frac{5}{2}{x}^{\frac{3}{2}}-\frac{1}{2\sqrt{x}}$
+**c)** $\displaystyle f'(x)=\frac{5}{2}{x}^{\frac{3}{2}}-\frac{1}{2\sqrt{x}}$
 
-d) $\displaystyle f'(x)=\frac{9}{2}{x}^{\frac{7}{2}}-\frac{21}{2}{x}^{\frac{5}{2}}$
+**d)** $\displaystyle f'(x)=\frac{9}{2}{x}^{\frac{7}{2}}-\frac{21}{2}{x}^{\frac{5}{2}}$
 
-e) $\displaystyle f'(x)=-2\frac{1}{{x}^{3}}$
+**e)** $\displaystyle f'(x)=-2\frac{1}{{x}^{3}}$
 
-f) $\displaystyle f'(x)=-3\frac{1}{{x}^{4}}$
+**f)** $\displaystyle f'(x)=-3\frac{1}{{x}^{4}}$
 
-g) $\displaystyle f'(x)=\cos (2x)$
+**g)** $\displaystyle f'(x)=\cos (2x)$
 
-h) $\displaystyle f'(x)=\sin (2x)$
+**h)** $\displaystyle f'(x)=\sin (2x)$
 
-i) $\displaystyle f'(x)=-\sin (2x)$
+**i)** $\displaystyle f'(x)=-\sin (2x)$
 
-j) $\displaystyle f'(x)=3{(\sin x)}^{2}\cos x$
+**j)** $\displaystyle f'(x)=3{(\sin x)}^{2}\cos x$
 
-k) $\displaystyle f'(x)=-3\sin x\cdot{(\cos x)}^{2}$
+**k)** $\displaystyle f'(x)=-3\sin x\cdot{(\cos x)}^{2}$
 
-l) $\displaystyle f'(x)=5{x}^{4}\sin x+({x}^{5}-1)\cos x$
+**l)** $\displaystyle f'(x)=5{x}^{4}\sin x+({x}^{5}-1)\cos x$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$f'(x)=2x(1-3{x}^{2})+{x}^{2}(-6x)=2x-12{x}^{3}$$
 
-b)
+**b)**
 
 $$
 \begin{aligned}
@@ -72,43 +72,43 @@ f'(x)&=(5{x}^{4}-2x)({x}^{2}-{x}^{4})+({x}^{5}-{x}^{2})(2x-4{x}^{3}) \\
 \end{aligned}
 $$
 
-c)
+**c)**
 
 $$f'(x)=2x\sqrt{x}+({x}^{2}-1)\frac{1}{2\sqrt{x}}=\frac{5}{2}{x}^{\frac{3}{2}}-\frac{1}{2\sqrt{x}}$$
 
-d)
+**d)**
 
 $$f'(x)=(4{x}^{3}-9{x}^{2})\sqrt{x}+({x}^{4}-3{x}^{3})\frac{1}{2\sqrt{x}}=\frac{9}{2}{x}^{\frac{7}{2}}-\frac{21}{2}{x}^{\frac{5}{2}}$$
 
-e)
+**e)**
 
 $$f'(x)=-{x}^{-2}{x}^{-1}+{x}^{-1}(-{x}^{-2})=-2\frac{1}{{x}^{3}}$$
 
-f)
+**f)**
 
 $$f'(x)=-2{x}^{-3}{x}^{-1}+{x}^{-2}(-{x}^{-2})=-3\frac{1}{{x}^{4}}$$
 
-g)
+**g)**
 
 $$f'(x)=\cos x\cdot\cos x+\sin x(-\sin x)=\cos (2x)$$
 
-h)
+**h)**
 
 $$f'(x)=\sin x\cdot\cos x+\cos x\cdot\sin x=2\sin x\cos x=\sin (2x)$$
 
-i)
+**i)**
 
 $$f'(x)=\cos x\cdot(-\sin x)+(-\sin x)\cdot\cos x=-2\sin x\cos x=-\sin (2x)$$
 
-j)
+**j)**
 
 $$f'(x)=\sin (2x)\sin x+{(\sin x)}^{2}\cos x=3{(\sin x)}^{2}\cos x$$
 
-k)
+**k)**
 
 $$f'(x)=-\sin (2x)\cos x+{(\cos x)}^{2}(-\sin x)=-3\sin x\cdot{(\cos x)}^{2}$$
 
-l)
+**l)**
 
 $$f'(x)=5{x}^{4}\sin x+({x}^{5}-1)\cos x$$
 ```
@@ -147,92 +147,92 @@ $$
 :class: miniexercise
 Berechnen Sie die Ableitung $f'(x)$ mit der Quotientenregel.
 
-a) $\displaystyle f(x)=\frac{x-1}{x+1}$
+**a)** $\displaystyle f(x)=\frac{x-1}{x+1}$
 
-b) $\displaystyle f(x)=\frac{{x}^{2}}{x+1}$
+**b)** $\displaystyle f(x)=\frac{{x}^{2}}{x+1}$
 
-c) $\displaystyle f(x)=\frac{3}{{x}^{2}+1}$
+**c)** $\displaystyle f(x)=\frac{3}{{x}^{2}+1}$
 
-d) $\displaystyle f(x)=\frac{{x}^{2}-4}{1-x}$
+**d)** $\displaystyle f(x)=\frac{{x}^{2}-4}{1-x}$
 
-e) $\displaystyle f(x)=\frac{1}{1+2{x}^{2}}$
+**e)** $\displaystyle f(x)=\frac{1}{1+2{x}^{2}}$
 
-f) $\displaystyle f(x)=\frac{{x}^{3}}{1+{x}^{2}}$
+**f)** $\displaystyle f(x)=\frac{{x}^{3}}{1+{x}^{2}}$
 
-g) $\displaystyle f(x)=\frac{{x}^{2}-2x}{{x}^{2}-4}$
+**g)** $\displaystyle f(x)=\frac{{x}^{2}-2x}{{x}^{2}-4}$
 
-h) $\displaystyle f(x)=\frac{{x}^{2}-9}{{x}^{3}-64}$
+**h)** $\displaystyle f(x)=\frac{{x}^{2}-9}{{x}^{3}-64}$
 
-i) $\displaystyle f(x)=\frac{{x}^{2}-x-6}{{x}^{2}+x-6}$
+**i)** $\displaystyle f(x)=\frac{{x}^{2}-x-6}{{x}^{2}+x-6}$
 
-j) $\displaystyle f(x)=\frac{\sqrt{x}}{1-x}$
+**j)** $\displaystyle f(x)=\frac{\sqrt{x}}{1-x}$
 
-k) $\displaystyle f(x)=\frac{2\sqrt{x}}{1-\sqrt{x}}$
+**k)** $\displaystyle f(x)=\frac{2\sqrt{x}}{1-\sqrt{x}}$
 
-l) $\displaystyle f(x)=\frac{{x}^{2}}{\cos x}$
+**l)** $\displaystyle f(x)=\frac{{x}^{2}}{\cos x}$
 
-m) $\displaystyle f(x)=\frac{\cos x+1}{\cos x-1}$
+**m)** $\displaystyle f(x)=\frac{\cos x+1}{\cos x-1}$
 
-n) $\displaystyle f(x)=\frac{\sin x-\cos x}{\sin x+\cos x}$
+**n)** $\displaystyle f(x)=\frac{\sin x-\cos x}{\sin x+\cos x}$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\displaystyle f'(x)=\frac{2}{{(x+1)}^{2}}$
+**a)** $\displaystyle f'(x)=\frac{2}{{(x+1)}^{2}}$
 
-b) $\displaystyle f'(x)=\frac{{x}^{2}+2x}{{(x+1)}^{2}}$
+**b)** $\displaystyle f'(x)=\frac{{x}^{2}+2x}{{(x+1)}^{2}}$
 
-c) $\displaystyle f'(x)=\frac{-6x}{{({x}^{2}+1)}^{2}}$
+**c)** $\displaystyle f'(x)=\frac{-6x}{{({x}^{2}+1)}^{2}}$
 
-d) $\displaystyle f'(x)=\frac{2x-{x}^{2}-4}{{(1-x)}^{2}}$
+**d)** $\displaystyle f'(x)=\frac{2x-{x}^{2}-4}{{(1-x)}^{2}}$
 
-e) $\displaystyle f'(x)=-\frac{4x}{{(1+2{x}^{2})}^{2}}$
+**e)** $\displaystyle f'(x)=-\frac{4x}{{(1+2{x}^{2})}^{2}}$
 
-f) $\displaystyle f'(x)=\frac{3{x}^{2}+{x}^{4}}{{(1+{x}^{2})}^{2}}$
+**f)** $\displaystyle f'(x)=\frac{3{x}^{2}+{x}^{4}}{{(1+{x}^{2})}^{2}}$
 
-g) $\displaystyle f'(x)=\frac{2}{{(x+2)}^{2}}$
+**g)** $\displaystyle f'(x)=\frac{2}{{(x+2)}^{2}}$
 
-h) $\displaystyle f'(x)=\frac{-{x}^{4}-128x+27{x}^{2}}{{({x}^{3}-64)}^{2}}$
+**h)** $\displaystyle f'(x)=\frac{-{x}^{4}-128x+27{x}^{2}}{{({x}^{3}-64)}^{2}}$
 
-i) $\displaystyle f'(x)=\frac{2{x}^{2}+12}{{({x}^{2}+x-6)}^{2}}$
+**i)** $\displaystyle f'(x)=\frac{2{x}^{2}+12}{{({x}^{2}+x-6)}^{2}}$
 
-j) $\displaystyle f'(x)=\frac{1}{2}\frac{{x}^{-\frac{1}{2}}+{x}^{\frac{1}{2}}}{{(1-x)}^{2}}$
+**j)** $\displaystyle f'(x)=\frac{1}{2}\frac{{x}^{-\frac{1}{2}}+{x}^{\frac{1}{2}}}{{(1-x)}^{2}}$
 
-k) $\displaystyle f'(x)=\frac{1}{\sqrt{x}{(1-\sqrt{x})}^{2}}$
+**k)** $\displaystyle f'(x)=\frac{1}{\sqrt{x}{(1-\sqrt{x})}^{2}}$
 
-l) $\displaystyle f'(x)=\frac{2x\cos x-{x}^{2}(-\sin x)}{{(\cos x)}^{2}}$
+**l)** $\displaystyle f'(x)=\frac{2x\cos x-{x}^{2}(-\sin x)}{{(\cos x)}^{2}}$
 
-m) $\displaystyle f'(x)=\frac{2\sin x}{{(\cos x-1)}^{2}}$
+**m)** $\displaystyle f'(x)=\frac{2\sin x}{{(\cos x-1)}^{2}}$
 
-n) $\displaystyle f'(x)=\frac{2}{1+2\sin x\cos x}$
+**n)** $\displaystyle f'(x)=\frac{2}{1+2\sin x\cos x}$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$f'(x)=\frac{1\cdot(x+1)-(x-1)\cdot1}{{(x+1)}^{2}}=\frac{2}{{(x+1)}^{2}}$$
 
-b)
+**b)**
 
 $$f'(x)=\frac{2x(x+1)-{x}^{2}}{{(x+1)}^{2}}=\frac{{x}^{2}+2x}{{(x+1)}^{2}}$$
 
-c)
+**c)**
 
 $$f'(x)=\frac{0\cdot({x}^{2}+1)-3\cdot2x}{{({x}^{2}+1)}^{2}}=\frac{-6x}{{({x}^{2}+1)}^{2}}$$
 
-d)
+**d)**
 
 $$f'(x)=\frac{2x(1-x)-({x}^{2}-4)\cdot(-1)}{{(1-x)}^{2}}=\frac{2x-{x}^{2}-4}{{(1-x)}^{2}}$$
 
-e)
+**e)**
 
 $$f'(x)=-\frac{4x}{{(1+2{x}^{2})}^{2}}$$
 
-f)
+**f)**
 
 $$f'(x)=\frac{3{x}^{2}(1+{x}^{2})-{x}^{3}\cdot2x}{{(1+{x}^{2})}^{2}}=\frac{3{x}^{2}+{x}^{4}}{{(1+{x}^{2})}^{2}}$$
 
-g)
+**g)**
 
 $$
 \begin{aligned}
@@ -251,31 +251,31 @@ f'(x)&=\frac{1\cdot(x+2)-x\cdot1}{{(x+2)}^{2}}=\frac{2}{{(x+2)}^{2}}
 \end{aligned}
 $$
 
-h)
+**h)**
 
 $$f'(x)=\frac{2x({x}^{3}-64)-({x}^{2}-9)3{x}^{2}}{{({x}^{3}-64)}^{2}}=\frac{-{x}^{4}-128x+27{x}^{2}}{{({x}^{3}-64)}^{2}}$$
 
-i)
+**i)**
 
 $$f'(x)=\frac{(2x-1)({x}^{2}+x-6)-({x}^{2}-x-6)(2x+1)}{{({x}^{2}+x-6)}^{2}}=\frac{2{x}^{2}+12}{{({x}^{2}+x-6)}^{2}}$$
 
-j)
+**j)**
 
 $$f'(x)=\frac{\frac{1}{2\sqrt{x}}(1-x)-\sqrt{x}\cdot(-1)}{{(1-x)}^{2}}=\frac{1}{2}\frac{{x}^{-\frac{1}{2}}+{x}^{\frac{1}{2}}}{{(1-x)}^{2}}$$
 
-k)
+**k)**
 
 $$f'(x)=\frac{\frac{1}{\sqrt{x}}(1-\sqrt{x})-2\sqrt{x}\left( -\frac{1}{2\sqrt{x}} \right)}{{(1-\sqrt{x})}^{2}}=\frac{1}{\sqrt{x}{(1-\sqrt{x})}^{2}}$$
 
-l)
+**l)**
 
 $$f'(x)=\frac{2x\cos x-{x}^{2}(-\sin x)}{{(\cos x)}^{2}}$$
 
-m)
+**m)**
 
 $$f'(x)=\frac{(-\sin x)(\cos x-1)-(\cos x+1)(-\sin x)}{{(\cos x-1)}^{2}}=\frac{2\sin x}{{(\cos x-1)}^{2}}$$
 
-n)
+**n)**
 
 $$
 \begin{aligned}
@@ -290,120 +290,120 @@ $$
 :class: miniexercise
 Berechnen Sie die Ableitung $f'(x)$ von $f$ mit der Kettenregel.
 
-a) $\displaystyle f(x)={({x}^{2}-4x)}^{5}$
+**a)** $\displaystyle f(x)={({x}^{2}-4x)}^{5}$
 
-b) $\displaystyle f(x)={({x}^{3}-5{x}^{6})}^{8}$
+**b)** $\displaystyle f(x)={({x}^{3}-5{x}^{6})}^{8}$
 
-c) $\displaystyle f(x)=\frac{1}{{({x}^{2}-2)}^{3}}$
+**c)** $\displaystyle f(x)=\frac{1}{{({x}^{2}-2)}^{3}}$
 
-d) $\displaystyle f(x)=\sqrt{1-{x}^{2}}$
+**d)** $\displaystyle f(x)=\sqrt{1-{x}^{2}}$
 
-e) $\displaystyle f(x)=\sqrt{\frac{1}{x}}$
+**e)** $\displaystyle f(x)=\sqrt{\frac{1}{x}}$
 
-f) $\displaystyle f(x)=\frac{1}{\sqrt{x-{x}^{3}}}$
+**f)** $\displaystyle f(x)=\frac{1}{\sqrt{x-{x}^{3}}}$
 
-g) $\displaystyle f(x)={(\sin (x))}^{6}$
+**g)** $\displaystyle f(x)={(\sin (x))}^{6}$
 
-h) $\displaystyle f(x)=\sin ({x}^{2})$
+**h)** $\displaystyle f(x)=\sin ({x}^{2})$
 
-i) $\displaystyle f(x)=\frac{1}{{(\cos x)}^{2}}$
+**i)** $\displaystyle f(x)=\frac{1}{{(\cos x)}^{2}}$
 
-j) $\displaystyle f(x)=\sqrt{\sin (3x)}$
+**j)** $\displaystyle f(x)=\sqrt{\sin (3x)}$
 
-k) $\displaystyle f(x)=\tan (1-3x)$
+**k)** $\displaystyle f(x)=\tan (1-3x)$
 
-l) $\displaystyle f(x)=\frac{1}{\sqrt{\cos ({x}^{2})}}$
+**l)** $\displaystyle f(x)=\frac{1}{\sqrt{\cos ({x}^{2})}}$
 
-m) $\displaystyle f(x)={\mathrm{e}}^{-{x}^{2}}$
+**m)** $\displaystyle f(x)={\mathrm{e}}^{-{x}^{2}}$
 
-n) $\displaystyle f(t)=\cos (A\pi t)$
+**n)** $\displaystyle f(t)=\cos (A\pi t)$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\displaystyle f'(x)=5{({x}^{2}-4x)}^{4}(2x-4)$
+**a)** $\displaystyle f'(x)=5{({x}^{2}-4x)}^{4}(2x-4)$
 
-b) $\displaystyle f'(x)=8{({x}^{3}-5{x}^{6})}^{7}(3{x}^{2}-30{x}^{5})$
+**b)** $\displaystyle f'(x)=8{({x}^{3}-5{x}^{6})}^{7}(3{x}^{2}-30{x}^{5})$
 
-c) $\displaystyle f'(x)=-3\frac{1}{{({x}^{2}-2)}^{4}}2x$
+**c)** $\displaystyle f'(x)=-3\frac{1}{{({x}^{2}-2)}^{4}}2x$
 
-d) $\displaystyle f'(x)=\frac{1}{2\sqrt{1-{x}^{2}}}(-2x)$
+**d)** $\displaystyle f'(x)=\frac{1}{2\sqrt{1-{x}^{2}}}(-2x)$
 
-e) $\displaystyle f'(x)=\frac{1}{2\sqrt{\frac{1}{x}}}(-\frac{1}{{x}^{2}})$
+**e)** $\displaystyle f'(x)=\frac{1}{2\sqrt{\frac{1}{x}}}(-\frac{1}{{x}^{2}})$
 
-f) $\displaystyle f'(x)=-\frac{1}{2}\frac{1}{{\sqrt{x-{x}^{3}}}^{3}}(1-3{x}^{2})$
+**f)** $\displaystyle f'(x)=-\frac{1}{2}\frac{1}{{\sqrt{x-{x}^{3}}}^{3}}(1-3{x}^{2})$
 
-g) $\displaystyle f'(x)=6{(\sin (x))}^{5}\cos x$
+**g)** $\displaystyle f'(x)=6{(\sin (x))}^{5}\cos x$
 
-h) $\displaystyle f'(x)=\cos ({x}^{2})2x$
+**h)** $\displaystyle f'(x)=\cos ({x}^{2})2x$
 
-i) $\displaystyle f'(x)=-2\frac{1}{{(\cos x)}^{3}}(-\sin x)$
+**i)** $\displaystyle f'(x)=-2\frac{1}{{(\cos x)}^{3}}(-\sin x)$
 
-j) $\displaystyle f'(x)=\frac{1}{2\sqrt{\sin (3x)}}\cdot\cos (3x)\cdot3$
+**j)** $\displaystyle f'(x)=\frac{1}{2\sqrt{\sin (3x)}}\cdot\cos (3x)\cdot3$
 
-k) $\displaystyle f'(x)=\frac{1}{{(\cos (1-3x))}^{2}}\cdot(-3)$
+**k)** $\displaystyle f'(x)=\frac{1}{{(\cos (1-3x))}^{2}}\cdot(-3)$
 
-l) $\displaystyle f'(x)=-\frac{1}{2{\sqrt{\cos ({x}^{2})}}^{3}}(-\sin ({x}^{2}))2x$
+**l)** $\displaystyle f'(x)=-\frac{1}{2{\sqrt{\cos ({x}^{2})}}^{3}}(-\sin ({x}^{2}))2x$
 
-m) $\displaystyle f'(x)={e}^{-{x}^{2}}(-2x)$
+**m)** $\displaystyle f'(x)={e}^{-{x}^{2}}(-2x)$
 
-n) $\displaystyle f'(t)=(-\sin (A\pi t))A\pi$
+**n)** $\displaystyle f'(t)=(-\sin (A\pi t))A\pi$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$f'(x)=5{({x}^{2}-4x)}^{4}(2x-4)$$
 
-b)
+**b)**
 
 $$f'(x)=8{({x}^{3}-5{x}^{6})}^{7}(3{x}^{2}-30{x}^{5})$$
 
-c)
+**c)**
 
 $$f'(x)=-3\frac{1}{{({x}^{2}-2)}^{4}}2x$$
 
-d)
+**d)**
 
 $$f'(x)=\frac{1}{2\sqrt{1-{x}^{2}}}(-2x)$$
 
-e)
+**e)**
 
 $$f'(x)=\frac{1}{2\sqrt{\frac{1}{x}}}(-\frac{1}{{x}^{2}})$$
 
-f)
+**f)**
 
 $$f'(x)=-\frac{1}{2}\frac{1}{{\sqrt{x-{x}^{3}}}^{3}}(1-3{x}^{2})$$
 
-g)
+**g)**
 
 $$f'(x)=6{(\sin (x))}^{5}\cos x$$
 
-h)
+**h)**
 
 $$f'(x)=\cos ({x}^{2})2x$$
 
-i)
+**i)**
 
 $$f'(x)=-2\frac{1}{{(\cos x)}^{3}}(-\sin x)$$
 
-j)
+**j)**
 
 $$f'(x)=\frac{1}{2\sqrt{\sin (3x)}}\cdot\cos (3x)\cdot3$$
 
-k)
+**k)**
 
 $$f'(x)=\frac{1}{{(\cos (1-3x))}^{2}}\cdot(-3)$$
 
-l)
+**l)**
 
 $$f'(x)=-\frac{1}{2{\sqrt{\cos ({x}^{2})}}^{3}}(-\sin ({x}^{2}))2x$$
 
-m)
+**m)**
 
 $$f'(x)={e}^{-{x}^{2}}(-2x)$$
 
-n)
+**n)**
 
 $$f'(t)=(-\sin (A\pi t))A\pi$$
 ```
@@ -413,17 +413,17 @@ $$f'(t)=(-\sin (A\pi t))A\pi$$
 :class: miniexercise
 Berechnen Sie die Ableitung $f'(x)$.
 
-a) $\displaystyle f(x)=\frac{1}{{x}^{2}}$
+**a)** $\displaystyle f(x)=\frac{1}{{x}^{2}}$
 
-b) $\displaystyle f(x)=\frac{3}{{x}^{5}}$
+**b)** $\displaystyle f(x)=\frac{3}{{x}^{5}}$
 
-c) $\displaystyle f(x)=2{x}^{2}+\frac{10}{{x}^{4}}$
+**c)** $\displaystyle f(x)=2{x}^{2}+\frac{10}{{x}^{4}}$
 
-d) $\displaystyle f(x)=\frac{\sin (x)}{{x}^{2}}$
+**d)** $\displaystyle f(x)=\frac{\sin (x)}{{x}^{2}}$
 
-e) $\displaystyle f(x)=\frac{\cot(x)}{3{x}^{3}}$
+**e)** $\displaystyle f(x)=\frac{\cot(x)}{3{x}^{3}}$
 
-f) $\displaystyle f(x)=\frac{4}{5{x}^{5}}+2\cos (x)$
+**f)** $\displaystyle f(x)=\frac{4}{5{x}^{5}}+2\cos (x)$
 
 Hinweis: $\cot(x)=\dfrac{1}{\tan(x)}$
 ```
@@ -431,15 +431,15 @@ Hinweis: $\cot(x)=\dfrac{1}{\tan(x)}$
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\displaystyle f'(x)=\frac{-2}{{x}^{3}}$
+**a)** $\displaystyle f'(x)=\frac{-2}{{x}^{3}}$
 
-b) $\displaystyle f'(x)=\frac{-15}{{x}^{6}}$
+**b)** $\displaystyle f'(x)=\frac{-15}{{x}^{6}}$
 
-c) $\displaystyle f'(x)=4x-\frac{40}{{x}^{5}}$
+**c)** $\displaystyle f'(x)=4x-\frac{40}{{x}^{5}}$
 
-d) $\displaystyle f'(x)=\frac{x\cdot\cos x-2\sin x}{{x}^{3}}$
+**d)** $\displaystyle f'(x)=\frac{x\cdot\cos x-2\sin x}{{x}^{3}}$
 
-e)
+**e)**
 
 $$
 \begin{aligned}
@@ -448,30 +448,30 @@ f'(x)&=-\frac{1}{3}\frac{1}{{x}^{4}}(\frac{x}{{\sin }^{2}x}+3\cot x)
 \end{aligned}
 $$
 
-f) $\displaystyle f'(x)=-\frac{4}{{x}^{6}}-2\sin (x)$
+**f)** $\displaystyle f'(x)=-\frac{4}{{x}^{6}}-2\sin (x)$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$f'(x)=\frac{-2}{{x}^{3}}$$
 
-b)
+**b)**
 
 $$f'(x)=\frac{-15}{{x}^{6}}$$
 
-c)
+**c)**
 
 $$f'(x)=4x-\frac{40}{{x}^{5}}$$
 
-d)
+**d)**
 
 $$f'(x)=\frac{x\cdot\cos x-2\sin x}{{x}^{3}}$$
 
-e)
+**e)**
 
 $$(\cot x)'=-\frac{1}{{\sin }^{2}x}\quad\Rightarrow\quad f'(x)=-\frac{1}{3}\frac{1}{{x}^{4}}\left( \frac{x}{{\sin }^{2}x}+3\cot x \right)$$
 
-f)
+**f)**
 
 $$f'(x)=-\frac{4}{{x}^{6}}-2\sin (x)$$
 ```
@@ -481,19 +481,19 @@ $$f'(x)=-\frac{4}{{x}^{6}}-2\sin (x)$$
 :class: miniexercise
 Berechnen Sie die ersten beiden Ableitungen $f'(x)$ und $f''(x)$.
 
-a) $\displaystyle f(x)={x}^{2}-x+2$
+**a)** $\displaystyle f(x)={x}^{2}-x+2$
 
-b) $\displaystyle f(x)=\frac{{x}^{2}-x+2}{{x}^{2}+x+2}$
+**b)** $\displaystyle f(x)=\frac{{x}^{2}-x+2}{{x}^{2}+x+2}$
 
-c) $\displaystyle f(x)=\sin x\cdot\cos x$
+**c)** $\displaystyle f(x)=\sin x\cdot\cos x$
 
-d) $\displaystyle f(x)={(\sin x)}^{2}+{(\cos x)}^{2}$
+**d)** $\displaystyle f(x)={(\sin x)}^{2}+{(\cos x)}^{2}$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a)
+**a)**
 
 $$
 \begin{aligned}
@@ -502,7 +502,7 @@ f''(x)&=2
 \end{aligned}
 $$
 
-b)
+**b)**
 
 $$
 \begin{aligned}
@@ -515,7 +515,7 @@ f''(x)&=\frac{(4x){({x}^{2}+x+2)}^{2}-(2{x}^{2}-4)2({x}^{2}+x+2)(2x+1)}{{({x}^{2
 \end{aligned}
 $$
 
-c)
+**c)**
 
 $$
 \begin{aligned}
@@ -525,7 +525,7 @@ f''(x)&=-2\sin (2x)
 \end{aligned}
 $$
 
-d)
+**d)**
 
 $$
 \begin{aligned}
@@ -536,7 +536,7 @@ f''(x)&=0
 $$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$
 \begin{aligned}
@@ -545,7 +545,7 @@ f''(x)&=2
 \end{aligned}
 $$
 
-b)
+**b)**
 
 $$
 \begin{aligned}
@@ -558,7 +558,7 @@ f''(x)&=\frac{(4x){({x}^{2}+x+2)}^{2}-(2{x}^{2}-4)2({x}^{2}+x+2)(2x+1)}{{({x}^{2
 \end{aligned}
 $$
 
-c)
+**c)**
 
 $$
 \begin{aligned}
@@ -568,7 +568,7 @@ f''(x)&=-2\sin (2x)
 \end{aligned}
 $$
 
-d)
+**d)**
 
 $$
 \begin{aligned}
