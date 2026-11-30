@@ -1,8 +1,8 @@
 """Animation zum Transponieren: A (3x2) wird an der Hauptdiagonalen gespiegelt
 zu A^T (2x3) und wieder zurück (Abschnitt 6.6).
 
-Die Zeilen von A sind farbig (blau, rot, grün); nach dem Transponieren
-werden sie zu den Spalten von A^T.
+Die Spalten von A sind farbig (blau, rot); nach dem Transponieren
+werden sie zu den Zeilen von A^T.
 Aufruf (im Ordner chapter06/pics):  python3 transponieren.py
 """
 import numpy as np
@@ -13,16 +13,15 @@ plt.rcParams.update({"font.size": 12, "mathtext.fontset": "cm"})
 
 BLAU = "#005A94"
 ROT = "#C00000"
-GRUEN = "#2E7D32"
 GRAU = "#888888"
-FARBEN = [BLAU, ROT, GRUEN]
+FARBEN = [BLAU, ROT]
 
 A = np.array([[1, 2], [3, 4], [5, 6]])
 s = 1.0  # Abstand der Einträge
 eintraege = []  # (Wert, Position, Farbe)
 for i in range(3):
     for j in range(2):
-        eintraege.append((A[i, j], np.array([j * s, -i * s]), FARBEN[i]))
+        eintraege.append((A[i, j], np.array([j * s, -i * s]), FARBEN[j]))
 
 d = np.array([1.0, -1.0]) / np.sqrt(2)  # Richtung der Hauptdiagonalen
 
