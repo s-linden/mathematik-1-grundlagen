@@ -321,7 +321,7 @@ Hinweis: Es ist $\cos\left(\frac{\pi}{3}\right)=\frac{1}{2}$.
 
 a) (i) $z_1=2+\mathrm{i}$, $z_2=5+5\mathrm{i}$
 
-(ii) siehe {numref}`Abb. %s <uebung_8_6_zahlenebene>`
+(ii) siehe {numref}`Abb. %s <uebung_8_6_zahlenebene>` im Lösungsweg
 
 (iii) $z_2$ hat den größeren Betrag.
 
