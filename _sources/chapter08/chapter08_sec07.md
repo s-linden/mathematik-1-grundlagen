@@ -292,3 +292,105 @@ Für $k=2$:
 $${z}_{2}=\sqrt[3]{2}\cdot{\mathrm{e}}^{\mathrm{i}(\frac{3\pi}{2}+2\cdot2\pi)/3}=\sqrt[3]{2}\cdot[\cos (\frac{11\pi}{6})+\mathrm{i}\sin (\frac{11\pi}{6})]=\sqrt[3]{2}\left( \frac{\sqrt{3}}{2}-\frac{1}{2}\mathrm{i} \right)$$
 ```
 ````
+
+```{admonition} Übung 8.6
+:class: miniexercise, vernetzend
+a) Gegeben seien die komplexen Zahlen
+
+$$z_1=\frac{1+3\mathrm{i}}{1+\mathrm{i}}\qquad\text{und}\qquad z_2=(2-\mathrm{i})\cdot(1+3\mathrm{i}).$$
+
+(i) Bestimmen Sie die Normalform von $z_1$ und $z_2$.
+
+(ii) Zeichnen Sie $z_1$ und $z_2$ in die Gaußsche Zahlenebene ein.
+
+(iii) Entscheiden Sie ohne weitere Rechnung, welche der beiden Zahlen den größeren Betrag hat. Begründen Sie Ihre Antwort.
+
+b) Gegeben sei die komplexe Zahl
+
+$$z_3=\frac{1}{2}-\frac{\sqrt{3}}{2}\,\mathrm{i}.$$
+
+(i) Geben Sie $z_3$ in Exponentialform $r\,\mathrm{e}^{\mathrm{i}\varphi}$ mit $\varphi\in[0,2\pi)$ an.
+
+(ii) Berechnen Sie $z_3^{4}$ und geben Sie das Ergebnis in Normalform an.
+
+Hinweis: Es ist $\cos\left(\frac{\pi}{3}\right)=\frac{1}{2}$.
+```
+
+`````{admonition} Lösung
+:class: miniexercise, toggle
+
+a) (i) $z_1=2+\mathrm{i}$, $z_2=5+5\mathrm{i}$
+
+(ii) siehe {numref}`Abb. %s <uebung_8_6_zahlenebene>`
+
+(iii) $z_2$ hat den größeren Betrag.
+
+b) (i) $z_3=\mathrm{e}^{\mathrm{i}\frac{5\pi}{3}}$
+
+(ii) $z_3^{4}=-\dfrac{1}{2}+\dfrac{\sqrt{3}}{2}\,\mathrm{i}$
+
+````{dropdown} Lösungsweg a)
+(i) Einen Bruch bringt man in Normalform, indem man mit dem konjugiert Komplexen des Nenners erweitert. Für $z_1$ wird also mit $1-\mathrm{i}$ erweitert:
+
+$$
+\begin{aligned}
+z_1&=\frac{1+3\mathrm{i}}{1+\mathrm{i}}\cdot\frac{1-\mathrm{i}}{1-\mathrm{i}}=\frac{1-\mathrm{i}+3\mathrm{i}-3\mathrm{i}^{2}}{1-\mathrm{i}^{2}} \\
+&=\frac{1+2\mathrm{i}+3}{1+1}=\frac{4+2\mathrm{i}}{2}=2+\mathrm{i}
+\end{aligned}
+$$
+
+Für $z_2$ wird ausmultipliziert, mit $\mathrm{i}^{2}=-1$:
+
+$$z_2=(2-\mathrm{i})\cdot(1+3\mathrm{i})=2+6\mathrm{i}-\mathrm{i}-3\mathrm{i}^{2}=2+5\mathrm{i}+3=5+5\mathrm{i}$$
+
+(ii) Der Realteil wird auf der waagerechten, der Imaginärteil auf der senkrechten Achse abgetragen.
+
+```{figure} pics/uebung_8_6_zahlenebene.svg
+---
+width: 50%
+name: uebung_8_6_zahlenebene
+---
+Lage von $z_1=2+\mathrm{i}$ und $z_2=5+5\mathrm{i}$ in der Gaußschen Zahlenebene
+(Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
+```
+
+(iii) Der Betrag $|z|$ ist der Abstand von $z$ zum Ursprung. In der Zeichnung liegt $z_2$ deutlich weiter vom Ursprung entfernt als $z_1$. Also hat $z_2$ den größeren Betrag.
+
+Man kann es auch ohne Zeichnung begründen. Der Betrag eines Produkts ist das Produkt der Beträge, $|w_1\cdot w_2|=|w_1|\cdot|w_2|$. Außerdem ist $|2-\mathrm{i}|=|2+\mathrm{i}|=|z_1|$. Damit ist
+
+$$|z_2|=|2-\mathrm{i}|\cdot|1+3\mathrm{i}|=|z_1|\cdot|1+3\mathrm{i}|>|z_1|,$$
+
+denn $|1+3\mathrm{i}|>1$.
+
+(nicht gefragt:) Mit Zahlen ist $|z_1|=\sqrt{2^{2}+1^{2}}=\sqrt{5}\approx2{,}24$ und $|z_2|=\sqrt{5^{2}+5^{2}}=\sqrt{50}=5\sqrt{2}\approx7{,}07$.
+````
+
+````{dropdown} Lösungsweg b)
+(i) Für $z=x+\mathrm{i}y$ ist der Betrag $r=\sqrt{x^{2}+y^{2}}$. Hier ist
+
+$$r=\left|z_3\right|=\sqrt{\left(\frac{1}{2}\right)^{2}+\left(-\frac{\sqrt{3}}{2}\right)^{2}}=\sqrt{\frac{1}{4}+\frac{3}{4}}=1.$$
+
+$z_3$ liegt also auf dem Einheitskreis. Wegen $x=\frac{1}{2}>0$ und $y=-\frac{\sqrt{3}}{2}<0$ liegt $z_3$ im 4. Quadranten. Dort ist $\varphi=\arctan\left(\frac{y}{x}\right)+2\pi$:
+
+$$
+\begin{aligned}
+\varphi&=\arctan\left(\frac{-\frac{\sqrt{3}}{2}}{\frac{1}{2}}\right)+2\pi=\arctan\left(-\sqrt{3}\right)+2\pi \\
+&=-\frac{\pi}{3}+2\pi=\frac{5\pi}{3}
+\end{aligned}
+$$
+
+Probe mit dem Hinweis: $\cos\left(\frac{5\pi}{3}\right)=\cos\left(-\frac{\pi}{3}\right)=\frac{1}{2}=x$. ✓
+
+Also ist
+
+$$z_3=\mathrm{e}^{\mathrm{i}\frac{5\pi}{3}}.$$
+
+(ii) In der Exponentialform wird potenziert, indem man den Betrag potenziert und den Winkel mit dem Exponenten multipliziert: $\left(r\,\mathrm{e}^{\mathrm{i}\varphi}\right)^{n}=r^{n}\,\mathrm{e}^{\mathrm{i}n\varphi}$. Hier ist
+
+$$z_3^{4}=1^{4}\cdot\mathrm{e}^{\mathrm{i}\cdot4\cdot\frac{5\pi}{3}}=\mathrm{e}^{\mathrm{i}\frac{20\pi}{3}}.$$
+
+Da sich der Winkel nach jeder vollen Umdrehung $2\pi$ wiederholt, ziehen wir Vielfache von $2\pi$ ab. Wegen $\frac{20\pi}{3}=6\pi+\frac{2\pi}{3}$ ist
+
+$$z_3^{4}=\mathrm{e}^{\mathrm{i}\frac{2\pi}{3}}=\cos\left(\frac{2\pi}{3}\right)+\mathrm{i}\sin\left(\frac{2\pi}{3}\right)=-\frac{1}{2}+\frac{\sqrt{3}}{2}\,\mathrm{i}.$$
+````
+`````
