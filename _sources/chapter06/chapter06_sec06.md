@@ -140,7 +140,7 @@ Manchmal wird eine solche Matrix auch **schiefsymmetrische Matrix** genannt.
 
 Ein Beispiel für eine schiefsymmetrische Matrix ist die Matrix
 
-$$\begin{pmatrix} 2 & 3.5 & -1 \\ -3.5 & 4 & 0 \\ 1 & 0 & 17 \end{pmatrix}.$$
+$$\begin{pmatrix} 0 & 3.5 & -1 \\ -3.5 & 0 & 0 \\ 1 & 0 & 0 \end{pmatrix}.$$
 
 ## Zerlegung in symmetrische und antisymmetrische Matrix
 
