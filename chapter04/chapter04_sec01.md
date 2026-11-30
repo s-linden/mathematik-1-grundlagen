@@ -1,4 +1,4 @@
-# 4.1 Basis und Dimension
+# 4.1 Basis und Dimension\*
 
 In diesem Kapitel werden wir uns mit den grundlegenden Konzepten Basis und
 Dimension von Vektorräumen beschäftigen. Beide Konzepte basieren auf der
