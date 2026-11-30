@@ -45,7 +45,7 @@ $\mathbf{A}$, wie die folgende Animation zeigt.
 width: 35%
 name: Matrix_transpose
 ---
-Transponieren durch Spiegeln an der Hauptdiagonalen: Die Zeilen von $\mathbf{A}$ werden zu den Spalten von $\mathbf{A}^{T}$
+Transponieren durch Spiegeln an der Hauptdiagonalen: Die Spalten von $\mathbf{A}$ werden zu den Zeilen von $\mathbf{A}^{T}$
 (Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
 
