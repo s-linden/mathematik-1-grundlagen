@@ -313,7 +313,7 @@ $$z_3=\frac{1}{2}-\frac{\sqrt{3}}{2}\,\mathrm{i}.$$
 
 (ii) Berechnen Sie ${z_3}^{4}$ und geben Sie das Ergebnis in Normalform an.
 
-Hinweis: Es ist $\cos\left(\frac{\pi}{3}\right)=\frac{1}{2}$.
+Hinweis: Es ist $\cos\left(\frac{\pi}{3}\right)=\frac{1}{2}$, $\cos\left(\frac{2\pi}{3}\right)=-\frac{1}{2}$ und $\sin\left(\frac{2\pi}{3}\right)=\frac{\sqrt{3}}{2}$.
 ```
 
 `````{admonition} Lösung
@@ -389,7 +389,7 @@ $$z_3=\mathrm{e}^{\mathrm{i}\frac{5\pi}{3}}.$$
 
 $${z_3}^{4}=1^{4}\cdot\mathrm{e}^{\mathrm{i}\cdot4\cdot\frac{5\pi}{3}}=\mathrm{e}^{\mathrm{i}\frac{20\pi}{3}}.$$
 
-Da sich der Winkel nach jeder vollen Umdrehung $2\pi$ wiederholt, ziehen wir Vielfache von $2\pi$ ab. Wegen $\frac{20\pi}{3}=6\pi+\frac{2\pi}{3}$ ist
+Da sich der Winkel nach jeder vollen Umdrehung $2\pi$ wiederholt, ziehen wir Vielfache von $2\pi$ ab. Wegen $\frac{20\pi}{3}=6\pi+\frac{2\pi}{3}$ ist mit den Werten aus dem Hinweis
 
 $${z_3}^{4}=\mathrm{e}^{\mathrm{i}\frac{2\pi}{3}}=\cos\left(\frac{2\pi}{3}\right)+\mathrm{i}\sin\left(\frac{2\pi}{3}\right)=-\frac{1}{2}+\frac{\sqrt{3}}{2}\,\mathrm{i}.$$
 ````
