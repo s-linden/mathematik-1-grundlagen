@@ -1,4 +1,4 @@
-# 5.6 Winkel
+# 5.6 Winkel zwischen Geraden und Ebenen
 
 Schneiden sich Gerade und Gerade oder Gerade und Ebene in einem Schnittpunkt
 bzw. Ebene und Ebene in einer Schnittgeraden, ist die Frage interessant, welchen

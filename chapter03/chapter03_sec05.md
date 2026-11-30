@@ -1,4 +1,4 @@
-# 3.5 Betrag Vektor und Abstand Punkte
+# 3.5 Beträge von Vektoren und Abstände zwischen Punkten
 
 Nachdem wir im letzten Abschnitt Punkte und Vektoren miteinander verbunden haben,
 führen wir nun noch den Betrag von Vektoren ein. Streng genommen, wird so aus dem

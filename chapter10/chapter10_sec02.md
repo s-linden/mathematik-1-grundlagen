@@ -1,4 +1,4 @@
-# 10.2 Ableitung von elementaren Funktionen
+# 10.2 Ableitungen elementarer Funktionen
 
 Es ist umständlich, den Differentialquotienten zu berechnen. Glücklicherweise
 sind für viele wichtige Funktionen die Ableitungen schon bekannt.

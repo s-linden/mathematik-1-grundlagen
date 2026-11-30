@@ -1,4 +1,4 @@
-# 5.4 Lagebeziehungen Geraden und Ebenen
+# 5.4 Lagebeziehungen von Geraden und Ebenen
 
 Nun werden wir uns mit der Lagebeziehung von Geraden und Ebenen beschäftigen.
 Dabei berücksichtigen wir die drei möglichen Kombinationen:

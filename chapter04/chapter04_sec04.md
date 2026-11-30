@@ -1,4 +1,4 @@
-# 4.4 Anwendungen Skalarprodukt
+# 4.4 Anwendungen des Skalarprodukts
 
 In Physik und Technischer Mechanik wird das Skalarprodukt häufig in seiner
 geometrischen Interpretation genutzt, da es zahlreiche Anwendungen hat. Im

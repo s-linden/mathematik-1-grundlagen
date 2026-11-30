@@ -1,4 +1,4 @@
-# 4.3 Geometrische Interpretation Skalarprodukt
+# 4.3 Geometrische Interpretation des Skalarprodukts
 
 In diesem Kapitel werden wir das Skalarprodukt für Vektoren in der Geometrie
 anwenden. Wir setzen ein kartesisches, dreidimensionales Koordinatensystem
