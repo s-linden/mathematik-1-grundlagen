@@ -108,7 +108,7 @@ eine Spiegelung hinweist.
 Jede orthogonale Matrix ist invertierbar, und ihre Inverse ist gleich ihrer
 Transponierten:
 
-   $$\mathbf{A}^{-1} = \mathbf{A}^{T}.$$
+$$\mathbf{Q}^{-1} = \mathbf{Q}^{T}.$$
 
 Diese Eigenschaft und auch die anderen werden in dem folgenden Video demonstriert.
 
