@@ -86,7 +86,7 @@ $$\mathbf{R}^T(\varphi)\cdot \mathbf{R}(\varphi) =
 Wird eine orthogonale Matrix $\mathbf{Q}$ mit einem Vektor multipliziert, ändert
 sich seine Länge nicht. Es gilt also
 
-$$\|\mathbf{Q}\cdot\vec{x}\| = \|\vec{x}\|.$$
+$$\left|\mathbf{Q}\cdot\vec{x}\right| = \left|\vec{x}\right|.$$
 
 Auch der Winkel zwischen zwei Vektoren bleibt erhalten. Es gilt
 
