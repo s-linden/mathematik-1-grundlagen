@@ -25,14 +25,17 @@ Dazu greifen wir auf das Spatprodukt aus Abschnitt 4.6 zurück.
 Die drei Spalten einer $(3\times 3)$-Matrix können wir als drei Vektoren
 $\vec{a}$, $\vec{b}$ und $\vec{c}$ im $\mathbb{R}^3$ auffassen:
 
-$$\mathbf{A} = \Bigg(\underbrace{\begin{matrix} a_{11} \\ a_{21} \\ a_{31} \end{matrix}}_{\vec{a}}\quad\underbrace{\begin{matrix} a_{12} \\ a_{22} \\ a_{32} \end{matrix}}_{\vec{b}}\quad\underbrace{\begin{matrix} a_{13} \\ a_{23} \\ a_{33} \end{matrix}}_{\vec{c}}\Bigg).$$
+$$\mathbf{A} = \Bigg(\underbrace{\begin{matrix} {\color{#005A94} a_{11}} \\ {\color{#005A94} a_{21}} \\ {\color{#005A94} a_{31}} \end{matrix}}_{\color{#005A94} \vec{a}}\quad\underbrace{\begin{matrix} {\color{#C00000} a_{12}} \\ {\color{#C00000} a_{22}} \\ {\color{#C00000} a_{32}} \end{matrix}}_{\color{#C00000} \vec{b}}\quad\underbrace{\begin{matrix} {\color{#2E7D32} a_{13}} \\ {\color{#2E7D32} a_{23}} \\ {\color{#2E7D32} a_{33}} \end{matrix}}_{\color{#2E7D32} \vec{c}}\Bigg).$$
 
 Diese drei Vektoren spannen einen Spat auf ({numref}`Abb. %s <spat>`). Sein
 orientiertes Volumen ist das Spatprodukt
-$\left(\vec{a}\times\vec{b}\right)\cdot\vec{c}$. Genau diese Zahl ist die
+$\left(\vec{a}\times\vec{b}\right)\cdot\vec{c}$, worin $\vec{a}$ die Komponenten $(a_{11}, a_{21}, a_{31})$ hat, $\vec{b}$ die Komponenten $(a_{12}, a_{22}, a_{32})$ und $\vec{c}$ die Komponenten $(a_{13}, a_{23}, a_{33})$. Genau diese Zahl ist die
 Determinante von $\mathbf{A}$:
 
-$$\det(\mathbf{A}) = \left(\vec{a}\times\vec{b}\right)\cdot\vec{c}.$$
+```{math}
+:label: chap07sec01_det_spatprodukt
+\det(\mathbf{A}) = \left(\vec{a}\times\vec{b}\right)\cdot\vec{c}.
+```
 
 Die Determinante einer $(3\times 3)$-Matrix ist also das orientierte Volumen
 des Spats, den ihre Spalten aufspannen.
@@ -62,6 +65,10 @@ Dann bildet man sechs Produkte aus je drei Faktoren entlang der Diagonalen:
 Insgesamt gilt also
 
 $$\det(\mathbf{A}) = a\cdot e\cdot i + b\cdot f\cdot g + c\cdot d\cdot h - c\cdot e\cdot g - a\cdot f\cdot h - b\cdot d\cdot i.$$
+
+Dies ist einfach das Spatprodukt {eq}`chap07sec01_det_spatprodukt` mit den Vektoren
+
+$$\vec{a}=\begin{pmatrix} a \\ d \\ g \end{pmatrix},\qquad \vec{b}=\begin{pmatrix} b \\ e \\ h \end{pmatrix}\qquad\text{und}\qquad \vec{c}=\begin{pmatrix} c \\ f \\ i \end{pmatrix}.$$
 
 Wir betrachten ein Beispiel. Für die Matrix
 
