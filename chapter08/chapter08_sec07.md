@@ -307,13 +307,13 @@ $$z_1=\frac{1+3\mathrm{i}}{1+\mathrm{i}}\qquad\text{und}\qquad z_2=(2-\mathrm{i}
 
 b) Gegeben sei die komplexe Zahl
 
-$$z_3=\frac{1}{2}-\frac{\sqrt{3}}{2}\,\mathrm{i}.$$
+$$z_3=\frac{\sqrt{2}}{2}+\frac{\sqrt{2}}{2}\,\mathrm{i}.$$
 
 (i) Geben Sie $z_3$ in Exponentialform $r\,\mathrm{e}^{\mathrm{i}\varphi}$ mit $\varphi\in[0,2\pi)$ an.
 
-(ii) Berechnen Sie ${z_3}^{3}$.
+(ii) Berechnen Sie ${z_3}^{4}$.
 
-Hinweis: Es ist $\cos\left(\frac{\pi}{3}\right)=\frac{1}{2}$.
+Hinweis: Es ist $\cos\left(\frac{\pi}{4}\right)=\frac{\sqrt{2}}{2}$.
 ```
 
 `````{admonition} Lösung
@@ -325,9 +325,9 @@ a) (i) $z_1=2+\mathrm{i}$, $z_2=5+5\mathrm{i}$
 
 (iii) $z_2$ hat den größeren Betrag.
 
-b) (i) $z_3=\mathrm{e}^{\mathrm{i}\frac{5\pi}{3}}$
+b) (i) $z_3=\mathrm{e}^{\mathrm{i}\frac{\pi}{4}}$
 
-(ii) ${z_3}^{3}=-1$
+(ii) ${z_3}^{4}=-1$
 
 ````{dropdown} Lösungsweg a)
 (i) Einen Bruch bringt man in Normalform, indem man mit dem konjugiert Komplexen des Nenners erweitert. Für $z_1$ wird also mit $1-\mathrm{i}$ erweitert:
@@ -368,26 +368,18 @@ denn $|1+3\mathrm{i}|>1$.
 ````{dropdown} Lösungsweg b)
 (i) Für $z=x+\mathrm{i}y$ ist der Betrag $r=\sqrt{x^{2}+y^{2}}$. Hier ist
 
-$$r=\left|z_3\right|=\sqrt{\left(\frac{1}{2}\right)^{2}+\left(-\frac{\sqrt{3}}{2}\right)^{2}}=\sqrt{\frac{1}{4}+\frac{3}{4}}=1.$$
+$$r=\left|z_3\right|=\sqrt{\left(\frac{\sqrt{2}}{2}\right)^{2}+\left(\frac{\sqrt{2}}{2}\right)^{2}}=\sqrt{\frac{2}{4}+\frac{2}{4}}=1.$$
 
-$z_3$ liegt also auf dem Einheitskreis. Für Punkte auf dem Einheitskreis ist der Realteil der Cosinus und der Imaginärteil der Sinus des Winkels:
+$z_3$ liegt also auf dem Einheitskreis. Für Punkte auf dem Einheitskreis ist der Realteil der Cosinus des Winkels:
 
-$$\cos(\varphi)=x=\frac{1}{2}\qquad\text{und}\qquad\sin(\varphi)=y=-\frac{\sqrt{3}}{2}.$$
+$$\cos(\varphi)=x=\frac{\sqrt{2}}{2}$$
 
-Nach dem Hinweis ist $\cos\left(\frac{\pi}{3}\right)=\frac{1}{2}$. Der Winkel $\frac{\pi}{3}$ gehört aber zu einem Punkt im 1. Quadranten. Wegen $x>0$ und $y<0$ liegt $z_3$ dagegen im 4. Quadranten. Er ist das Spiegelbild dieses Punktes an der reellen Achse. Den Winkel erhält man deshalb, indem man $\frac{\pi}{3}$ von einer vollen Umdrehung abzieht:
+Wegen $x>0$ und $y>0$ liegt $z_3$ im 1. Quadranten. Mit dem Hinweis ist deshalb $\varphi=\frac{\pi}{4}$, also
 
-$$\varphi=2\pi-\frac{\pi}{3}=\frac{5\pi}{3}$$
-
-Also ist
-
-$$z_3=\mathrm{e}^{\mathrm{i}\frac{5\pi}{3}}.$$
+$$z_3=\mathrm{e}^{\mathrm{i}\frac{\pi}{4}}.$$
 
 (ii) In der Exponentialform wird potenziert, indem man den Betrag potenziert und den Winkel mit dem Exponenten multipliziert: $\left(r\,\mathrm{e}^{\mathrm{i}\varphi}\right)^{n}=r^{n}\,\mathrm{e}^{\mathrm{i}n\varphi}$. Hier ist
 
-$${z_3}^{3}=1^{3}\cdot\mathrm{e}^{\mathrm{i}\cdot3\cdot\frac{5\pi}{3}}=\mathrm{e}^{\mathrm{i}\,5\pi}.$$
-
-Da sich der Winkel nach jeder vollen Umdrehung $2\pi$ wiederholt, ziehen wir Vielfache von $2\pi$ ab. Wegen $5\pi=4\pi+\pi$ ist
-
-$${z_3}^{3}=\mathrm{e}^{\mathrm{i}\pi}=\cos\left(\pi\right)+\mathrm{i}\sin\left(\pi\right)=-1+\mathrm{i}\cdot0=-1.$$
+$${z_3}^{4}=1^{4}\cdot\mathrm{e}^{\mathrm{i}\cdot4\cdot\frac{\pi}{4}}=\mathrm{e}^{\mathrm{i}\pi}=\cos\left(\pi\right)+\mathrm{i}\sin\left(\pi\right)=-1+\mathrm{i}\cdot0=-1.$$
 ````
 `````
