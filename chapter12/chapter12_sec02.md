@@ -4,7 +4,7 @@
 
 ```{admonition} Lernziele
 :class: goals
-* Sie können mit Hilfe der Stammfunktionen ein **bestimmtes Integral** der
+* Sie können mithilfe der Stammfunktionen ein **bestimmtes Integral** der
   Funktion $f$ in einem Intervall $[a,b]$ berechnen (Hauptsatz der Differential-
   und Integralrechnung).
 * Sie wissen, wie das bestimmte Integral mathematisch abgekürzt wird, nämlich
@@ -27,7 +27,7 @@ Berechnung von Flächeninhalten, Längen von Kurven und Volumen von
 Rotationskörpern.
 
 Der sogenannte **Hauptsatz der Differential- und Integralrechnung** sagt aus,
-dass das bestimmte Integral mit Hilfe von Stammfunktionen folgendermaßen
+dass das bestimmte Integral mithilfe von Stammfunktionen folgendermaßen
 berechnet wird.
 
 ```{admonition} Wie wird das bestimmte Integral berechnet?

@@ -167,5 +167,5 @@ clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" refe
 In diesem Kapitel haben wir den Betrag/Länge eines Vektors kennengelernt. Zum
 einen wird der Betrag benötigt, um bei technischen Problemen die Größe eines
 Vektors zu bestimmen (z.B. Größe/Stärke der Kraft), zum anderen werden Vektoren
-häufig normiert, um nur die Richtung anzugeben. Mit Hilfe des Betrages können
+häufig normiert, um nur die Richtung anzugeben. Mithilfe des Betrages können
 wir darüber hinaus den Abstand oder den Mittelpunkt zweier Punkte berechnen.

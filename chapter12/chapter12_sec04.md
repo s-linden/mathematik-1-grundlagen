@@ -26,8 +26,11 @@ v'(x) \, dx = \big[u(x)\cdot v(x)\big]_{a}^{b}
 
 Die partielle Integration kann durch folgende Formel ausgedrückt werden:
 
-$$\int_{a}^{b} u(x) \cdot v'(x) \, dx = \big[u(x)\cdot v(x)\big]_{a}^{b}
-- \int_{a}^{b} u'(x) \cdot v(x) \, dx.$$
+```{math}
+:label: chap12sec04_partielle_integration
+\int_{a}^{b} u(x) \cdot v'(x) \, dx = \big[u(x)\cdot v(x)\big]_{a}^{b}
+- \int_{a}^{b} u'(x) \cdot v(x) \, dx.
+```
 
 Hierbei sind $u(x)$ und $v(x)$ zwei Funktionen, deren Produkt integriert werden
 soll, und $u'(x)$ und $v'(x)$ sind die Ableitungen von $u(x)$ und $v(x)$.
@@ -48,7 +51,7 @@ Stammfunktion $v$ von $v^{\prime}$ ausgerechnet:
 
 $$u^{\prime}(x) = 2 \quad \text{ und } \quad v(x)=-\cos(x).$$
 
-Das wird alles in die obige Formel eingesetzt:
+Einsetzen in {eq}`chap12sec04_partielle_integration`:
 
 $$\int_{0}^{\pi} \sin(x)\cdot 2x \, dx = \big[2x \cdot \left(-\cos(x)\right)\big]_{0}^{\pi} -
 \int_{0}^{\pi} 2 \cdot (-\cos(x)) \, dx.$$

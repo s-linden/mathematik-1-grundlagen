@@ -1,7 +1,7 @@
 # 3.3 Vektoren in der Geometrie
 
 n-Tupel können in der Geometrie genutzt werden, um die Position von Punkten in
-einem Koordinatensystem zu beschreiben. Mit Hilfe von Vektoren können in der
+einem Koordinatensystem zu beschreiben. Mithilfe von Vektoren können in der
 Geometrie Bewegungen dargestellt werden. n-Tupel zusammen mit Vektoren sind
 daher ein mächtiges Werkzeug, um geometrische Probleme zu beschreiben und zu
 lösen.

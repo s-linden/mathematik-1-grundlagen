@@ -178,5 +178,5 @@ encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Zusammenfassung und Ausblick
 
-Mit Hilfe von Funktionsgrenzwerten werden wir im nächsten Kapitel klären, ob
+Mithilfe von Funktionsgrenzwerten werden wir im nächsten Kapitel klären, ob
 eine Funktion stetig ist oder nicht.

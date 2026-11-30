@@ -1,7 +1,7 @@
 # 7.2 Inverse Matrizen
 
-In dem vorangegangenen Kapitel haben wir die Determinante kennengelernt. Mit
-Hilfe der Determinante können wir beispielsweise entscheiden, ob ein lineares
+In dem vorangegangenen Kapitel haben wir die Determinante kennengelernt. Mithilfe
+ der Determinante können wir beispielsweise entscheiden, ob ein lineares
 Gleichungssystem eindeutig lösbar ist oder nicht. Dazu behandeln wir in diesem
 Kapitel das Thema inverse Matrizen.
 
@@ -61,26 +61,29 @@ $$\begin{pmatrix} 2 & 3 \\ 1 & 5 \end{pmatrix} \cdot
 Das Ergebnis ist die Einheitsmatrix der Dimension $(2\times 2)$. Tatsächlich ist
 das auch die Definition der inversen Matrix.
 
-```{admonition} Was ist ... die inverse Matrix?
+````{admonition} Was ist ... die inverse Matrix?
 :class: note
 Die inverse Matrix $\mathbf{A}^{-1}$ einer quadratischen Matrix $\mathbf{A}$ ist
 ebenfalls eine quadratische Matrix, die wenn sie mit der ursprünglichen Matrix
 multipliziert wird, die Einheitsmatrix $\mathbf{E}$ ergibt:
 
-$$\mathbf{A}^{-1}\cdot \mathbf{A} = \mathbf{E}.$$
+```{math}
+:label: chap07sec02_inverse_definition
+\mathbf{A}^{-1}\cdot \mathbf{A} = \mathbf{E}.
 ```
+````
 
 ## Inverse Matrix von $(n\times n)$-Matrizen
 
-Die obige Definition einer inversen Matrix ist für alle quadratischen Matrizen
+Die Definition {eq}`chap07sec02_inverse_definition` einer inversen Matrix ist für alle quadratischen Matrizen
 gültig. Auch bei einer quadratischen $(n\times n)$-Matrix $\mathbf{A}$ ist also
 die inverse Matrix $\mathbf{A}^{-1}$ diejenige Matrix, für die dann
 $\mathbf{A}^{-1}\cdot\mathbf{A}=\mathbf{E}$ gilt. Leider gibt es keine so schöne
 einfache Formel zur Berechnung der Inversen. Die Berechnung der Inversen einer
 $(n\times n)$-Matrix ist aufwändiger als bei $(2\times 2)$-Matrizen und erfordert
 in der Regel eine systematische Methode. Eines der bekanntesten Verfahren ist
-der Gauß-Algorithmus, den wir auch schon {doc}`zur Lösung eines linearen
-Gleichungssystems <../chapter05/chapter05_sec03>` kennengelernt haben.
+der Gauß-Algorithmus, den wir auch schon zur Lösung eines linearen
+Gleichungssystems kennengelernt haben ({doc}`Abschnitt 5.3 <../chapter05/chapter05_sec03>`).
 
 Das Gauß-Verfahren funktioniert durch das Anwenden von elementaren
 Zeilenumformungen auf die Matrix $\mathbf{A}$, bis sie in die Einheitsmatrix

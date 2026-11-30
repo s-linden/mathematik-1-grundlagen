@@ -125,9 +125,10 @@ muss die **charakteristische Gleichung** gelöst werden. Diese ergibt sich aus
 der Determinante der Matrix $\mathbf{A} - \lambda \mathbf{E} $, wobei
 $\mathbf{E}$ die Einheitsmatrix ist. Die charakteristische Gleichung lautet:
 
-$$
+```{math}
+:label: chap07sec05_charakteristische_gleichung
 \det(\mathbf{A} - \lambda \mathbf{E}) = 0.
-$$
+```
 
 Für eine Matrix $\mathbf{A} = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$
 ergibt sich die charakteristische Gleichung zu:
@@ -200,8 +201,8 @@ $$
 gelöst wird. Dies führt auf ein lineares Gleichungssystem, dessen Lösungen die
 Eigenvektoren der Matrix $\mathbf{A}$ sind.
 
-Wir demonstrieren die Vorgehensweise an dem obige Beispiel. Mit Hilfe der
-charakteristischen Gleichung haben wir bereits zu der Matrix
+Wir demonstrieren die Vorgehensweise an dem obige Beispiel. Mithilfe der
+charakteristischen Gleichung {eq}`chap07sec05_charakteristische_gleichung` haben wir bereits zu der Matrix
 
 $$\mathbf{A} = \begin{pmatrix} 6 & 2 \\ 2 & 3 \end{pmatrix}.$$
 

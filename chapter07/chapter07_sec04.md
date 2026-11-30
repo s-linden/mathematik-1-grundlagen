@@ -3,7 +3,7 @@
 Die Lösung linearer Gleichungssysteme haben wir im 5. Part kennengelernt als es
 darum ging, Schnitte von Geraden und Ebenen zu bestimmen. Da wir
 dreidimensionale Räume betrachtet haben, bestanden die linearen Gleichungssyteme
-aus drei Gleichungen. Mit Hilfe der Matrizenrechnung können auch größere Systeme
+aus drei Gleichungen. Mithilfe der Matrizenrechnung können auch größere Systeme
 effizient und systematisch gelöst werden. In diesem Kapitel lernen wir, wie
 lineare Gleichungssysteme durch die Anwendung von Matrizen und deren Inversen
 gelöst werden können.
@@ -12,7 +12,7 @@ gelöst werden können.
 
 ```{admonition} Lernziele
 :class: goals
-* Sie verstehen, wie lineare Gleichungssysteme mit Hilfe von Matrizen
+* Sie verstehen, wie lineare Gleichungssysteme mithilfe von Matrizen
   dargestellt werden können.
 * Sie können eine inverse Matrix dazu benutzen, ein lineares Gleichungssystem zu
   lösen.
@@ -134,7 +134,7 @@ x_3
 \end{pmatrix}.
 $$
 
-## Lösung des linearen Gleichungssystems mit Hilfe der inversen Matrix
+## Lösung des linearen Gleichungssystems mithilfe der inversen Matrix
 
 Um das zuvor dargestellte lineare Gleichungssystem zu lösen, können wir die
 Inverse der Koeffizientenmatrix $ \mathbf{A}$ berechnen, sofern

@@ -91,7 +91,7 @@ folgende Matrix symmetrisch:
 
 $$\begin{pmatrix} 2 & 3{,}5 & -1 \\ 3{,}5 & 4 & 0 \\ -1 & 0 & 17 \end{pmatrix}.$$
 
-Mit Hilfe der Definition der transponierten Matrix können wir eine symmetrische
+Mithilfe der Definition der transponierten Matrix können wir eine symmetrische
 Matrix auch folgendermaßen spezifizieren.
 
 ```{admonition} Was ist ... eine symmetrische Matrix?

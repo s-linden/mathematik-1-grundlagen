@@ -111,7 +111,7 @@ Auch die letzte Gleichung ist erfüllt, die Werte für s und t sind also Lösung
 
 $$\overrightarrow{OS}=\vec{x}_{2}(1)=\begin{pmatrix} -1 \\ -2 \\ 3 \end{pmatrix}+1\cdot\begin{pmatrix} 4 \\ 6 \\ -3 \end{pmatrix}=\begin{pmatrix} 3 \\ 4 \\ 0 \end{pmatrix}$$
 
-Der Schnittwinkel lässt sich mit Hilfe der Richtungsvektoren $\vec{u}_{1}=(2,\,2,\,1)$ und $\vec{u}_{2}=(4,\,6,\,-3)$ bestimmen.
+Der Schnittwinkel lässt sich mithilfe der Richtungsvektoren $\vec{u}_{1}=(2,\,2,\,1)$ und $\vec{u}_{2}=(4,\,6,\,-3)$ bestimmen.
 
 $$
 \begin{aligned}
