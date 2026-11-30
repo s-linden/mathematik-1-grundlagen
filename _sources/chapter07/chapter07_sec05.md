@@ -27,6 +27,95 @@ Dies bedeutet, dass die Wirkung der Matrix $\mathbf{A}$ auf den Vektor $\vec{v}$
 lediglich eine Streckung oder Stauchung des Vektors um den Faktor $\lambda$
 darstellt, ohne dessen Richtung zu verändern.
 
+````{dropdown} Geometrische Bedeutung
+:class-container: ohne-formelnummern
+
+Eine Matrix $\mathbf{A}$ können wir als Abbildung auffassen: Sie macht aus jedem
+Vektor $\vec{x}$ einen neuen Vektor $\mathbf{A}\vec{x}$. Für die meisten Vektoren
+ändert sich dabei nicht nur die Länge, sondern auch die Richtung.
+Eigenvektoren sind die Ausnahme: Sie bleiben auf ihrer Ursprungsgeraden und
+werden nur um den Faktor $\lambda$ gestreckt oder gestaucht.
+
+Wir sehen uns das an der Matrix
+
+$$\mathbf{A} = \begin{pmatrix} 6 & 2 \\ 2 & 3 \end{pmatrix}$$
+
+an, deren Eigenwerte und Eigenvektoren wir weiter unten ausrechnen. Für den
+Vektor $\vec{u}$ in Richtung der $1$-Achse gilt
+
+$$\mathbf{A}\vec{u} = \begin{pmatrix} 6 & 2 \\ 2 & 3 \end{pmatrix}\cdot\begin{pmatrix} 1 \\ 0 \end{pmatrix} = \begin{pmatrix} 6 \\ 2 \end{pmatrix}.$$
+
+Der Vektor $\mathbf{A}\vec{u}$ zeigt in eine andere Richtung als $\vec{u}$. Für
+die Vektoren
+
+$$\vec{v}_1 = \begin{pmatrix} 2 \\ 1 \end{pmatrix} \qquad\text{und}\qquad \vec{v}_2 = \begin{pmatrix} 1 \\ -2 \end{pmatrix}$$
+
+erhalten wir dagegen
+
+$$\mathbf{A}\vec{v}_1 = \begin{pmatrix} 14 \\ 7 \end{pmatrix} = 7\cdot\vec{v}_1 \qquad\text{und}\qquad \mathbf{A}\vec{v}_2 = \begin{pmatrix} 2 \\ -4 \end{pmatrix} = 2\cdot\vec{v}_2.$$
+
+Die Matrix streckt $\vec{v}_1$ um den Faktor $7$ und $\vec{v}_2$ um den Faktor
+$2$, ohne ihre Richtung zu ändern ({numref}`Abb. %s <eigenvektoren_geometrie>`).
+$\vec{v}_1$ ist also ein Eigenvektor zum Eigenwert $\lambda_1 = 7$ und
+$\vec{v}_2$ ein Eigenvektor zum Eigenwert $\lambda_2 = 2$.
+
+```{figure} pics/eigenvektoren_geometrie.svg
+---
+width: 480px
+name: eigenvektoren_geometrie
+---
+Die Matrix $\mathbf{A}$ dreht den Vektor $\vec{u}$ aus seiner Richtung heraus, die Eigenvektoren $\vec{v}_1$ und $\vec{v}_2$ bleiben auf ihren Geraden und werden nur gestreckt
+(Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
+```
+
+Der Eigenwert gibt an, was mit einem Eigenvektor passiert:
+
+* Bei $\lambda > 1$ wird er gestreckt, bei $0 < \lambda < 1$ gestaucht.
+* Bei $\lambda < 0$ wird er zusätzlich umgeklappt und zeigt in die Gegenrichtung.
+* Bei $\lambda = 0$ wird er auf den Nullvektor abgebildet. Die Matrix drückt
+  dann eine ganze Richtung platt, und ihre Spalten spannen ein plattes
+  Parallelogramm auf. Nach Abschnitt 7.1 ist dann $\det(\mathbf{A}) = 0$.
+
+Ein anschauliches Beispiel liefern Drehungen im Raum. Eine
+$(3\times 3)$-Rotationsmatrix dreht alle Vektoren, bis auf die Vektoren in
+Richtung der Drehachse. Diese bleiben, wo sie sind. Vektoren in Richtung der
+Drehachse sind daher Eigenvektoren der Rotationsmatrix. Der zugehörige
+Eigenwert ist $1$, denn eine Drehung ändert die Länge eines Vektors nicht und
+klappt die Drehachse auch nicht um. Für die Drehung um die $3$-Achse aus
+Übung 7.3 gilt zum Beispiel
+
+$$\begin{pmatrix} \cos\varphi & -\sin\varphi & 0 \\ \sin\varphi & \cos\varphi & 0 \\ 0 & 0 & 1 \end{pmatrix}\cdot\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix} = 1\cdot\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix}.$$
+
+Auch in der Mechanik haben Eigenvektoren eine anschauliche Bedeutung. Der
+Spannungszustand in einem belasteten Bauteil wird durch den
+**Spannungstensor** beschrieben, eine symmetrische Matrix. Im ebenen Fall hat
+er die Form
+
+$$\boldsymbol{\sigma} = \begin{pmatrix} \sigma_x & \tau_{xy} \\ \tau_{xy} & \sigma_y \end{pmatrix}.$$
+
+Schneidet man das Bauteil gedanklich an einer Stelle auf, und ist $\vec{n}$ der
+Normaleneinheitsvektor der Schnittfläche, dann gibt
+$\boldsymbol{\sigma}\cdot\vec{n}$ die Spannung an, die auf diese Schnittfläche
+wirkt. Im Allgemeinen hat sie einen Anteil senkrecht zur Schnittfläche
+(Normalspannung) und einen Anteil in der Schnittfläche (Schubspannung). Ist
+$\vec{n}$ aber ein Eigenvektor von $\boldsymbol{\sigma}$, dann gilt
+$\boldsymbol{\sigma}\cdot\vec{n} = \lambda\cdot\vec{n}$: Die Spannung steht
+senkrecht auf der Schnittfläche, und es gibt keine Schubspannung. Die
+Eigenvektoren heißen deshalb **Hauptspannungsrichtungen**, die Eigenwerte
+**Hauptspannungen**. Die Hauptspannungen sind die größte und die kleinste
+Normalspannung, die an dieser Stelle auftreten. Mit ihnen wird zum Beispiel
+geprüft, ob ein Bauteil der Belastung standhält.
+
+Fassen wir die Matrix $\mathbf{A}$ von oben als ebenen Spannungszustand mit
+$\sigma_x = 6\,\mathrm{MPa}$, $\sigma_y = 3\,\mathrm{MPa}$ und
+$\tau_{xy} = 2\,\mathrm{MPa}$ auf, dann sind die Hauptspannungen
+$7\,\mathrm{MPa}$ und $2\,\mathrm{MPa}$. Sie wirken in den Richtungen
+$\vec{v}_1$ und $\vec{v}_2$. Diese beiden Richtungen stehen senkrecht
+aufeinander, denn $\vec{v}_1\cdot\vec{v}_2 = 2\cdot 1 + 1\cdot(-2) = 0$. Das ist
+kein Zufall: Bei symmetrischen Matrizen stehen Eigenvektoren zu verschiedenen
+Eigenwerten immer senkrecht aufeinander.
+````
+
 ## Wie werden Eigenwerte berechnet?
 
 Um die Eigenwerte $\lambda$ einer $(2\times 2)$-Matrix $\mathbf{A}$ zu berechnen,
