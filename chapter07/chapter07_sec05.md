@@ -41,7 +41,7 @@ Wir sehen uns das an der Matrix
 $$\mathbf{A} = \begin{pmatrix} 6 & 2 \\ 2 & 3 \end{pmatrix}$$
 
 an, deren Eigenwerte und Eigenvektoren wir weiter unten ausrechnen. Für den
-Vektor $\vec{u}$ in Richtung der $1$-Achse gilt
+Einheitsvektor $\vec{u}$ in Richtung der $1$-Achse gilt
 
 $$\mathbf{A}\vec{u} = \begin{pmatrix} 6 & 2 \\ 2 & 3 \end{pmatrix}\cdot\begin{pmatrix} 1 \\ 0 \end{pmatrix} = \begin{pmatrix} 6 \\ 2 \end{pmatrix}.$$
 
