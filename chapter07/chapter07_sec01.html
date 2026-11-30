@@ -560,35 +560,39 @@ des Spats, den ihre Spalten aufspannen.</p>
 <h2>Determinante von <span class="math notranslate nohighlight">\((3\times 3)\)</span>-Matrizen<a class="headerlink" href="#determinante-von-3-times-3-matrizen" title="Link to this heading">#</a></h2>
 <p>Die Determinante gibt es nur für quadratische Matrizen. Sie ordnet jeder
 quadratischen Matrix eine reelle Zahl zu und wird in der Regel mit <span class="math notranslate nohighlight">\(\det\)</span>
-abgekürzt. Für <span class="math notranslate nohighlight">\((3\times 3)\)</span>-Matrizen gibt es ein einfaches Rechenschema, die <strong>Regel von Sarrus</strong>. Für die Matrix</p>
+abgekürzt. Manchmal werden auch zwei senkrechte Striche genommen, die die
+Matrixklammern ersetzen:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-3">
-<span class="eqno">(7.3)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-3" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A} = \begin{pmatrix} a &amp; b &amp; c \\ d &amp; e &amp; f \\ g &amp; h &amp; i \end{pmatrix}\end{split}\]</div>
-<p>schreibt man die ersten beiden Spalten noch einmal rechts neben die Matrix:</p>
+<span class="eqno">(7.3)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-3" title="Link to this equation">#</a></span>\[\begin{split}\det\begin{pmatrix} a &amp; b &amp; c \\ d &amp; e &amp; f \\ g &amp; h &amp; i \end{pmatrix} = \left|\begin{matrix} a &amp; b &amp; c \\ d &amp; e &amp; f \\ g &amp; h &amp; i \end{matrix}\right|.\end{split}\]</div>
+<p>Für <span class="math notranslate nohighlight">\((3\times 3)\)</span>-Matrizen gibt es ein einfaches Rechenschema, die <strong>Regel von Sarrus</strong>. Für die Matrix</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-4">
-<span class="eqno">(7.4)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-4" title="Link to this equation">#</a></span>\[\begin{split}\begin{array}{ccc|cc} a &amp; b &amp; c &amp; a &amp; b \\ d &amp; e &amp; f &amp; d &amp; e \\ g &amp; h &amp; i &amp; g &amp; h \end{array}\end{split}\]</div>
+<span class="eqno">(7.4)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-4" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A} = \begin{pmatrix} a &amp; b &amp; c \\ d &amp; e &amp; f \\ g &amp; h &amp; i \end{pmatrix}\end{split}\]</div>
+<p>schreibt man die ersten beiden Spalten noch einmal rechts neben die Matrix:</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-5">
+<span class="eqno">(7.5)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-5" title="Link to this equation">#</a></span>\[\begin{split}\begin{array}{ccc|cc} a &amp; b &amp; c &amp; a &amp; b \\ d &amp; e &amp; f &amp; d &amp; e \\ g &amp; h &amp; i &amp; g &amp; h \end{array}\end{split}\]</div>
 <p>Dann bildet man sechs Produkte aus je drei Faktoren entlang der Diagonalen:</p>
 <ul class="simple">
 <li><p>Die drei Produkte entlang der Diagonalen von links oben nach rechts unten werden <strong>addiert</strong>: <span class="math notranslate nohighlight">\(a\cdot e\cdot i\)</span>, <span class="math notranslate nohighlight">\(b\cdot f\cdot g\)</span> und <span class="math notranslate nohighlight">\(c\cdot d\cdot h\)</span>.</p></li>
 <li><p>Die drei Produkte entlang der Diagonalen von rechts oben nach links unten werden <strong>subtrahiert</strong>: <span class="math notranslate nohighlight">\(c\cdot e\cdot g\)</span>, <span class="math notranslate nohighlight">\(a\cdot f\cdot h\)</span> und <span class="math notranslate nohighlight">\(b\cdot d\cdot i\)</span>.</p></li>
 </ul>
 <p>Insgesamt gilt also</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-5">
-<span class="eqno">(7.5)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-5" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = a\cdot e\cdot i + b\cdot f\cdot g + c\cdot d\cdot h - c\cdot e\cdot g - a\cdot f\cdot h - b\cdot d\cdot i.\]</div>
-<p>Wir betrachten ein Beispiel. Für die Matrix</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-6">
-<span class="eqno">(7.6)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-6" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A} = \begin{pmatrix} 1 &amp; 2 &amp; 0 \\ 2 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 4 \end{pmatrix}\end{split}\]</div>
-<p>schreiben wir die ersten beiden Spalten rechts daneben:</p>
+<span class="eqno">(7.6)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-6" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = a\cdot e\cdot i + b\cdot f\cdot g + c\cdot d\cdot h - c\cdot e\cdot g - a\cdot f\cdot h - b\cdot d\cdot i.\]</div>
+<p>Wir betrachten ein Beispiel. Für die Matrix</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-7">
-<span class="eqno">(7.7)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-7" title="Link to this equation">#</a></span>\[\begin{split}\begin{array}{ccc|cc} 1 &amp; 2 &amp; 0 &amp; 1 &amp; 2 \\ 2 &amp; 1 &amp; 0 &amp; 2 &amp; 1 \\ 0 &amp; 0 &amp; 4 &amp; 0 &amp; 0 \end{array}\end{split}\]</div>
-<p>Die Produkte entlang der Diagonalen von links oben nach rechts unten sind</p>
+<span class="eqno">(7.7)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-7" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A} = \begin{pmatrix} 1 &amp; 2 &amp; 0 \\ 2 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 4 \end{pmatrix}\end{split}\]</div>
+<p>schreiben wir die ersten beiden Spalten rechts daneben:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-8">
-<span class="eqno">(7.8)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-8" title="Link to this equation">#</a></span>\[1\cdot 1\cdot 4 + 2\cdot 0\cdot 0 + 0\cdot 2\cdot 0 = 4,\]</div>
-<p>die Produkte entlang der Diagonalen von rechts oben nach links unten sind</p>
+<span class="eqno">(7.8)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-8" title="Link to this equation">#</a></span>\[\begin{split}\begin{array}{ccc|cc} 1 &amp; 2 &amp; 0 &amp; 1 &amp; 2 \\ 2 &amp; 1 &amp; 0 &amp; 2 &amp; 1 \\ 0 &amp; 0 &amp; 4 &amp; 0 &amp; 0 \end{array}\end{split}\]</div>
+<p>Die Produkte entlang der Diagonalen von links oben nach rechts unten sind</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-9">
-<span class="eqno">(7.9)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-9" title="Link to this equation">#</a></span>\[0\cdot 1\cdot 0 + 1\cdot 0\cdot 0 + 2\cdot 2\cdot 4 = 16.\]</div>
-<p>Damit ist</p>
+<span class="eqno">(7.9)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-9" title="Link to this equation">#</a></span>\[1\cdot 1\cdot 4 + 2\cdot 0\cdot 0 + 0\cdot 2\cdot 0 = 4,\]</div>
+<p>die Produkte entlang der Diagonalen von rechts oben nach links unten sind</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-10">
-<span class="eqno">(7.10)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-10" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = 4 - 16 = -12.\]</div>
+<span class="eqno">(7.10)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-10" title="Link to this equation">#</a></span>\[0\cdot 1\cdot 0 + 1\cdot 0\cdot 0 + 2\cdot 2\cdot 4 = 16.\]</div>
+<p>Damit ist</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-11">
+<span class="eqno">(7.11)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-11" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = 4 - 16 = -12.\]</div>
 <div class="warning admonition">
 <p class="admonition-title">Achtung</p>
 <p>Die Regel von Sarrus gilt <strong>nur</strong> für <span class="math notranslate nohighlight">\((3\times 3)\)</span>-Matrizen. Für größere Matrizen verwendet man den Laplaceschen Entwicklungssatz, den wir weiter unten kennenlernen.</p>
@@ -602,27 +606,22 @@ Eigenwerte einer Matrix mithilfe einer Determinante.</p>
 <section id="determinante-von-2-times-2-matrizen">
 <h2>Determinante von <span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrizen<a class="headerlink" href="#determinante-von-2-times-2-matrizen" title="Link to this heading">#</a></h2>
 <p>Für eine <span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrix</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-11">
-<span class="eqno">(7.11)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-11" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A} = \begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix}\end{split}\]</div>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-12">
+<span class="eqno">(7.12)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-12" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A} = \begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix}\end{split}\]</div>
 <p>spannen die beiden Spalten in der Ebene ein Parallelogramm auf. Wir legen
 dieses Parallelogramm in die <span class="math notranslate nohighlight">\(1\)</span>-<span class="math notranslate nohighlight">\(2\)</span>-Ebene des Raums und setzen als dritten
 Vektor den Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_3\)</span> darauf. So entsteht ein Spat mit dem
 Parallelogramm als Grundfläche und der Höhe <span class="math notranslate nohighlight">\(1\)</span>. Sein Volumen ist deshalb gleich
 dem Flächeninhalt des Parallelogramms. Mit dem Vektorprodukt aus Abschnitt 4.5
 erhalten wir</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-12">
-<span class="eqno">(7.12)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-12" title="Link to this equation">#</a></span>\[\begin{split}\left(\begin{pmatrix} a \\ c \\ 0 \end{pmatrix}\times\begin{pmatrix} b \\ d \\ 0 \end{pmatrix}\right)\cdot\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \\ a\cdot d - c\cdot b \end{pmatrix}\cdot\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix} = a\cdot d - c\cdot b.\end{split}\]</div>
-<p>Diese Zahl ist die Determinante von <span class="math notranslate nohighlight">\(\mathbf{A}\)</span>:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-13">
-<span class="eqno">(7.13)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-13" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = a\cdot d - c\cdot b.\]</div>
+<span class="eqno">(7.13)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-13" title="Link to this equation">#</a></span>\[\begin{split}\left(\begin{pmatrix} a \\ c \\ 0 \end{pmatrix}\times\begin{pmatrix} b \\ d \\ 0 \end{pmatrix}\right)\cdot\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \\ a\cdot d - c\cdot b \end{pmatrix}\cdot\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix} = a\cdot d - c\cdot b.\end{split}\]</div>
+<p>Diese Zahl ist die Determinante von <span class="math notranslate nohighlight">\(\mathbf{A}\)</span>:</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-14">
+<span class="eqno">(7.14)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-14" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = a\cdot d - c\cdot b.\]</div>
 <p>Die Determinante einer
 <span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrix ist also der orientierte Flächeninhalt des
 Parallelogramms, das ihre Spalten aufspannen.</p>
-<p>Manchmal werden auch zwei senkrechte Striche genommen, die die Matrixklammern
-ersetzen, um die Determinante einer Matrix zu kennzeichnen:</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-14">
-<span class="eqno">(7.14)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-14" title="Link to this equation">#</a></span>\[\begin{split}\left|\begin{matrix} a &amp; b \\ c &amp; d \end{matrix}\right|
-= a\cdot d - c\cdot b.\end{split}\]</div>
 <p>Wir betrachten ein Beispiel:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-15">
 <span class="eqno">(7.15)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-15" title="Link to this equation">#</a></span>\[\begin{split}\det\begin{pmatrix} 2 &amp; 3 \\ 1 &amp; 5 \end{pmatrix} =
