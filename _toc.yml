@@ -24,7 +24,7 @@ parts:
     - file: chapter02/chapter02_sec05.md
     - file: chapter02/chapter02_sec06.md
     - file: chapter02/chapter02_sec07.md
-- caption: Vektoren und ihre Anwendungen
+- caption: Vektoren
   chapters:
   - file: chapter03/chapter03_sec00.md
     sections:
