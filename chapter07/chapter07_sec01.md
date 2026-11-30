@@ -83,6 +83,12 @@ $$\det(\mathbf{A}) = 4 - 16 = -12.$$
 Die Regel von Sarrus gilt **nur** für $(3\times 3)$-Matrizen. Für größere Matrizen verwendet man den Laplaceschen Entwicklungssatz, den wir weiter unten kennenlernen.
 ```
 
+Besonders wichtig ist der Fall, dass die Determinante null ist. Dann ist der
+Spat platt: Die Spalten liegen in einer Ebene. Diesen Fall werden wir mehrfach
+nutzen. In Abschnitt 7.2 sehen wir, dass eine Matrix genau dann invertierbar
+ist, wenn ihre Determinante nicht null ist. In Abschnitt 7.5 bestimmen wir die
+Eigenwerte einer Matrix mithilfe einer Determinante.
+
 ## Determinante von $(2\times 2)$-Matrizen
 
 Für eine $(2\times 2)$-Matrix
@@ -118,22 +124,12 @@ $$\det\begin{pmatrix} 2 & 3 \\ 1 & 5 \end{pmatrix} =
 \left|\begin{matrix} 2 & 3 \\ 1 & 5 \end{matrix}\right| =
 2\cdot 5 - 1\cdot 3 = 7.$$
 
-Auch für größere quadratische Matrizen gibt die Determinante ein solches
-orientiertes Volumen an, nur dass wir es uns ab vier Dimensionen nicht mehr
-vorstellen können. Die Rechenregeln für diesen allgemeinen Fall lernen wir
-im nächsten Abschnitt mit dem Laplaceschen Entwicklungssatz kennen.
-
-Besonders wichtig ist der Fall, dass die Determinante null ist. Dann ist das
-Parallelogramm bzw. der Spat platt: Die Spalten liegen auf einer Geraden bzw. in
-einer Ebene. Diesen Fall werden wir mehrfach nutzen. In Abschnitt 7.2 sehen wir,
-dass eine Matrix genau dann invertierbar ist, wenn ihre Determinante nicht null
-ist. In Abschnitt 7.5 bestimmen wir die Eigenwerte einer Matrix mithilfe einer
-Determinante.
-
 ## Determinante von $(n\times n)$-Matrizen
 
-Hat die Matrix eine höhere Dimension, wird die Determinante rekursiv aus den
-Determinanten von kleineren Teilmatrizen berechnet. Dazu verwenden wir den
+Auch für größere quadratische Matrizen gibt die Determinante ein solches
+orientiertes Volumen an, nur dass wir es uns ab vier Dimensionen nicht mehr
+vorstellen können. Berechnet wird die Determinante dann rekursiv aus den
+Determinanten von kleineren Teilmatrizen. Dazu verwenden wir den
 sogenannten **Laplaceschen Entwicklungssatz**.
 
 Bei der Determinantenberechnung mit dem Laplaceschen Entwicklungssatz entwickeln
