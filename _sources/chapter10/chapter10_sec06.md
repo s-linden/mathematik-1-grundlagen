@@ -42,16 +42,19 @@ Nachdem wir wiederholt haben, was eine Umkehrfunktion ist, wenden wir uns nun
 der Ableitung zu. Dazu setzen wir voraus, dass die Funktion $f$ differenzierbar
 ist und dass $f^{-1}$ existiert und ebenfalls differenzierbar ist. Dann gilt
 
-$$\left(f^{-1}(y)\right)' = \frac{1}{f'(x)},$$
+```{math}
+:label: chap10sec06_ableitung_umkehrfunktion
+\left(f^{-1}(y)\right)' = \frac{1}{f'(x)},
+```
 
 wobei $y=f(x)$ und $x=f^{-1}(y)$.
 
-Diese Formel ergibt sich aus der Kettenregel. Zur Herleitung setzen wir $y =
+Diese Formel ergibt sich aus der Kettenregel {eq}`chap10sec05_kettenregel`. Zur Herleitung setzen wir $y =
 f(x)$ und differenzieren die Identität $f(f^{-1}(y)) = y$ nach y:
 
 $$\left(f(f^{-1}(y))\right)' \cdot (f^{-1}(y))' = 1.$$
 
-Auflösen nach $(f^{-1}(y))'$ liefert die obige Beziehung.
+Auflösen nach $(f^{-1}(y))'$ liefert die Beziehung {eq}`chap10sec06_ableitung_umkehrfunktion`.
 
 ```{dropdown} Video "Umkehrfunktion ableiten" von Mathematrick
 <iframe width="560" height="315" src="https://www.youtube.com/embed/77DjMQsv1rA"

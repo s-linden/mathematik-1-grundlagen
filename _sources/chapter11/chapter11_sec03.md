@@ -114,5 +114,5 @@ encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></ifr
 
 Die Angabe des Neigungswinkels einer Funktion und des Schnittwinkels von zwei
 Funktionen ist nur eine von vielen geometrischen Eigenschaften einer Funktion,
-die mit Hilfe von Ableitungen berechnet werden kann. Weitere geometrische
+die mithilfe von Ableitungen berechnet werden kann. Weitere geometrische
 Eigenschaften wie Monotonie und Krümmung lernen wir im nächsten Kapitel kennen.

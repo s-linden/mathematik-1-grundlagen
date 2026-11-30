@@ -527,8 +527,8 @@
                   
   <section class="tex2jax_ignore mathjax_ignore" id="inverse-matrizen">
 <h1>7.2 Inverse Matrizen<a class="headerlink" href="#inverse-matrizen" title="Link to this heading">#</a></h1>
-<p>In dem vorangegangenen Kapitel haben wir die Determinante kennengelernt. Mit
-Hilfe der Determinante können wir beispielsweise entscheiden, ob ein lineares
+<p>In dem vorangegangenen Kapitel haben wir die Determinante kennengelernt. Mithilfe
+der Determinante können wir beispielsweise entscheiden, ob ein lineares
 Gleichungssystem eindeutig lösbar ist oder nicht. Dazu behandeln wir in diesem
 Kapitel das Thema inverse Matrizen.</p>
 <section id="lernziele">
@@ -585,20 +585,21 @@ das auch die Definition der inversen Matrix.</p>
 <p>Die inverse Matrix <span class="math notranslate nohighlight">\(\mathbf{A}^{-1}\)</span> einer quadratischen Matrix <span class="math notranslate nohighlight">\(\mathbf{A}\)</span> ist
 ebenfalls eine quadratische Matrix, die wenn sie mit der ursprünglichen Matrix
 multipliziert wird, die Einheitsmatrix <span class="math notranslate nohighlight">\(\mathbf{E}\)</span> ergibt:</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec02-8">
-<span class="eqno">(7.28)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec02-8" title="Link to this equation">#</a></span>\[\mathbf{A}^{-1}\cdot \mathbf{A} = \mathbf{E}.\]</div>
+<div class="math notranslate nohighlight" id="equation-chap07sec02-inverse-definition">
+<span class="eqno">(7.28)<a class="headerlink" href="#equation-chap07sec02-inverse-definition" title="Link to this equation">#</a></span>\[\mathbf{A}^{-1}\cdot \mathbf{A} = \mathbf{E}.\]</div>
 </div>
 </section>
 <section id="inverse-matrix-von-n-times-n-matrizen">
 <h2>Inverse Matrix von <span class="math notranslate nohighlight">\((n\times n)\)</span>-Matrizen<a class="headerlink" href="#inverse-matrix-von-n-times-n-matrizen" title="Link to this heading">#</a></h2>
-<p>Die obige Definition einer inversen Matrix ist für alle quadratischen Matrizen
+<p>Die Definition <a class="reference internal" href="#equation-chap07sec02-inverse-definition">(7.28)</a> einer inversen Matrix ist für alle quadratischen Matrizen
 gültig. Auch bei einer quadratischen <span class="math notranslate nohighlight">\((n\times n)\)</span>-Matrix <span class="math notranslate nohighlight">\(\mathbf{A}\)</span> ist also
 die inverse Matrix <span class="math notranslate nohighlight">\(\mathbf{A}^{-1}\)</span> diejenige Matrix, für die dann
 <span class="math notranslate nohighlight">\(\mathbf{A}^{-1}\cdot\mathbf{A}=\mathbf{E}\)</span> gilt. Leider gibt es keine so schöne
 einfache Formel zur Berechnung der Inversen. Die Berechnung der Inversen einer
 <span class="math notranslate nohighlight">\((n\times n)\)</span>-Matrix ist aufwändiger als bei <span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrizen und erfordert
 in der Regel eine systematische Methode. Eines der bekanntesten Verfahren ist
-der Gauß-Algorithmus, den wir auch schon <a class="reference internal" href="../chapter05/chapter05_sec03.html"><span class="doc">zur Lösung eines linearen Gleichungssystems</span></a> kennengelernt haben.</p>
+der Gauß-Algorithmus, den wir auch schon zur Lösung eines linearen
+Gleichungssystems kennengelernt haben (<a class="reference internal" href="../chapter05/chapter05_sec03.html"><span class="doc">Abschnitt 5.3</span></a>).</p>
 <p>Das Gauß-Verfahren funktioniert durch das Anwenden von elementaren
 Zeilenumformungen auf die Matrix <span class="math notranslate nohighlight">\(\mathbf{A}\)</span>, bis sie in die Einheitsmatrix
 <span class="math notranslate nohighlight">\(\mathbf{E}\)</span> umgewandelt ist. Dieselben Umformungen werden parallel auf eine

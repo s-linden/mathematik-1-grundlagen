@@ -44,7 +44,7 @@ Schnittpunkt*, sind aber trotzdem nicht parallel.
 Eine erste Unterscheidungsmöglichkeit zwischen den Fällen identisch/parallel und
 schneiden/windschief bietet die Analyse der Richtungsvektoren. Sind die beiden
 Richtungsvektoren linear abhängig, dann sind die Geraden entweder identisch oder
-echt parallel zueinander. Mit Hilfe einer Punktprobe kann dann leicht überprüft
+echt parallel zueinander. Mithilfe einer Punktprobe kann dann leicht überprüft
 werden, welcher der beiden Fälle vorliegt.
 
 Sind die beiden Richtungsvektoren linear unabhängig, dann sind die beiden

@@ -29,7 +29,7 @@ zugehörige Eigenvektor.
 
 Auch die Vorgehensweise bei der Berechnung der Eigenwerte bleibt gleich. Um die
 Eigenwerte einer $(3\times 3)$-Matrix zu berechnen, müssen wir die
-**charakteristische Gleichung** lösen. Diese Gleichung ergibt sich aus der
+**charakteristische Gleichung** {eq}`chap07sec05_charakteristische_gleichung` lösen. Diese Gleichung ergibt sich aus der
 Determinante der Matrix $\mathbf{A} - \lambda \mathbf{E}$, wobei $\mathbf{E}$
 die Einheitsmatrix ist:
 
@@ -133,5 +133,4 @@ In diesem Kapitel haben wir gezeigt, wie die Eigenwerte und Eigenvektoren einer
 $(3\times 3)$-Matrix berechnet werden. Die Berechnung der Eigenwerte erfolgt
 durch das Lösen der charakteristischen Gleichung, während die Eigenvektoren
 durch Lösen eines homogenen Gleichungssystems bestimmt werden. Weitere Themen
-der linearen Algebra werden wir hier nicht mehr behandeln. Stattdessen kehren
-wir im nächsten Kapitel in die Analysis zurück.
+der linearen Algebra werden wir hier nicht mehr behandeln.

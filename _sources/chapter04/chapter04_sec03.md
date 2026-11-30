@@ -125,7 +125,7 @@ Für das Dreieck gilt der **Kosinussatz**:
 |\vec{b}|\cdot\cos(\varphi).
 ```
 
-Da aber $\vec{c} = \vec{a} - \vec{b}$ gilt, können wir mit Hilfe der 2.
+Da aber $\vec{c} = \vec{a} - \vec{b}$ gilt, können wir mithilfe der 2.
 binomischen Formel den Term $|\vec{c}|^2$ durch das Skalarprodukt von
 $(\vec{a}-\vec{b})$ mit sich selbst ersetzen:
 
@@ -154,17 +154,20 @@ $$\vec{a}\cdot\vec{b} = |\vec{a}|\cdot|\vec{b}| \cdot \cos(\varphi).$$
 
 Das ist die geometrische Interpretation des Skalarproduktes im $\mathbb{R}^3$.
 
-```{admonition} Was ist die geometrische Interpretation des Skalarproduktes?
+````{admonition} Was ist die geometrische Interpretation des Skalarproduktes?
 :class: note
 Im $\mathbb{R}^3$ kann das Skalarprodukt der beiden Vektoren
 $\vec{a}\in\mathbb{R}^3$ und $\vec{b}\in\mathbb{R}^3$ über die Längen der
 Vektoren und den eingeschlossenen Winkel $\varphi = \angle (\vec{a}, \vec{b})$
 gemäß der Formel
 
-$$\vec{a}\cdot\vec{b} = |\vec{a}|\cdot|\vec{b}| \cdot \cos(\varphi)$$
+```{math}
+:label: chap04sec03_skalarprodukt_winkel
+\vec{a}\cdot\vec{b} = |\vec{a}|\cdot|\vec{b}| \cdot \cos(\varphi)
+```
 
 berechnet werden.
-```
+````
 
 ```{dropdown} Video "Herleitung Skalarprodukt"von Mathehoch13
 <iframe width="560" height="315" src="https://www.youtube.com/embed/RQ_7laap-rM?si=AZQR6LYFfESZBuoy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write;
@@ -178,7 +181,7 @@ Beträge/Längen der Vektoren $|\vec{a}|$ und $|\vec{b}|$ sowie dem Kosinus-Wert
 des eingeschlossenen Winkels $\varphi = \angle (\vec{a},\vec{b})$ berechnet
 werden. Sofern die beiden Vektoren $\vec{a}$ und $\vec{b}$ nicht der Nullvektor
 sind, also $\vec{a}\neq\vec{0}$ bzw. $\vec{b}\neq\vec{0}$ gelten, können wir die
-obige Formel auch umkehren. Aus dem Skalarprodukt kann dann mit Hilfe der
+Formel {eq}`chap04sec03_skalarprodukt_winkel` auch umkehren. Aus dem Skalarprodukt kann dann mithilfe der
 Arkuskosinus-Funktion der Winkel $\varphi$ berechnet werden:
 
 $$\varphi =

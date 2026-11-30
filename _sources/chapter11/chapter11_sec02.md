@@ -113,5 +113,5 @@ encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></ifr
 In diesem Kapitel haben Sie gelernt, Funktionsgrenzwerte von unbestimmten
 Ausdrücken der Form $\frac{0}{0}$ und $\frac{\infty}{\infty}$ zu bestimmen,
 falls die Funktionen differenzierbar sind. In den nächsten Kapiteln untersuchen
-wir Funktionen bzgl. ihrer geometrischen Eigenschaften mit Hilfe von
+wir Funktionen bzgl. ihrer geometrischen Eigenschaften mithilfe von
 Ableitungen.

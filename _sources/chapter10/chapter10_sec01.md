@@ -12,7 +12,7 @@ jupytext:
 
 # 10.1 Ableitungen
 
-Die Differentialrechnung ist ein zentrales Thema der Analysis. Mit Hilfe der
+Die Differentialrechnung ist ein zentrales Thema der Analysis. Mithilfe der
 Differentialrechnung wird untersucht, wie sich Funktionen verändern. In diesem
 Kapitel werden die dazu nötigen Begriffe eingeführt. Zunächst geht es um
 Veränderungen in einem Bereich (mittlere Änderungsrate, Differenzenquotient und

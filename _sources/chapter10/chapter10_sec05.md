@@ -15,14 +15,17 @@ $$\left(f(g(x))\right)' = f'\left(g(x)\right) \cdot g'(x).$$
 Wird eine Funktion $g$ in einer andere Funktion $f$ eingesetzt, so nennen wir
 diesen Vorgang "Verketten" und das Ergebnis ist die verkettete Funktion $f(g)$.
 
-```{admonition} Was ist ... die Kettenregel?
+````{admonition} Was ist ... die Kettenregel?
 :class: note
 Die Kettenregel ist eine Rechenregel zur Berechnung von Ableitungen. Sind zwei
 Funktionen differenzierbar, so ist auch ihre Verkettung differenzierbar. Die
 Ableitung der verketteten Funktion wird dann folgendermaßen berechnet:
 
-$$\left(f(g(x))\right)' = f'\left(g(x)\right) \cdot g'(x).$$
+```{math}
+:label: chap10sec05_kettenregel
+\left(f(g(x))\right)' = f'\left(g(x)\right) \cdot g'(x).
 ```
+````
 
 ```{dropdown} Video zu "Kettenregel" von Mathematische Methoden
 <iframe width="560" height="315" src="https://www.youtube.com/embed/E_4Obqxxr8E"

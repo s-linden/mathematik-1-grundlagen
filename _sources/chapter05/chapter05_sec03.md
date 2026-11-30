@@ -269,5 +269,5 @@ auch ein Quiz zum Gauß-Verfahren.
 ## Zusammenfassung und Ausblick
 
 Im nächsten Kapitel werden wir lineare Gleichungssysteme aufstellen, um zu
-untersuchen, ob sich Geraden und Ebenen schneiden. Mit Hilfe des
+untersuchen, ob sich Geraden und Ebenen schneiden. Mithilfe des
 Gauß-Algorithmus werden wir Schnittpunkte und Schnittgeraden berechnen.
