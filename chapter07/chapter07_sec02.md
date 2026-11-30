@@ -79,8 +79,8 @@ $\mathbf{A}^{-1}\cdot\mathbf{A}=\mathbf{E}$ gilt. Leider gibt es keine so schön
 einfache Formel zur Berechnung der Inversen. Die Berechnung der Inversen einer
 $(n\times n)$-Matrix ist aufwändiger als bei $(2\times 2)$-Matrizen und erfordert
 in der Regel eine systematische Methode. Eines der bekanntesten Verfahren ist
-der Gauß-Algorithmus, den wir auch schon zur Lösung eines linearen
-Gleichungssystems kennengelernt haben.
+der Gauß-Algorithmus, den wir auch schon {doc}`zur Lösung eines linearen
+Gleichungssystems <../chapter05/chapter05_sec03>` kennengelernt haben.
 
 Das Gauß-Verfahren funktioniert durch das Anwenden von elementaren
 Zeilenumformungen auf die Matrix $\mathbf{A}$, bis sie in die Einheitsmatrix
