@@ -196,7 +196,7 @@ $$
 \end{aligned}
 $$
 
-Gleichung mithilfe von zum Beispiel wolframalpha.com oder ChatGPT lösen:
+Gleichung mithilfe von zum Beispiel wolframalpha.com lösen:
 
 $${\lambda}_{1}=-6,\quad{\lambda}_{2}=2,\quad{\lambda}_{3}=3$$
 

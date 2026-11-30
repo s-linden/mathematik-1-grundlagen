@@ -41,11 +41,13 @@ Wir sehen uns das an der Matrix
 $$\mathbf{A} = \begin{pmatrix} 6 & 2 \\ 2 & 3 \end{pmatrix}$$
 
 an, deren Eigenwerte und Eigenvektoren wir weiter unten ausrechnen. Für den
-Vektor $\vec{u}$ in Richtung der $1$-Achse gilt
+Einheitsvektor $\vec{u}$ in Richtung der $1$-Achse gilt
 
 $$\mathbf{A}\vec{u} = \begin{pmatrix} 6 & 2 \\ 2 & 3 \end{pmatrix}\cdot\begin{pmatrix} 1 \\ 0 \end{pmatrix} = \begin{pmatrix} 6 \\ 2 \end{pmatrix}.$$
 
-Der Vektor $\mathbf{A}\vec{u}$ zeigt in eine andere Richtung als $\vec{u}$. Für
+Der Vektor $\mathbf{A}\vec{u}$ hat also nicht nur eine andere Länge als
+$\vec{u}$, er zeigt auch in eine andere Richtung als $\vec{u}$. Die Matrix
+$\mathbf{A}$ hat den Vektor $\vec{u}$ also gestreckt *und* gedreht. Für
 die Vektoren
 
 $$\vec{v}_1 = \begin{pmatrix} 2 \\ 1 \end{pmatrix} \qquad\text{und}\qquad \vec{v}_2 = \begin{pmatrix} 1 \\ -2 \end{pmatrix}$$
