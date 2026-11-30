@@ -4,44 +4,44 @@
 :class: miniexercise
 Bestimmen Sie die lokalen Extrema. M.a.W., an welchen Stellen haben die Funktionen lokale Extrema, und handelt es sich um ein Minimum oder Maximum?
 
-a) $\displaystyle f(x)=x^2-5x$
+**a)** $\displaystyle f(x)=x^2-5x$
 
-b) $\displaystyle f(x)=(1-x)^2$
+**b)** $\displaystyle f(x)=(1-x)^2$
 
-c) $\displaystyle f(x)=1-x^2$
+**c)** $\displaystyle f(x)=1-x^2$
 
-d) $\displaystyle f(x)=(x-1)^2$
+**d)** $\displaystyle f(x)=(x-1)^2$
 
-e) $\displaystyle f(x)=x^3-75x$
+**e)** $\displaystyle f(x)=x^3-75x$
 
-f) $\displaystyle f(x)=\frac{1}{1+x^2}$
+**f)** $\displaystyle f(x)=\frac{1}{1+x^2}$
 
-g) $\displaystyle f(x)=\frac{x}{1+x^2}$
+**g)** $\displaystyle f(x)=\frac{x}{1+x^2}$
 
-h) $\displaystyle f(x)=\frac{x^2}{1+x^2}$
+**h)** $\displaystyle f(x)=\frac{x^2}{1+x^2}$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) Minimum bei $x=\frac{5}{2}$
+**a)** Minimum bei $x=\frac{5}{2}$
 
-b) Minimum bei $x=1$
+**b)** Minimum bei $x=1$
 
-c) Maximum bei $x=0$
+**c)** Maximum bei $x=0$
 
-d) Minimum bei $x=1$ (siehe b))
+**d)** Minimum bei $x=1$ (siehe b))
 
-e) Minimum bei $x=5$, Maximum bei $x=-5$
+**e)** Minimum bei $x=5$, Maximum bei $x=-5$
 
-f) Maximum bei $x=0$
+**f)** Maximum bei $x=0$
 
-g) Minimum bei $x=-1$, Maximum bei $x=1$
+**g)** Minimum bei $x=-1$, Maximum bei $x=1$
 
-h) Minimum bei $x=0$
+**h)** Minimum bei $x=0$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$
 \begin{aligned}
@@ -51,7 +51,7 @@ f''(x)&=2>0:\ \text{Minimum}
 \end{aligned}
 $$
 
-b)
+**b)**
 
 $$
 \begin{aligned}
@@ -61,7 +61,7 @@ f''(x)&=2>0:\ \text{Minimum}
 \end{aligned}
 $$
 
-c)
+**c)**
 
 $$
 \begin{aligned}
@@ -71,11 +71,11 @@ f''(x)&=-2<0:\ \text{Maximum}
 \end{aligned}
 $$
 
-d)
+**d)**
 
 $f(x)=(x-1)^2=(-1)^2(1-x)^2=(1-x)^2$, siehe b).
 
-e)
+**e)**
 
 $$
 \begin{aligned}
@@ -87,7 +87,7 @@ f''(-5)&=-30<0:\ \text{Maximum}
 \end{aligned}
 $$
 
-f)
+**f)**
 
 $$
 \begin{aligned}
@@ -98,7 +98,7 @@ f''(0)&=-2<0:\ \text{Maximum}
 \end{aligned}
 $$
 
-g)
+**g)**
 
 $$
 \begin{aligned}
@@ -110,7 +110,7 @@ f''(1)&<0:\ \text{Maximum}
 \end{aligned}
 $$
 
-h)
+**h)**
 
 $$
 \begin{aligned}
@@ -196,28 +196,28 @@ Berechnen Sie die folgenden Grenzwerte.
 
 Hinweis: Verwenden Sie die Regel von l'Hospital.
 
-a) $\displaystyle \lim_{x\to0}\frac{\sin x}{e^x-1}$
+**a)** $\displaystyle \lim_{x\to0}\frac{\sin x}{e^x-1}$
 
-b) $\displaystyle \lim_{x\to1}\frac{\ln x}{x^2-1}$
+**b)** $\displaystyle \lim_{x\to1}\frac{\ln x}{x^2-1}$
 
-c) $\displaystyle \lim_{x\to0}\frac{1-\cos x}{x^2}$
+**c)** $\displaystyle \lim_{x\to0}\frac{1-\cos x}{x^2}$
 
-d) $\displaystyle \lim_{x\to0}x^b\ln x$ für $x>0$, $b>0$
+**d)** $\displaystyle \lim_{x\to0}x^b\ln x$ für $x>0$, $b>0$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $1$
+**a)** $1$
 
-b) $\dfrac{1}{2}$
+**b)** $\dfrac{1}{2}$
 
-c) $\dfrac{1}{2}$
+**c)** $\dfrac{1}{2}$
 
-d) $0$
+**d)** $0$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$
 \begin{aligned}
@@ -225,7 +225,7 @@ $$
 \end{aligned}
 $$
 
-b)
+**b)**
 
 $$
 \begin{aligned}
@@ -233,7 +233,7 @@ $$
 \end{aligned}
 $$
 
-c)
+**c)**
 
 $$
 \begin{aligned}
@@ -241,7 +241,7 @@ $$
 \end{aligned}
 $$
 
-d)
+**d)**
 
 Wegen des Logarithmus ist der Grenzwert ohnehin nur für $x\downarrow0$ definiert.
 
@@ -260,28 +260,28 @@ $$
 :class: miniexercise
 Ermitteln Sie die Gleichung der Tangente.
 
-a) $\displaystyle f(x)=\frac{x^2}{2}$ bei $x_0=1$
+**a)** $\displaystyle f(x)=\frac{x^2}{2}$ bei $x_0=1$
 
-b) $\displaystyle f(x)=\frac{x^2}{4}\sqrt{8-x}$ bei $x_0=-1$
+**b)** $\displaystyle f(x)=\frac{x^2}{4}\sqrt{8-x}$ bei $x_0=-1$
 
-c) $\displaystyle f(x)=\frac{1}{x+4}$ bei $x_0=3$
+**c)** $\displaystyle f(x)=\frac{1}{x+4}$ bei $x_0=3$
 
-d) $\displaystyle f(x)=\frac{x^2-4}{x+4}$ bei $x_0=3$
+**d)** $\displaystyle f(x)=\frac{x^2-4}{x+4}$ bei $x_0=3$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $g(x)=x-\dfrac{1}{2}$
+**a)** $g(x)=x-\dfrac{1}{2}$
 
-b) $g(x)=-\dfrac{19}{24}-\dfrac{37}{24}\,x$
+**b)** $g(x)=-\dfrac{19}{24}-\dfrac{37}{24}\,x$
 
-c) $g(x)=\dfrac{10}{49}-\dfrac{x}{49}$
+**c)** $g(x)=\dfrac{10}{49}-\dfrac{x}{49}$
 
-d) $g(x)=\dfrac{5}{7}+\dfrac{37}{49}(x-3)=\dfrac{37x-76}{49}$
+**d)** $g(x)=\dfrac{5}{7}+\dfrac{37}{49}(x-3)=\dfrac{37x-76}{49}$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$
 \begin{aligned}
@@ -290,7 +290,7 @@ g(x)&=\frac{1}{2}+1\cdot(x-1)=x-\frac{1}{2}
 \end{aligned}
 $$
 
-b)
+**b)**
 
 $$
 \begin{aligned}
@@ -299,7 +299,7 @@ g(x)&=\frac{3}{4}-\frac{37}{24}(x+1)=-\frac{19}{24}-\frac{37}{24}\,x
 \end{aligned}
 $$
 
-c)
+**c)**
 
 $$
 \begin{aligned}
@@ -308,7 +308,7 @@ g(x)&=\frac{1}{7}-\frac{1}{49}(x-3)=\frac{10}{49}-\frac{x}{49}
 \end{aligned}
 $$
 
-d)
+**d)**
 
 $$
 \begin{aligned}
@@ -323,20 +323,20 @@ $$
 :class: miniexercise
 Bei einem Pendel der Länge $L$ berechnet sich die Schwingungsdauer $T$ einer Schwingung nach der Formel $T=2\pi\sqrt{\dfrac{L}{g}}$, wobei $g$ die Erdbeschleunigung ist ($g\approx10\ \mathrm{m/s^2}$).
 
-a) Auf wie viel Prozent genau kann man die Schwingungsdauer $T$ angeben, wenn man die Pendellänge auf 1 % genau bestimmt?
+**a)** Auf wie viel Prozent genau kann man die Schwingungsdauer $T$ angeben, wenn man die Pendellänge auf 1 % genau bestimmt?
 
-b) Nach wie viel Sekunden geht ein „Sekundenpendel“ ($T=2\,\mathrm{s}$) um 1 Sekunde vor, wenn man die Pendellänge um 0,1 % zu kurz macht?
+**b)** Nach wie viel Sekunden geht ein „Sekundenpendel“ ($T=2\,\mathrm{s}$) um 1 Sekunde vor, wenn man die Pendellänge um 0,1 % zu kurz macht?
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) Die Schwingungsdauer ist auf $0{,}5\,\%$ genau.
+**a)** Die Schwingungsdauer ist auf $0{,}5\,\%$ genau.
 
-b) Nach ca. $2000\,\mathrm{s}$, also ca. einer halben Stunde.
+**b)** Nach ca. $2000\,\mathrm{s}$, also ca. einer halben Stunde.
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$
 \begin{aligned}
@@ -352,7 +352,7 @@ Beachten Sie die Formel für $\Delta T$.
 
 Genauigkeit für die Periode: $0{,}5\,\%$.
 
-b)
+**b)**
 
 „Geht vor“ bedeutet: Die Zeit, die bei gleicher Anzahl Schwingungen verstrichen ist, ist eine Sekunde kürzer. Die Periode des „Sekundenpendels“ sei $T_{2\mathrm{s}}$, die Periode des kürzeren Pendels sei $T$. Die Anzahl der verstrichenen Schwingungen sei $n$. Dann gilt
 
@@ -376,11 +376,11 @@ D.h., $n=1000$. Die Zeit, die verstreicht, sind also ca. $2000\,\mathrm{s}$, als
 :class: miniexercise
 Bestimmen Sie die ersten 3 nichtverschwindenden Terme der Taylor-Reihen.
 
-a) $\displaystyle f(x)=\ln x$ bei $x_0=1$
+**a)** $\displaystyle f(x)=\ln x$ bei $x_0=1$
 
-b) $\displaystyle f(x)=\frac{1}{\sqrt{x}}$ bei $x_0=1$
+**b)** $\displaystyle f(x)=\frac{1}{\sqrt{x}}$ bei $x_0=1$
 
-c) $\displaystyle f(x)=(x+1)^2(x-1)^2$ bei $x_0=-1$
+**c)** $\displaystyle f(x)=(x+1)^2(x-1)^2$ bei $x_0=-1$
 ```
 
 ````{admonition} Lösung
@@ -388,9 +388,9 @@ c) $\displaystyle f(x)=(x+1)^2(x-1)^2$ bei $x_0=-1$
 
 Taylor-Polynome sind hier mit $T(x)$ bezeichnet.
 
-a) $\displaystyle T(x)=(x-1)-\frac{1}{2}(x-1)^2+\frac{1}{3}(x-1)^3$
+**a)** $\displaystyle T(x)=(x-1)-\frac{1}{2}(x-1)^2+\frac{1}{3}(x-1)^3$
 
-b) $\displaystyle T(x)=1-\frac{1}{2}(x-1)+\frac{3}{8}(x-1)^2$
+**b)** $\displaystyle T(x)=1-\frac{1}{2}(x-1)+\frac{3}{8}(x-1)^2$
 
-c) $\displaystyle T(x)=4(x+1)^2-4(x+1)^3+(x+1)^4$
+**c)** $\displaystyle T(x)=4(x+1)^2-4(x+1)^3+(x+1)^4$
 ````

@@ -4,24 +4,24 @@
 :class: miniexercise
 Vereinfachen Sie die folgenden Ausdrücke.
 
-a) $\displaystyle 7a-\left( 2-5(3b-4a)-(2a-3)(-b+4) \right)$
+**a)** $\displaystyle 7a-\left( 2-5(3b-4a)-(2a-3)(-b+4) \right)$
 
-b) $\displaystyle \frac{a+2b}{3{a}^{2}-3ab}-\frac{1}{2b}-\frac{3b-a}{2ab-2{b}^{2}}$
+**b)** $\displaystyle \frac{a+2b}{3{a}^{2}-3ab}-\frac{1}{2b}-\frac{3b-a}{2ab-2{b}^{2}}$
 
-c) $\displaystyle \frac{{(6a+3b)}^{2}{(12a-6b)}^{2}}{{(24{a}^{2}-6{b}^{2})}^{2}}$
+**c)** $\displaystyle \frac{{(6a+3b)}^{2}{(12a-6b)}^{2}}{{(24{a}^{2}-6{b}^{2})}^{2}}$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\displaystyle 18b-5a-2ab-14$
+**a)** $\displaystyle 18b-5a-2ab-14$
 
-b) $\displaystyle -\frac{2}{3a}$
+**b)** $\displaystyle -\frac{2}{3a}$
 
-c) $\displaystyle 9$
+**c)** $\displaystyle 9$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$
 \begin{aligned}
@@ -33,7 +33,7 @@ $$
 \end{aligned}
 $$
 
-b)
+**b)**
 
 $$
 \begin{aligned}
@@ -44,7 +44,7 @@ $$
 \end{aligned}
 $$
 
-c)
+**c)**
 
 $$
 \begin{aligned}
@@ -59,36 +59,36 @@ $$
 :class: miniexercise
 Vereinfachen Sie die folgenden Ausdrücke.
 
-a) $\displaystyle {\left( \frac{3}{4} \right)}^{-2}{\left( \frac{4}{3} \right)}^{-3}$
+**a)** $\displaystyle {\left( \frac{3}{4} \right)}^{-2}{\left( \frac{4}{3} \right)}^{-3}$
 
-b) $\displaystyle \frac{{(9x{y}^{3})}^{3}}{{(12{x}^{2}y)}^{4}}\frac{{(8{x}^{4}y)}^{5}}{{(6{x}^{5}{y}^{3})}^{3}}$
+**b)** $\displaystyle \frac{{(9x{y}^{3})}^{3}}{{(12{x}^{2}y)}^{4}}\frac{{(8{x}^{4}y)}^{5}}{{(6{x}^{5}{y}^{3})}^{3}}$
 
-c) $\displaystyle {a}^{m-n+1}{a}^{m+n-8}$
+**c)** $\displaystyle {a}^{m-n+1}{a}^{m+n-8}$
 
-d) $\displaystyle \frac{{x}^{2n+1}\,\cdot{y}^{2n-1}}{{x}^{n-1}\,\cdot{y}^{n-2}}$
+**d)** $\displaystyle \frac{{x}^{2n+1}\,\cdot{y}^{2n-1}}{{x}^{n-1}\,\cdot{y}^{n-2}}$
 
-e) $\displaystyle \sqrt[4]{{a}^{2}\sqrt[3]{{a}^{2}}}$
+**e)** $\displaystyle \sqrt[4]{{a}^{2}\sqrt[3]{{a}^{2}}}$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\displaystyle \frac{3}{4}$
+**a)** $\displaystyle \frac{3}{4}$
 
-b) $\displaystyle \frac{16}{3}y$
+**b)** $\displaystyle \frac{16}{3}y$
 
-c) $\displaystyle {a}^{2m-7}$
+**c)** $\displaystyle {a}^{2m-7}$
 
-d) $\displaystyle {x}^{n+2}{y}^{n+1}$
+**d)** $\displaystyle {x}^{n+2}{y}^{n+1}$
 
-e) $\displaystyle \sqrt[3]{{a}^{2}}$
+**e)** $\displaystyle \sqrt[3]{{a}^{2}}$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $${\left( \frac{3}{4} \right)}^{-2}{\left( \frac{4}{3} \right)}^{-3}=\frac{1}{{\left( \frac{3}{4} \right)}^{2}}\frac{1}{{\left( \frac{4}{3} \right)}^{3}}=\frac{{4}^{2}{3}^{3}}{{3}^{2}{4}^{3}}=\frac{3}{4}$$
 
-b)
+**b)**
 
 $$
 \begin{aligned}
@@ -97,15 +97,15 @@ $$
 \end{aligned}
 $$
 
-c)
+**c)**
 
 $${a}^{m-n+1}{a}^{m+n-8}\,=\,{a}^{(m-n+1+m+n-8)}={a}^{2m-7}$$
 
-d)
+**d)**
 
 $$\frac{{x}^{2n+1}\,\cdot{y}^{2n-1}}{{x}^{n-1}\,\cdot{y}^{n-2}}\,=\,{x}^{[2n+1-(n-1)]}{y}^{[2n-1-(n-2)]}\,=\,{x}^{n+2}{y}^{n+1}$$
 
-e)
+**e)**
 
 $$\sqrt[4]{{a}^{2}\sqrt[3]{{a}^{2}}}\,=\,{\left[ {a}^{2}\cdot{a}^{\left( \frac{2}{3} \right)} \right]}^{\left( \frac{1}{4} \right)}\,=\,{\left[ {a}^{\left( \frac{6}{3} \right)}\cdot{a}^{\left( \frac{2}{3} \right)} \right]}^{\left( \frac{1}{4} \right)}\,=\,{\left( {a}^{\frac{8}{3}} \right)}^{\frac{1}{4}}\,=\,{a}^{\frac{8}{3}\cdot\frac{1}{4}}\,=\,{a}^{\frac{8}{12}}={a}^{\frac{2}{3}}\,=\,\sqrt[3]{{a}^{2}}$$
 ```
@@ -115,9 +115,9 @@ $$\sqrt[4]{{a}^{2}\sqrt[3]{{a}^{2}}}\,=\,{\left[ {a}^{2}\cdot{a}^{\left( \frac{2
 :class: miniexercise
 Bestimmen Sie die Zahlen $A, B, C$.
 
-a) $\displaystyle \frac{1}{{x}^{2}+10x+16}=\frac{A}{x+2}+\frac{B}{x+8}$
+**a)** $\displaystyle \frac{1}{{x}^{2}+10x+16}=\frac{A}{x+2}+\frac{B}{x+8}$
 
-b) $\displaystyle \frac{1}{{x}^{3}+15{x}^{2}+71x+105}=\frac{A}{x+3}+\frac{B}{x+5}+\frac{C}{x+7}$
+**b)** $\displaystyle \frac{1}{{x}^{3}+15{x}^{2}+71x+105}=\frac{A}{x+3}+\frac{B}{x+5}+\frac{C}{x+7}$
 
 Hinweis zu b): Viel Arbeit! Gute Gelegenheit, um z. B. WolframAlpha zum Lösen des linearen Gleichungssystems zu verwenden („solve help“ eingeben und auf „as a general topic“ klicken).
 ```
@@ -125,12 +125,12 @@ Hinweis zu b): Viel Arbeit! Gute Gelegenheit, um z. B. WolframAlpha zum Lösen d
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\displaystyle A=\frac{1}{6},\quad B=-\frac{1}{6}$
+**a)** $\displaystyle A=\frac{1}{6},\quad B=-\frac{1}{6}$
 
-b) $\displaystyle A=\frac{1}{8},\quad B=-\frac{1}{4},\quad C=\frac{1}{8}$
+**b)** $\displaystyle A=\frac{1}{8},\quad B=-\frac{1}{4},\quad C=\frac{1}{8}$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$
 \begin{aligned}
@@ -153,7 +153,7 @@ $$\Leftrightarrow\qquad B\,=\,-\frac{1}{6}$$
 
 einsetzen in (IIb) führt zu: $A\,=\,\frac{1}{6}$
 
-b)
+**b)**
 
 $$
 \begin{aligned}
@@ -193,40 +193,40 @@ A und B in (I): $0\,=\,\frac{1}{8}-\frac{2}{8}+C\,=\,-\frac{1}{8}+C\,\Leftrighta
 :class: miniexercise
 Zerlegen Sie folgende Terme mit den Logarithmengesetzen.
 
-a) $\displaystyle \ln \frac{ax}{b}$
+**a)** $\displaystyle \ln \frac{ax}{b}$
 
-b) $\displaystyle \ln \frac{\sqrt{a}}{b{x}^{2}}$
+**b)** $\displaystyle \ln \frac{\sqrt{a}}{b{x}^{2}}$
 
-c) $\displaystyle \ln \sqrt{2a\frac{{x}^{2}}{\sqrt{z}}}$
+**c)** $\displaystyle \ln \sqrt{2a\frac{{x}^{2}}{\sqrt{z}}}$
 
-d) $\displaystyle \ln \sqrt{{a}^{3}\frac{{b}^{2}}{\sqrt[4]{8{z}^{3}}}}$
+**d)** $\displaystyle \ln \sqrt{{a}^{3}\frac{{b}^{2}}{\sqrt[4]{8{z}^{3}}}}$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\displaystyle \ln a+\ln x-\ln b$
+**a)** $\displaystyle \ln a+\ln x-\ln b$
 
-b) $\displaystyle \frac{1}{2}\ln a-\ln b-2\ln x$
+**b)** $\displaystyle \frac{1}{2}\ln a-\ln b-2\ln x$
 
-c) $\displaystyle \frac{1}{2}\ln 2+\frac{1}{2}\ln a+\ln x-\frac{1}{4}\ln z$
+**c)** $\displaystyle \frac{1}{2}\ln 2+\frac{1}{2}\ln a+\ln x-\frac{1}{4}\ln z$
 
-d) $\displaystyle \frac{3}{2}\ln a+\ln b-\frac{1}{8}\ln 8-\frac{3}{8}\ln z$
+**d)** $\displaystyle \frac{3}{2}\ln a+\ln b-\frac{1}{8}\ln 8-\frac{3}{8}\ln z$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$\ln \frac{ax}{b}\,=\,\ln a+\ln x-\ln b$$
 
-b)
+**b)**
 
 $$\ln \frac{\sqrt{a}}{b{x}^{2}}\,=\,\ln ({a}^{(1/2)})-\ln (b)-\ln ({x}^{2})\,=\,\frac{1}{2}\ln a-\ln b-2\ln x$$
 
-c)
+**c)**
 
 $$\ln \sqrt{2a\frac{{x}^{2}}{\sqrt{z}}}\,=\,\ln \left( {\left[ 2a\frac{{x}^{2}}{{z}^{1/2}} \right]}^{1/2} \right)\,=\,\ln ({2}^{1/2}{a}^{1/2}{x}^{2\cdot\frac{1}{2}}{z}^{\frac{1}{2}\cdot\left( -\frac{1}{2} \right)})\,=\,\frac{1}{2}\ln 2+\frac{1}{2}\ln a+\ln x-\frac{1}{4}\ln z$$
 
-d)
+**d)**
 
 $$
 \begin{aligned}
@@ -241,32 +241,32 @@ $$
 :class: miniexercise
 Fassen Sie folgende Terme in einen einzigen Logarithmus zusammen.
 
-a) $\displaystyle \ln 3+2\ln x-2\ln a$
+**a)** $\displaystyle \ln 3+2\ln x-2\ln a$
 
-b) $\displaystyle \frac{1}{2}\ln a+\ln b-2\ln a$
+**b)** $\displaystyle \frac{1}{2}\ln a+\ln b-2\ln a$
 
-c) $\displaystyle \ln a+x\ln x-\frac{1}{a}\ln b$
+**c)** $\displaystyle \ln a+x\ln x-\frac{1}{a}\ln b$
 
-d) $\displaystyle \frac{1}{2}(\ln (a+b)-\ln ab)$
+**d)** $\displaystyle \frac{1}{2}(\ln (a+b)-\ln ab)$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\displaystyle \ln \left( \frac{3{x}^{2}}{{a}^{2}} \right)$
+**a)** $\displaystyle \ln \left( \frac{3{x}^{2}}{{a}^{2}} \right)$
 
-b) $\displaystyle \ln \left( \frac{b}{\sqrt{{a}^{3}}} \right)$
+**b)** $\displaystyle \ln \left( \frac{b}{\sqrt{{a}^{3}}} \right)$
 
-c) $\displaystyle \ln \left( \frac{a{x}^{x}}{\sqrt[a]{b}} \right)$
+**c)** $\displaystyle \ln \left( \frac{a{x}^{x}}{\sqrt[a]{b}} \right)$
 
-d) $\displaystyle \ln \left( \sqrt{\frac{a+b}{ab}} \right)$
+**d)** $\displaystyle \ln \left( \sqrt{\frac{a+b}{ab}} \right)$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$\ln 3+2\ln x-2\ln a=\ln 3+\ln ({x}^{2})-\ln ({a}^{2})=\ln \left( \frac{3{x}^{2}}{{a}^{2}} \right)$$
 
-b)
+**b)**
 
 $$
 \begin{aligned}
@@ -275,11 +275,11 @@ $$
 \end{aligned}
 $$
 
-c)
+**c)**
 
 $$\ln a+x\ln x-\frac{1}{a}\ln b=\ln (a)+\ln ({x}^{x})-\ln ({b}^{\frac{1}{a}})=\ln \left( \frac{a{x}^{x}}{\sqrt[a]{b}} \right)$$
 
-d)
+**d)**
 
 $$
 \begin{aligned}
@@ -294,28 +294,28 @@ $$
 :class: miniexercise
 Lösen Sie die folgenden Gleichungen.
 
-a) $\displaystyle 3x-5=12x+4$
+**a)** $\displaystyle 3x-5=12x+4$
 
-b) $\displaystyle \begin{array}{l} x-3y=2 \\ x+2y=1 \end{array}$
+**b)** $\displaystyle \begin{array}{l} x-3y=2 \\ x+2y=1 \end{array}$
 
-c) $\displaystyle 3-\sqrt{{x}^{2}+1}=2x$
+**c)** $\displaystyle 3-\sqrt{{x}^{2}+1}=2x$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\displaystyle x=-1$
+**a)** $\displaystyle x=-1$
 
-b) $\displaystyle y=-\frac{1}{5}$
+**b)** $\displaystyle y=-\frac{1}{5}$
 
-c) $\displaystyle x=2-\frac{2}{\sqrt{3}}$
+**c)** $\displaystyle x=2-\frac{2}{\sqrt{3}}$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$\begin{array}{lrcl} & 3x-5 & = & 12x+4 \\ \Leftrightarrow & -5-4 & = & 12x-3x \\ \Leftrightarrow & -9 & = & 9x \\ \Leftrightarrow & x & = & -1 \end{array}$$
 
-b)
+**b)**
 
 $$\begin{array}{rcll} x-3y & = & 2 & \text{(I)} \\ x+2y & = & 1 & \text{(II)} \end{array}$$
 
@@ -323,7 +323,7 @@ x eliminieren: (I)-(II): $-5y\,=\,1\quad \Rightarrow\quad y\,=\,-\frac{1}{5}$
 
 y einsetzen in (II): $x+2\left( -\frac{1}{5} \right)=1\quad \Rightarrow\quad x\,=\,1+\frac{2}{5}\,=\,\frac{7}{5}$
 
-c)
+**c)**
 
 $$\begin{array}{lrcll} & 3-\sqrt{{x}^{2}+1} & = & 2x & |-3 \\ \Leftrightarrow & -\sqrt{{x}^{2}+1} & = & 2x-3 & |\cdot(-1) \\ \Leftrightarrow & \sqrt{{x}^{2}+1} & = & 3-2x & |\,(\ )^{2} \\ \Leftrightarrow & {x}^{2}+1 & = & {(3-2x)}^{2} & \\ \Leftrightarrow & {x}^{2}+1 & = & 9-12x+4{x}^{2} & \text{| Alles auf eine Seite bringen} \\ \Leftrightarrow & 0 & = & 9-12x+4{x}^{2}-{x}^{2}-1 & \\ \Leftrightarrow & 3{x}^{2}-12x+8 & = & 0 & |\,/3 \\ \Leftrightarrow & {x}^{2}-4x+\frac{8}{3} & = & 0 & \end{array}$$
 

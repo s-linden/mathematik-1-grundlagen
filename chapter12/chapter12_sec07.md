@@ -4,20 +4,20 @@
 :class: miniexercise
 Bestimmen Sie die folgenden bestimmten Integrale.
 
-a) $\displaystyle \int_{-2}^{3}(x+2)(x-3)\,dx$
+**a)** $\displaystyle \int_{-2}^{3}(x+2)(x-3)\,dx$
 
-b) $\displaystyle \int_{a}^{b}\left(a_0+a_1x+a_2x^2\right)dx$
+**b)** $\displaystyle \int_{a}^{b}\left(a_0+a_1x+a_2x^2\right)dx$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\displaystyle -\frac{125}{6}$
+**a)** $\displaystyle -\frac{125}{6}$
 
-b) $\displaystyle a_0(b-a)+\frac{1}{2}a_1(b^2-a^2)+\frac{1}{3}a_2(b^3-a^3)$
+**b)** $\displaystyle a_0(b-a)+\frac{1}{2}a_1(b^2-a^2)+\frac{1}{3}a_2(b^3-a^3)$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$
 \begin{aligned}
@@ -25,7 +25,7 @@ $$
 \end{aligned}
 $$
 
-b)
+**b)**
 
 $$
 \begin{aligned}
@@ -39,56 +39,56 @@ $$
 :class: miniexercise
 Integrieren Sie.
 
-a) $\displaystyle \int\left(x^4+x\right)dx$
+**a)** $\displaystyle \int\left(x^4+x\right)dx$
 
-b) $\displaystyle \int\left(2x^3-3x^2+6\right)dx$
+**b)** $\displaystyle \int\left(2x^3-3x^2+6\right)dx$
 
-c) $\displaystyle \int\frac{2}{3}\left(3x-5x^3+2x^6\right)dx$
+**c)** $\displaystyle \int\frac{2}{3}\left(3x-5x^3+2x^6\right)dx$
 
-d) $\displaystyle \int\cos x\,dx$
+**d)** $\displaystyle \int\cos x\,dx$
 
-e) $\displaystyle \int\left(3\cos x+\sin x\right)dx$
+**e)** $\displaystyle \int\left(3\cos x+\sin x\right)dx$
 
-f) $\displaystyle \int\frac{1}{\cos^2x}\,dx$
+**f)** $\displaystyle \int\frac{1}{\cos^2x}\,dx$
 
-g) $\displaystyle \int x\left(3x^2+4x\right)dx$
+**g)** $\displaystyle \int x\left(3x^2+4x\right)dx$
 
-h) $\displaystyle \int(x-1)(x^2-4)\,dx$
+**h)** $\displaystyle \int(x-1)(x^2-4)\,dx$
 
-i) $\displaystyle \int e^x\,dx$
+**i)** $\displaystyle \int e^x\,dx$
 
-j) $\displaystyle \int e^{-2x}\,dx$
+**j)** $\displaystyle \int e^{-2x}\,dx$
 
-k) $\displaystyle \int a^x\,dx$ mit $a\in\mathbb{R}^{+}\setminus\{1\}$
+**k)** $\displaystyle \int a^x\,dx$ mit $a\in\mathbb{R}^{+}\setminus\{1\}$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\displaystyle \int\left(x^4+x\right)dx=\frac{x^5}{5}+\frac{x^2}{2}+C$
+**a)** $\displaystyle \int\left(x^4+x\right)dx=\frac{x^5}{5}+\frac{x^2}{2}+C$
 
-b) $\displaystyle \int\left(2x^3-3x^2+6\right)dx=\frac{x^4}{2}-x^3+6x+C$
+**b)** $\displaystyle \int\left(2x^3-3x^2+6\right)dx=\frac{x^4}{2}-x^3+6x+C$
 
-c) $\displaystyle \int\frac{2}{3}\left(3x-5x^3+2x^6\right)dx=x^2-\frac{5}{6}x^4+\frac{4}{21}x^7+C$
+**c)** $\displaystyle \int\frac{2}{3}\left(3x-5x^3+2x^6\right)dx=x^2-\frac{5}{6}x^4+\frac{4}{21}x^7+C$
 
-d) $\displaystyle \int\cos x\,dx=\sin x+C$
+**d)** $\displaystyle \int\cos x\,dx=\sin x+C$
 
-e) $\displaystyle \int\left(3\cos x+\sin x\right)dx=3\sin x-\cos x+C$
+**e)** $\displaystyle \int\left(3\cos x+\sin x\right)dx=3\sin x-\cos x+C$
 
-f) $\displaystyle \int\frac{1}{\cos^2x}\,dx=\tan x+C$
+**f)** $\displaystyle \int\frac{1}{\cos^2x}\,dx=\tan x+C$
 
-g) $\displaystyle \int x\left(3x^2+4x\right)dx=\frac{3}{4}x^4+\frac{4}{3}x^3+C$
+**g)** $\displaystyle \int x\left(3x^2+4x\right)dx=\frac{3}{4}x^4+\frac{4}{3}x^3+C$
 
-h) $\displaystyle \int(x-1)(x^2-4)\,dx=\frac{x^4}{4}-\frac{x^3}{3}-2x^2+4x+C$
+**h)** $\displaystyle \int(x-1)(x^2-4)\,dx=\frac{x^4}{4}-\frac{x^3}{3}-2x^2+4x+C$
 
-i) $\displaystyle \int e^x\,dx=e^x+C$
+**i)** $\displaystyle \int e^x\,dx=e^x+C$
 
-j) $\displaystyle \int e^{-2x}\,dx=-\frac{1}{2}e^{-2x}+C$
+**j)** $\displaystyle \int e^{-2x}\,dx=-\frac{1}{2}e^{-2x}+C$
 
-k) $\displaystyle \int a^x\,dx=\frac{1}{\ln a}\,a^x+C$
+**k)** $\displaystyle \int a^x\,dx=\frac{1}{\ln a}\,a^x+C$
 
 ```{dropdown} Lösungsweg
-k)
+**k)**
 
 $$
 \begin{aligned}
@@ -102,52 +102,52 @@ $$
 :class: miniexercise
 Integrieren Sie mit der Substitutionsregel.
 
-a) $\displaystyle \int(ax+b)\,dx$ (setze $z=ax+b$)
+**a)** $\displaystyle \int(ax+b)\,dx$ (setze $z=ax+b$)
 
-b) $\displaystyle \int 2\cos(2x)\,dx$
+**b)** $\displaystyle \int 2\cos(2x)\,dx$
 
-c) $\displaystyle \int\sin(4x+2)\,dx$
+**c)** $\displaystyle \int\sin(4x+2)\,dx$
 
-d) $\displaystyle \int\sin\!\left(\frac{ax+b}{c}\right)dx$
+**d)** $\displaystyle \int\sin\!\left(\frac{ax+b}{c}\right)dx$
 
-e) $\displaystyle \int\frac{3}{(x+7)^2}\,dx$
+**e)** $\displaystyle \int\frac{3}{(x+7)^2}\,dx$
 
-f) $\displaystyle \int\frac{1}{2(5-3x)^2}\,dx$
+**f)** $\displaystyle \int\frac{1}{2(5-3x)^2}\,dx$
 
-g) $\displaystyle \int\sqrt{1+x}\,dx$
+**g)** $\displaystyle \int\sqrt{1+x}\,dx$
 
-h) $\displaystyle \int\frac{x}{\sqrt{x^2+1}}\,dx$
+**h)** $\displaystyle \int\frac{x}{\sqrt{x^2+1}}\,dx$
 
-i) $\displaystyle \int e^x\sqrt{1+e^x}\,dx$
+**i)** $\displaystyle \int e^x\sqrt{1+e^x}\,dx$
 
-j) $\displaystyle \int a^x\sqrt{1+a^x}\,dx$ mit $a\in\mathbb{R}^{+}\setminus\{1\}$
+**j)** $\displaystyle \int a^x\sqrt{1+a^x}\,dx$ mit $a\in\mathbb{R}^{+}\setminus\{1\}$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\displaystyle \int(ax+b)\,dx=\frac{a}{2}x^2+bx+C$
+**a)** $\displaystyle \int(ax+b)\,dx=\frac{a}{2}x^2+bx+C$
 
-b) $\displaystyle \int 2\cos(2x)\,dx=\sin(2x)+C$
+**b)** $\displaystyle \int 2\cos(2x)\,dx=\sin(2x)+C$
 
-c) $\displaystyle \int\sin(4x+2)\,dx=-\frac{1}{4}\cos(4x+2)+C$
+**c)** $\displaystyle \int\sin(4x+2)\,dx=-\frac{1}{4}\cos(4x+2)+C$
 
-d) $\displaystyle \int\sin\!\left(\frac{ax+b}{c}\right)dx=-\frac{c}{a}\cos\!\left(\frac{ax+b}{c}\right)+C$
+**d)** $\displaystyle \int\sin\!\left(\frac{ax+b}{c}\right)dx=-\frac{c}{a}\cos\!\left(\frac{ax+b}{c}\right)+C$
 
-e) $\displaystyle \int\frac{3}{(x+7)^2}\,dx=-\frac{3}{x+7}+C$
+**e)** $\displaystyle \int\frac{3}{(x+7)^2}\,dx=-\frac{3}{x+7}+C$
 
-f) $\displaystyle \int\frac{1}{2(5-3x)^2}\,dx=\frac{1}{6}\cdot\frac{1}{5-3x}+C$
+**f)** $\displaystyle \int\frac{1}{2(5-3x)^2}\,dx=\frac{1}{6}\cdot\frac{1}{5-3x}+C$
 
-g) $\displaystyle \int\sqrt{1+x}\,dx=\frac{2}{3}(1+x)^{3/2}+C$
+**g)** $\displaystyle \int\sqrt{1+x}\,dx=\frac{2}{3}(1+x)^{3/2}+C$
 
-h) $\displaystyle \int\frac{x}{\sqrt{x^2+1}}\,dx=\sqrt{x^2+1}+C$
+**h)** $\displaystyle \int\frac{x}{\sqrt{x^2+1}}\,dx=\sqrt{x^2+1}+C$
 
-i) $\displaystyle \int e^x\sqrt{1+e^x}\,dx=\frac{2}{3}(1+e^x)^{3/2}+C$
+**i)** $\displaystyle \int e^x\sqrt{1+e^x}\,dx=\frac{2}{3}(1+e^x)^{3/2}+C$
 
-j) $\displaystyle \int a^x\sqrt{1+a^x}\,dx=\frac{1}{\ln a}\cdot\frac{2}{3}\left(1+a^x\right)^{3/2}+C$
+**j)** $\displaystyle \int a^x\sqrt{1+a^x}\,dx=\frac{1}{\ln a}\cdot\frac{2}{3}\left(1+a^x\right)^{3/2}+C$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$
 \begin{aligned}
@@ -158,7 +158,7 @@ $$
 \end{aligned}
 $$
 
-b)
+**b)**
 
 $$
 \begin{aligned}
@@ -167,7 +167,7 @@ $$
 \end{aligned}
 $$
 
-c)
+**c)**
 
 $$
 \begin{aligned}
@@ -176,7 +176,7 @@ $$
 \end{aligned}
 $$
 
-d)
+**d)**
 
 $$
 \begin{aligned}
@@ -189,7 +189,7 @@ $$
 \end{aligned}
 $$
 
-e)
+**e)**
 
 $$
 \begin{aligned}
@@ -198,7 +198,7 @@ $$
 \end{aligned}
 $$
 
-f)
+**f)**
 
 $$
 \begin{aligned}
@@ -208,7 +208,7 @@ $$
 \end{aligned}
 $$
 
-g)
+**g)**
 
 $$
 \begin{aligned}
@@ -217,7 +217,7 @@ $$
 \end{aligned}
 $$
 
-h)
+**h)**
 
 $$
 \begin{aligned}
@@ -226,7 +226,7 @@ $$
 \end{aligned}
 $$
 
-i)
+**i)**
 
 $$
 \begin{aligned}
@@ -235,7 +235,7 @@ $$
 \end{aligned}
 $$
 
-j)
+**j)**
 
 $$
 \begin{aligned}
@@ -251,28 +251,28 @@ $$
 :class: miniexercise
 Integrieren Sie mittels partieller Integration.
 
-a) $\displaystyle \int x\sin x\,dx$
+**a)** $\displaystyle \int x\sin x\,dx$
 
-b) $\displaystyle \int x\cos 3x\,dx$
+**b)** $\displaystyle \int x\cos 3x\,dx$
 
-c) $\displaystyle \int x^2\sin x\,dx$
+**c)** $\displaystyle \int x^2\sin x\,dx$
 
-d) $\displaystyle \int\cos^2x\,dx$
+**d)** $\displaystyle \int\cos^2x\,dx$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\displaystyle \int x\sin x\,dx=-x\cos x+\sin x+C$
+**a)** $\displaystyle \int x\sin x\,dx=-x\cos x+\sin x+C$
 
-b) $\displaystyle \int x\cos 3x\,dx=\frac{x}{3}\sin(3x)+\frac{1}{9}\cos(3x)+C$
+**b)** $\displaystyle \int x\cos 3x\,dx=\frac{x}{3}\sin(3x)+\frac{1}{9}\cos(3x)+C$
 
-c) $\displaystyle \int x^2\sin x\,dx=-x^2\cos x+2x\sin x+2\cos x+C$
+**c)** $\displaystyle \int x^2\sin x\,dx=-x^2\cos x+2x\sin x+2\cos x+C$
 
-d) $\displaystyle \int\cos^2x\,dx=\frac{1}{2}\left(\cos x\sin x+x\right)+C$
+**d)** $\displaystyle \int\cos^2x\,dx=\frac{1}{2}\left(\cos x\sin x+x\right)+C$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$
 \begin{aligned}
@@ -281,7 +281,7 @@ $$
 \end{aligned}
 $$
 
-b)
+**b)**
 
 $$
 \begin{aligned}
@@ -290,7 +290,7 @@ $$
 \end{aligned}
 $$
 
-c)
+**c)**
 
 $$
 \begin{aligned}
@@ -300,7 +300,7 @@ $$
 \end{aligned}
 $$
 
-d)
+**d)**
 
 $$
 \begin{aligned}

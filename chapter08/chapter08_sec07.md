@@ -4,27 +4,27 @@
 :class: miniexercise
 Gegeben seien die komplexen Zahlen $z_1=2-2\mathrm{i}$ und $z_2=1+\sqrt{3}\,\mathrm{i}$. Berechnen Sie
 
-a) $z_1+z_2$
+**a)** $z_1+z_2$
 
-b) $z_1-z_2$
+**b)** $z_1-z_2$
 
-c) $z_1\cdot z_2$
+**c)** $z_1\cdot z_2$
 
-d) $z_1+\overline{z}_1$
+**d)** $z_1+\overline{z}_1$
 
-e) $|z_1|$, $|z_2|$
+**e)** $|z_1|$, $|z_2|$
 
-f) $|z_1\cdot z_2|$
+**f)** $|z_1\cdot z_2|$
 
-g) $\dfrac{z_1}{z_2}$
+**g)** $\dfrac{z_1}{z_2}$
 
-h) $\overline{z}_1$, $\overline{z}_2$
+**h)** $\overline{z}_1$, $\overline{z}_2$
 
-i) $z_1\cdot\overline{z}_1$
+**i)** $z_1\cdot\overline{z}_1$
 
-j) $\left|\dfrac{z_1}{z_2}\right|$
+**j)** $\left|\dfrac{z_1}{z_2}\right|$
 
-k) $\arg(z_1)$, $\arg(z_2)$
+**k)** $\arg(z_1)$, $\arg(z_2)$
 
 Hierin bezeichnet $\arg(z)$ das Argument $\varphi$ von $z$.
 ```
@@ -32,54 +32,54 @@ Hierin bezeichnet $\arg(z)$ das Argument $\varphi$ von $z$.
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $3+(\sqrt{3}-2)\mathrm{i}$
+**a)** $3+(\sqrt{3}-2)\mathrm{i}$
 
-b) $1-(2+\sqrt{3})\mathrm{i}$
+**b)** $1-(2+\sqrt{3})\mathrm{i}$
 
-c) $2+2\sqrt{3}+(2\sqrt{3}-2)\mathrm{i}$
+**c)** $2+2\sqrt{3}+(2\sqrt{3}-2)\mathrm{i}$
 
-d) $4$
+**d)** $4$
 
-e) $|z_1|=2\sqrt{2}$, $|z_2|=2$
+**e)** $|z_1|=2\sqrt{2}$, $|z_2|=2$
 
-f) $|z_1\cdot z_2|=4\sqrt{2}$
+**f)** $|z_1\cdot z_2|=4\sqrt{2}$
 
-g) $\displaystyle\frac{z_1}{z_2}=\frac{1}{4}\left[2-2\sqrt{3}-\mathrm{i}(2+2\sqrt{3})\right]\approx-0{,}366-1{,}366\,\mathrm{i}$
+**g)** $\displaystyle\frac{z_1}{z_2}=\frac{1}{4}\left[2-2\sqrt{3}-\mathrm{i}(2+2\sqrt{3})\right]\approx-0{,}366-1{,}366\,\mathrm{i}$
 
-h) $\overline{z}_1=2+2\mathrm{i}$, $\overline{z}_2=1-\sqrt{3}\,\mathrm{i}$
+**h)** $\overline{z}_1=2+2\mathrm{i}$, $\overline{z}_2=1-\sqrt{3}\,\mathrm{i}$
 
-i) $8$
+**i)** $8$
 
-j) $\sqrt{2}$
+**j)** $\sqrt{2}$
 
-k) $\arg(z_1)=\dfrac{7}{4}\pi$, $\arg(z_2)=\dfrac{\pi}{3}$
+**k)** $\arg(z_1)=\dfrac{7}{4}\pi$, $\arg(z_2)=\dfrac{\pi}{3}$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $${z}_{1}+{z}_{2}=2-2\mathrm{i}+1+\sqrt{3}\mathrm{i}=3+(\sqrt{3}-2)\mathrm{i}$$
 
-b)
+**b)**
 
 $${z}_{1}-{z}_{2}=2-2\mathrm{i}-(1+\sqrt{3}\mathrm{i})=1-(2+\sqrt{3})\mathrm{i}$$
 
-c)
+**c)**
 
 $${z}_{1}\cdot{z}_{2}=(2-2\mathrm{i})\cdot(1+\sqrt{3}\mathrm{i})=2-2\sqrt{3}{\mathrm{i}}^{2}+(2\sqrt{3}-2)\mathrm{i}=2+2\sqrt{3}+(2\sqrt{3}-2)\mathrm{i}$$
 
-d)
+**d)**
 
 $${z}_{1}+\overline{z}_{1}=2-2\mathrm{i}+2+2\mathrm{i}=4$$
 
-e)
+**e)**
 
 $$\left|{z}_{1}\right|=\sqrt{{2}^{2}+{(2)}^{2}}=\sqrt{8}=\sqrt{4\cdot2}=2\sqrt{2}\,,\,\left|{z}_{2}\right|=\sqrt{{1}^{2}+\sqrt{{3}^{2}}}=\sqrt{4}=2$$
 
-f)
+**f)**
 
 $$\left|{z}_{1}\cdot{z}_{2}\right|=\left|{z}_{1}\right|\cdot\left|{z}_{2}\right|=2\sqrt{2}\cdot2=4\sqrt{2}$$
 
-g)
+**g)**
 
 $$
 \begin{aligned}
@@ -88,15 +88,15 @@ $$
 \end{aligned}
 $$
 
-h)
+**h)**
 
 $$\overline{z}_{1}=2+2\mathrm{i}\,,\,\overline{z}_{2}=1-\mathrm{i}\sqrt{3}$$
 
-i)
+**i)**
 
 $${z}_{1}\cdot\overline{z}_{1}=(2-2\mathrm{i})\cdot(2+2\mathrm{i})=4-{\mathrm{i}}^{2}4=4+4=8$$
 
-j)
+**j)**
 
 Mit dem Ergebnis von g):
 
@@ -107,7 +107,7 @@ $$
 \end{aligned}
 $$
 
-k)
+**k)**
 
 $$
 \begin{aligned}
@@ -122,28 +122,28 @@ $$
 :class: miniexercise
 Führen Sie die Division aus. (Das Ergebnis soll Normalform haben.)
 
-a) $\displaystyle z=\frac{1+\frac{1}{\mathrm{i}}}{1-\frac{1}{\mathrm{i}}}$
+**a)** $\displaystyle z=\frac{1+\frac{1}{\mathrm{i}}}{1-\frac{1}{\mathrm{i}}}$
 
-b) $\displaystyle z=\frac{\frac{1}{2}(5+\mathrm{i})}{2+\frac{1}{1-\mathrm{i}}}$
+**b)** $\displaystyle z=\frac{\frac{1}{2}(5+\mathrm{i})}{2+\frac{1}{1-\mathrm{i}}}$
 
-c) $\displaystyle z=\frac{(1+2\mathrm{i})(2-\mathrm{i})+1}{{(2-\mathrm{i})}^{2}-2+\mathrm{i}}$
+**c)** $\displaystyle z=\frac{(1+2\mathrm{i})(2-\mathrm{i})+1}{{(2-\mathrm{i})}^{2}-2+\mathrm{i}}$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $-\mathrm{i}$
+**a)** $-\mathrm{i}$
 
-b) $1$
+**b)** $1$
 
-c) $\dfrac{1}{5}(-2+9\mathrm{i})$
+**c)** $\dfrac{1}{5}(-2+9\mathrm{i})$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$z=\frac{1+\frac{1}{\mathrm{i}}}{1-\frac{1}{\mathrm{i}}}=\frac{\frac{\mathrm{i}}{\mathrm{i}}+\frac{1}{\mathrm{i}}}{\frac{\mathrm{i}}{\mathrm{i}}-\frac{1}{\mathrm{i}}}=\frac{\frac{1+\mathrm{i}}{\mathrm{i}}}{\frac{\mathrm{i}-1}{\mathrm{i}}}=\frac{1+\mathrm{i}}{\mathrm{i}-1}=\frac{1+\mathrm{i}}{\mathrm{i}-1}\cdot\frac{\mathrm{i}+1}{\mathrm{i}+1}=\frac{1+2\mathrm{i}+{\mathrm{i}}^{2}}{{\mathrm{i}}^{2}-1}=\frac{2\mathrm{i}}{-2}=-\mathrm{i}$$
 
-b)
+**b)**
 
 $$
 \begin{aligned}
@@ -152,7 +152,7 @@ z&=\frac{\frac{1}{2}(5+\mathrm{i})}{2+\frac{1}{1-\mathrm{i}}}=\frac{\frac{1}{2}(
 \end{aligned}
 $$
 
-c)
+**c)**
 
 $$
 \begin{aligned}
@@ -167,13 +167,13 @@ $$
 :class: miniexercise
 Berechnen Sie die Beträge dieser komplexen Zahlen.
 
-a) $\displaystyle z=\frac{2+3\mathrm{i}}{1+\mathrm{i}}$
+**a)** $\displaystyle z=\frac{2+3\mathrm{i}}{1+\mathrm{i}}$
 
-b) $\displaystyle z=\frac{\mathrm{i}}{(1+2\mathrm{i})3{\mathrm{e}}^{-\mathrm{i}}}$
+**b)** $\displaystyle z=\frac{\mathrm{i}}{(1+2\mathrm{i})3{\mathrm{e}}^{-\mathrm{i}}}$
 
-c) $\displaystyle z=\frac{1-\mathrm{i}}{2{\mathrm{e}}^{\mathrm{i}\pi/3}}$
+**c)** $\displaystyle z=\frac{1-\mathrm{i}}{2{\mathrm{e}}^{\mathrm{i}\pi/3}}$
 
-d) $\displaystyle z=\frac{1+3\mathrm{i}}{(1+\mathrm{i})(1-\mathrm{i})}$
+**d)** $\displaystyle z=\frac{1+3\mathrm{i}}{(1+\mathrm{i})(1-\mathrm{i})}$
 
 Tipp: Es ist $\displaystyle\left|\frac{z_1}{z_2}\right|=\frac{|z_1|}{|z_2|}$.
 ```
@@ -181,16 +181,16 @@ Tipp: Es ist $\displaystyle\left|\frac{z_1}{z_2}\right|=\frac{|z_1|}{|z_2|}$.
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $\sqrt{\dfrac{13}{2}}$
+**a)** $\sqrt{\dfrac{13}{2}}$
 
-b) $\dfrac{1}{3\sqrt{5}}$
+**b)** $\dfrac{1}{3\sqrt{5}}$
 
-c) $\dfrac{\sqrt{2}}{2}$
+**c)** $\dfrac{\sqrt{2}}{2}$
 
-d) $\dfrac{\sqrt{10}}{2}$
+**d)** $\dfrac{\sqrt{10}}{2}$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$\left|z\right|=\left|\frac{2+3\mathrm{i}}{1+\mathrm{i}}\right|=\left|\frac{2+3\mathrm{i}}{1+\mathrm{i}}\frac{1-\mathrm{i}}{1-\mathrm{i}}\right|=\left|\frac{2-2\mathrm{i}+3\mathrm{i}-3{\mathrm{i}}^{2}}{1-{\mathrm{i}}^{2}}\right|=\left|\frac{5+\mathrm{i}}{2}\right|=\sqrt{{\left( \frac{5}{2} \right)}^{2}+{\left( \frac{1}{2} \right)}^{2}}=\sqrt{\frac{26}{4}}=\sqrt{\frac{13}{2}}$$
 
@@ -198,15 +198,15 @@ alternativ:
 
 $$\left|z\right|=\left|\frac{2+3\mathrm{i}}{1+\mathrm{i}}\right|=\frac{\left|2+3\mathrm{i}\right|}{\left|1+i\right|}=\frac{\sqrt{{2}^{2}+{3}^{2}}}{\sqrt{{1}^{2}+{1}^{2}}}=\sqrt{\frac{13}{2}}$$
 
-b)
+**b)**
 
 $$\left|z\right|=\left|\frac{\mathrm{i}}{(1+2\mathrm{i})3{\mathrm{e}}^{-\mathrm{i}}}\right|=\frac{\left|\mathrm{i}\right|}{\left|1+2\mathrm{i}\right|\left|3{\mathrm{e}}^{-\mathrm{i}}\right|}=\frac{1}{\sqrt{1+{2}^{2}}\cdot3}=\frac{1}{3\sqrt{5}}$$
 
-c)
+**c)**
 
 $$\left|z\right|=\left|\frac{1-\mathrm{i}}{2{\mathrm{e}}^{\mathrm{i}\pi/3}}\right|=\frac{\left|1-\mathrm{i}\right|}{\left|2\right|\cdot\left|{\mathrm{e}}^{\mathrm{i}\pi/3}\right|}=\frac{\sqrt{{1}^{2}+{1}^{2}}}{2\cdot1}=\frac{\sqrt{2}}{2}$$
 
-d)
+**d)**
 
 $$\left|z\right|=\left|\frac{1+3\mathrm{i}}{(1+\mathrm{i})(1-\mathrm{i})}\right|=\frac{\left|1+3\mathrm{i}\right|}{\left|1+\mathrm{i}\right|\cdot\left|1-\mathrm{i}\right|}=\frac{\sqrt{{1}^{2}+{3}^{2}}}{\sqrt{{1}^{2}+{1}^{2}}\sqrt{{1}^{2}+{1}^{2}}}=\frac{\sqrt{10}}{2}$$
 ```
@@ -216,20 +216,20 @@ $$\left|z\right|=\left|\frac{1+3\mathrm{i}}{(1+\mathrm{i})(1-\mathrm{i})}\right|
 :class: miniexercise
 Berechnen Sie
 
-a) $\displaystyle {(\sqrt{3}+\mathrm{i})}^{9}$
+**a)** $\displaystyle {(\sqrt{3}+\mathrm{i})}^{9}$
 
-b) $\displaystyle {\left( \frac{1}{2}-\mathrm{i}\sqrt{\frac{3}{4}} \right)}^{12}$
+**b)** $\displaystyle {\left( \frac{1}{2}-\mathrm{i}\sqrt{\frac{3}{4}} \right)}^{12}$
 ```
 
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) $-512\,\mathrm{i}$
+**a)** $-512\,\mathrm{i}$
 
-b) $1$
+**b)** $1$
 
 ```{dropdown} Lösungsweg
-a)
+**a)**
 
 $$
 \begin{aligned}
@@ -238,7 +238,7 @@ z&=\sqrt{3}+\mathrm{i}\Rightarrow\,r=\left|z\right|=\sqrt{{\sqrt{3}}^{2}+{1}^{2}
 \end{aligned}
 $$
 
-b)
+**b)**
 
 $$
 \begin{aligned}
@@ -295,7 +295,7 @@ $${z}_{2}=\sqrt[3]{2}\cdot{\mathrm{e}}^{\mathrm{i}(\frac{3\pi}{2}+2\cdot2\pi)/3}
 
 ```{admonition} Übung 8.6
 :class: miniexercise, vernetzend
-a) Gegeben seien die komplexen Zahlen
+**a)** Gegeben seien die komplexen Zahlen
 
 $$z_1=\frac{1+3\mathrm{i}}{1+\mathrm{i}}\qquad\text{und}\qquad z_2=(2-\mathrm{i})\cdot(1+3\mathrm{i}).$$
 
@@ -305,7 +305,7 @@ $$z_1=\frac{1+3\mathrm{i}}{1+\mathrm{i}}\qquad\text{und}\qquad z_2=(2-\mathrm{i}
 
 (iii) Entscheiden Sie ohne weitere Rechnung, welche der beiden Zahlen den größeren Betrag hat. Begründen Sie Ihre Antwort.
 
-b) Gegeben sei die komplexe Zahl
+**b)** Gegeben sei die komplexe Zahl
 
 $$z_3=\frac{\sqrt{2}}{2}+\frac{\sqrt{2}}{2}\,\mathrm{i}.$$
 
@@ -319,13 +319,13 @@ Hinweis: Es ist $\cos\left(\frac{\pi}{4}\right)=\frac{\sqrt{2}}{2}$.
 `````{admonition} Lösung
 :class: miniexercise, toggle
 
-a) (i) $z_1=2+\mathrm{i}$, $z_2=5+5\mathrm{i}$
+**a)** (i) $z_1=2+\mathrm{i}$, $z_2=5+5\mathrm{i}$
 
 (ii) siehe {numref}`Abb. %s <uebung_8_6_zahlenebene>` im Lösungsweg
 
 (iii) $z_2$ hat den größeren Betrag.
 
-b) (i) $z_3=\mathrm{e}^{\mathrm{i}\frac{\pi}{4}}$
+**b)** (i) $z_3=\mathrm{e}^{\mathrm{i}\frac{\pi}{4}}$
 
 (ii) ${z_3}^{4}=-1$
 
