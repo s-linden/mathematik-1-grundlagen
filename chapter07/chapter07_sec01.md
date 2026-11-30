@@ -41,7 +41,12 @@ des Spats, den ihre Spalten aufspannen.
 
 Die Determinante gibt es nur für quadratische Matrizen. Sie ordnet jeder
 quadratischen Matrix eine reelle Zahl zu und wird in der Regel mit $\det$
-abgekürzt. Für $(3\times 3)$-Matrizen gibt es ein einfaches Rechenschema, die **Regel von Sarrus**. Für die Matrix
+abgekürzt. Manchmal werden auch zwei senkrechte Striche genommen, die die
+Matrixklammern ersetzen:
+
+$$\det\begin{pmatrix} a & b & c \\ d & e & f \\ g & h & i \end{pmatrix} = \left|\begin{matrix} a & b & c \\ d & e & f \\ g & h & i \end{matrix}\right|.$$
+
+Für $(3\times 3)$-Matrizen gibt es ein einfaches Rechenschema, die **Regel von Sarrus**. Für die Matrix
 
 $$\mathbf{A} = \begin{pmatrix} a & b & c \\ d & e & f \\ g & h & i \end{pmatrix}$$
 
@@ -111,12 +116,6 @@ $$\det(\mathbf{A}) = a\cdot d - c\cdot b.$$
 Die Determinante einer
 $(2\times 2)$-Matrix ist also der orientierte Flächeninhalt des
 Parallelogramms, das ihre Spalten aufspannen.
-
-Manchmal werden auch zwei senkrechte Striche genommen, die die Matrixklammern
-ersetzen, um die Determinante einer Matrix zu kennzeichnen:
-
-$$\left|\begin{matrix} a & b \\ c & d \end{matrix}\right|
-= a\cdot d - c\cdot b.$$
 
 Wir betrachten ein Beispiel:
 
