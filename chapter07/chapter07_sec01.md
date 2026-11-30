@@ -131,7 +131,7 @@ $$\det\begin{pmatrix} 2 & 3 \\ 1 & 5 \end{pmatrix} =
 2\cdot 5 - 1\cdot 3 = 7.$$
 
 (chap07sec01_laplace)=
-## Determinante von $(n\times n)$-Matrizen
+## Determinante von $(n\times n)$-Matrizen\*
 
 Auch für größere quadratische Matrizen gibt die Determinante ein solches
 orientiertes Volumen an, nur dass wir es uns ab vier Dimensionen nicht mehr
