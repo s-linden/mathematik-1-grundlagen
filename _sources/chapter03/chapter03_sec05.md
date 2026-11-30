@@ -123,8 +123,8 @@ $Q$ verbindet, also
 
 $$P + \vec{v} = Q.$$
 
-Im vorherigen Kapitel haben wir schon gelernt, dass dieser Vektor aus den
-komponentenweisen Differenzen der Punktkoordinaten besteht:
+In [Abschnitt 3.4](chapter03_sec04.md) haben wir schon gelernt, dass dieser Vektor aus den
+komponentenweisen Differenzen der Punktkoordinaten besteht, siehe {eq}`chap03sec04_verbindungsvektor`:
 
 $$\vec{v} = \begin{pmatrix} Q_1 - P_1 \\ Q_2 - P_2 \\ \vdots \\ Q_n - P_n
 \end{pmatrix}.$$

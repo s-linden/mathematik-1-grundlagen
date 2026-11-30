@@ -85,7 +85,7 @@ $$\det(\mathbf{A}) = 4 - 16 = -12.$$
 
 ```{admonition} Achtung
 :class: warning
-Die Regel von Sarrus gilt **nur** für $(3\times 3)$-Matrizen. Für größere Matrizen verwendet man den Laplaceschen Entwicklungssatz, den wir weiter unten kennenlernen.
+Die Regel von Sarrus gilt **nur** für $(3\times 3)$-Matrizen. Für größere Matrizen verwendet man den Laplaceschen Entwicklungssatz, den wir {ref}`weiter unten <chap07sec01_laplace>` kennenlernen.
 ```
 
 Besonders wichtig ist der Fall, dass die Determinante null ist. Dann ist der
@@ -123,6 +123,7 @@ $$\det\begin{pmatrix} 2 & 3 \\ 1 & 5 \end{pmatrix} =
 \left|\begin{matrix} 2 & 3 \\ 1 & 5 \end{matrix}\right| =
 2\cdot 5 - 1\cdot 3 = 7.$$
 
+(chap07sec01_laplace)=
 ## Determinante von $(n\times n)$-Matrizen
 
 Auch für größere quadratische Matrizen gibt die Determinante ein solches

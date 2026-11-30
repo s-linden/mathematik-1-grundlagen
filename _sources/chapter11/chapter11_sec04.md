@@ -47,7 +47,7 @@ f^{(7)}(x) &= 0 \\
 
 ## Monotonie
 
-Den Begriff Monotonie haben wir schon bei Folgen kennengelernt. Bei Funktionen
+Den Begriff Monotonie haben wir schon {ref}`bei Folgen <chap09sec01_monotonie>` kennengelernt. Bei Funktionen
 wird Monotonie analog definiert.
 
 Wir betrachten alle Stellen $x_1$ und $x_2$ mit der Eigenschaft $x_1 < x_2$.

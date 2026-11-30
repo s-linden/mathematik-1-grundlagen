@@ -47,7 +47,7 @@ werden.
 
 ## Diagonalmatrix
 
-Im vorherigen Kapitel haben wir den Fachbegriff Hauptdiagonale kennengelernt.
+Im vorherigen Abschnitt haben wir den Fachbegriff Hauptdiagonale kennengelernt.
 Damit sind die Einträge einer Matrix gemeint, bei denen die Zeilenposition
 gleich der Spaltenposition ist, also $a_{11}$, $a_{22}$, $a_{33}$, und so
 weiter. Eine Diagonalmatrix wird über alle anderen Elemente definiert.  
