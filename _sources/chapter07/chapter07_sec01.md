@@ -25,7 +25,7 @@ Dazu greifen wir auf das Spatprodukt aus Abschnitt 4.6 zurück.
 Die drei Spalten einer $(3\times 3)$-Matrix können wir als drei Vektoren
 $\vec{a}$, $\vec{b}$ und $\vec{c}$ im $\mathbb{R}^3$ auffassen:
 
-$$\mathbf{A} = \Bigg(\underbrace{\begin{matrix} {\color{#005A94} a_{11}} \\ {\color{#005A94} a_{21}} \\ {\color{#005A94} a_{31}} \end{matrix}}_{\color{#005A94} \vec{a}}\quad\underbrace{\begin{matrix} {\color{#C00000} a_{12}} \\ {\color{#C00000} a_{22}} \\ {\color{#C00000} a_{32}} \end{matrix}}_{\color{#C00000} \vec{b}}\quad\underbrace{\begin{matrix} {\color{#2E7D32} a_{13}} \\ {\color{#2E7D32} a_{23}} \\ {\color{#2E7D32} a_{33}} \end{matrix}}_{\color{#2E7D32} \vec{c}}\Bigg).$$
+$$\mathbf{A} = \Bigg(\underbrace{\begin{matrix} {\color{#005A94} a_{11}} \\ {\color{#005A94} a_{21}} \\ {\color{#005A94} a_{31}} \end{matrix}}_{\displaystyle\color{#005A94} \vec{a}\vphantom{\vec{b}}}\quad\underbrace{\begin{matrix} {\color{#C00000} a_{12}} \\ {\color{#C00000} a_{22}} \\ {\color{#C00000} a_{32}} \end{matrix}}_{\displaystyle\color{#C00000} \vec{b}\vphantom{\vec{b}}}\quad\underbrace{\begin{matrix} {\color{#2E7D32} a_{13}} \\ {\color{#2E7D32} a_{23}} \\ {\color{#2E7D32} a_{33}} \end{matrix}}_{\displaystyle\color{#2E7D32} \vec{c}\vphantom{\vec{b}}}\Bigg).$$
 
 Diese drei Vektoren spannen einen Spat auf ({numref}`Abb. %s <spat>`). Sein
 orientiertes Volumen ist das Spatprodukt
@@ -131,7 +131,7 @@ $$\det\begin{pmatrix} 2 & 3 \\ 1 & 5 \end{pmatrix} =
 2\cdot 5 - 1\cdot 3 = 7.$$
 
 (chap07sec01_laplace)=
-## Determinante von $(n\times n)$-Matrizen
+## Determinante von $(n\times n)$-Matrizen\*
 
 Auch für größere quadratische Matrizen gibt die Determinante ein solches
 orientiertes Volumen an, nur dass wir es uns ab vier Dimensionen nicht mehr
