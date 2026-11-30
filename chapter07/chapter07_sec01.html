@@ -503,8 +503,8 @@
                 <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lernziele">Lernziele</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#was-misst-die-determinante">Was misst die Determinante?</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#determinante-von-2-times-2-matrizen">Determinante von <span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrizen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#determinante-von-3-times-3-matrizen">Determinante von <span class="math notranslate nohighlight">\((3\times 3)\)</span>-Matrizen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#determinante-von-2-times-2-matrizen">Determinante von <span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrizen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#determinante-von-n-times-n-matrizen">Determinante von <span class="math notranslate nohighlight">\((n\times n)\)</span>-Matrizen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#eigenschaften-von-determinanten">Eigenschaften von Determinanten</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zusammenfassung-und-ausblick">Zusammenfassung und Ausblick</a></li>
@@ -532,8 +532,8 @@ Anwendungen hat, die sogenannte Determinante.</p>
 <ul class="simple">
 <li><p>Sie wissen, dass die Determinante das <strong>orientierte Volumen</strong> bzw. den
 <strong>orientierten Flächeninhalt</strong> angibt, den die Spalten der Matrix aufspannen.</p></li>
-<li><p>Sie können die <strong>Determinante</strong> einer <span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrix berechnen.</p></li>
-<li><p>Sie können die Determinante einer <span class="math notranslate nohighlight">\((3\times 3)\)</span>-Matrix mit der <strong>Regel von Sarrus</strong> berechnen.</p></li>
+<li><p>Sie können die <strong>Determinante</strong> einer <span class="math notranslate nohighlight">\((3\times 3)\)</span>-Matrix mit der <strong>Regel von Sarrus</strong> berechnen.</p></li>
+<li><p>Sie können die Determinante einer <span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrix berechnen.</p></li>
 <li><p>Sie können die Determinante einer <span class="math notranslate nohighlight">\((n\times n)\)</span>-Matrix mit <span class="math notranslate nohighlight">\(n&gt;2\)</span> berechnen,
 indem Sie den <strong>Laplaceschen Entwicklungssatz</strong> anwenden.</p></li>
 </ul>
@@ -555,107 +555,99 @@ Determinante von <span class="math notranslate nohighlight">\(\mathbf{A}\)</span
 <span class="eqno">(7.2)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-2" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = \left(\vec{a}\times\vec{b}\right)\cdot\vec{c}.\]</div>
 <p>Die Determinante einer <span class="math notranslate nohighlight">\((3\times 3)\)</span>-Matrix ist also das orientierte Volumen
 des Spats, den ihre Spalten aufspannen.</p>
-<p>Für eine <span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrix</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-3">
-<span class="eqno">(7.3)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-3" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A} = \begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix}\end{split}\]</div>
-<p>spannen die beiden Spalten in der Ebene ein Parallelogramm auf. Wir legen
-dieses Parallelogramm in die <span class="math notranslate nohighlight">\(1\)</span>-<span class="math notranslate nohighlight">\(2\)</span>-Ebene des Raums und setzen als dritten
-Vektor den Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_3\)</span> darauf. So entsteht ein Spat mit dem
-Parallelogramm als Grundfläche und der Höhe <span class="math notranslate nohighlight">\(1\)</span>. Sein Volumen ist deshalb gleich
-dem Flächeninhalt des Parallelogramms. Mit dem Vektorprodukt aus Abschnitt 4.5
-erhalten wir</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-4">
-<span class="eqno">(7.4)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-4" title="Link to this equation">#</a></span>\[\begin{split}\left(\begin{pmatrix} a \\ c \\ 0 \end{pmatrix}\times\begin{pmatrix} b \\ d \\ 0 \end{pmatrix}\right)\cdot\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \\ a\cdot d - c\cdot b \end{pmatrix}\cdot\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix} = a\cdot d - c\cdot b.\end{split}\]</div>
-<p>Diese Zahl ist die Determinante von <span class="math notranslate nohighlight">\(\mathbf{A}\)</span>. Die Determinante einer
-<span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrix ist also der orientierte Flächeninhalt des
-Parallelogramms, das ihre Spalten aufspannen.</p>
-<p>Auch für größere quadratische Matrizen gibt die Determinante ein solches
-orientiertes Volumen an, nur dass wir es uns ab vier Dimensionen nicht mehr
-vorstellen können. Die Rechenregeln für diesen allgemeinen Fall lernen wir
-weiter unten mit dem Laplaceschen Entwicklungssatz kennen.</p>
-<p>Besonders wichtig ist der Fall, dass die Determinante null ist. Dann ist das
-Parallelogramm bzw. der Spat platt: Die Spalten liegen auf einer Geraden bzw. in
-einer Ebene. Diesen Fall werden wir mehrfach nutzen. In Abschnitt 7.2 sehen wir,
-dass eine Matrix genau dann invertierbar ist, wenn ihre Determinante nicht null
-ist. In Abschnitt 7.5 bestimmen wir die Eigenwerte einer Matrix mithilfe einer
-Determinante.</p>
-</section>
-<section id="determinante-von-2-times-2-matrizen">
-<h2>Determinante von <span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrizen<a class="headerlink" href="#determinante-von-2-times-2-matrizen" title="Link to this heading">#</a></h2>
-<p>Die Determinante gibt es nur für quadratische Matrizen. Für eine
-<span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrix</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-5">
-<span class="eqno">(7.5)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-5" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A} = \begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix}\end{split}\]</div>
-<p>wird die Determinante durch den Ausdruck <span class="math notranslate nohighlight">\(a\cdot d - c\cdot b\)</span> berechnet. Die
-Determinante ordnet jeder quadratischen Matrix eine reelle Zahl zu. Diese
-Eigenschaft ist also eine Funktion und wird in der Regel mit <span class="math notranslate nohighlight">\(\det\)</span> abgekürzt.
-Es gilt also</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-6">
-<span class="eqno">(7.6)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-6" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = a\cdot d - c\cdot b.\]</div>
-<p>Manchmal werden auch zwei senkrechte Striche genommen, die die Matrixklammern
-ersetzen, um die Determinante einer Matrix zu kennzeichnen:</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-7">
-<span class="eqno">(7.7)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-7" title="Link to this equation">#</a></span>\[\begin{split}\left|\begin{matrix} a &amp; b \\ c &amp; d \end{matrix}\right|
-= a\cdot d - c\cdot b.\end{split}\]</div>
-<p>Wir betrachten ein Beispiel:</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-8">
-<span class="eqno">(7.8)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-8" title="Link to this equation">#</a></span>\[\begin{split}\det\begin{pmatrix} 2 &amp; 3 \\ 1 &amp; 5 \end{pmatrix} =
-\left|\begin{matrix} 2 &amp; 3 \\ 1 &amp; 5 \end{matrix}\right| =
-2\cdot 5 - 1\cdot 3 = 7.\end{split}\]</div>
 </section>
 <section id="determinante-von-3-times-3-matrizen">
 <h2>Determinante von <span class="math notranslate nohighlight">\((3\times 3)\)</span>-Matrizen<a class="headerlink" href="#determinante-von-3-times-3-matrizen" title="Link to this heading">#</a></h2>
-<p>Für <span class="math notranslate nohighlight">\((3\times 3)\)</span>-Matrizen gibt es ein einfaches Rechenschema, die <strong>Regel von Sarrus</strong>. Für die Matrix</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-9">
-<span class="eqno">(7.9)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-9" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A} = \begin{pmatrix} a &amp; b &amp; c \\ d &amp; e &amp; f \\ g &amp; h &amp; i \end{pmatrix}\end{split}\]</div>
+<p>Die Determinante gibt es nur für quadratische Matrizen. Sie ordnet jeder
+quadratischen Matrix eine reelle Zahl zu und wird in der Regel mit <span class="math notranslate nohighlight">\(\det\)</span>
+abgekürzt. Für <span class="math notranslate nohighlight">\((3\times 3)\)</span>-Matrizen gibt es ein einfaches Rechenschema, die <strong>Regel von Sarrus</strong>. Für die Matrix</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-3">
+<span class="eqno">(7.3)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-3" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A} = \begin{pmatrix} a &amp; b &amp; c \\ d &amp; e &amp; f \\ g &amp; h &amp; i \end{pmatrix}\end{split}\]</div>
 <p>schreibt man die ersten beiden Spalten noch einmal rechts neben die Matrix:</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-10">
-<span class="eqno">(7.10)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-10" title="Link to this equation">#</a></span>\[\begin{split}\begin{array}{ccc|cc} a &amp; b &amp; c &amp; a &amp; b \\ d &amp; e &amp; f &amp; d &amp; e \\ g &amp; h &amp; i &amp; g &amp; h \end{array}\end{split}\]</div>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-4">
+<span class="eqno">(7.4)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-4" title="Link to this equation">#</a></span>\[\begin{split}\begin{array}{ccc|cc} a &amp; b &amp; c &amp; a &amp; b \\ d &amp; e &amp; f &amp; d &amp; e \\ g &amp; h &amp; i &amp; g &amp; h \end{array}\end{split}\]</div>
 <p>Dann bildet man sechs Produkte aus je drei Faktoren entlang der Diagonalen:</p>
 <ul class="simple">
 <li><p>Die drei Produkte entlang der Diagonalen von links oben nach rechts unten werden <strong>addiert</strong>: <span class="math notranslate nohighlight">\(a\cdot e\cdot i\)</span>, <span class="math notranslate nohighlight">\(b\cdot f\cdot g\)</span> und <span class="math notranslate nohighlight">\(c\cdot d\cdot h\)</span>.</p></li>
 <li><p>Die drei Produkte entlang der Diagonalen von rechts oben nach links unten werden <strong>subtrahiert</strong>: <span class="math notranslate nohighlight">\(c\cdot e\cdot g\)</span>, <span class="math notranslate nohighlight">\(a\cdot f\cdot h\)</span> und <span class="math notranslate nohighlight">\(b\cdot d\cdot i\)</span>.</p></li>
 </ul>
 <p>Insgesamt gilt also</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-11">
-<span class="eqno">(7.11)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-11" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = a\cdot e\cdot i + b\cdot f\cdot g + c\cdot d\cdot h - c\cdot e\cdot g - a\cdot f\cdot h - b\cdot d\cdot i.\]</div>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-5">
+<span class="eqno">(7.5)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-5" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = a\cdot e\cdot i + b\cdot f\cdot g + c\cdot d\cdot h - c\cdot e\cdot g - a\cdot f\cdot h - b\cdot d\cdot i.\]</div>
 <p>Wir betrachten ein Beispiel. Für die Matrix</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-12">
-<span class="eqno">(7.12)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-12" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A} = \begin{pmatrix} 1 &amp; 2 &amp; 0 \\ 2 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 4 \end{pmatrix}\end{split}\]</div>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-6">
+<span class="eqno">(7.6)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-6" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A} = \begin{pmatrix} 1 &amp; 2 &amp; 0 \\ 2 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 4 \end{pmatrix}\end{split}\]</div>
 <p>schreiben wir die ersten beiden Spalten rechts daneben:</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-13">
-<span class="eqno">(7.13)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-13" title="Link to this equation">#</a></span>\[\begin{split}\begin{array}{ccc|cc} 1 &amp; 2 &amp; 0 &amp; 1 &amp; 2 \\ 2 &amp; 1 &amp; 0 &amp; 2 &amp; 1 \\ 0 &amp; 0 &amp; 4 &amp; 0 &amp; 0 \end{array}\end{split}\]</div>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-7">
+<span class="eqno">(7.7)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-7" title="Link to this equation">#</a></span>\[\begin{split}\begin{array}{ccc|cc} 1 &amp; 2 &amp; 0 &amp; 1 &amp; 2 \\ 2 &amp; 1 &amp; 0 &amp; 2 &amp; 1 \\ 0 &amp; 0 &amp; 4 &amp; 0 &amp; 0 \end{array}\end{split}\]</div>
 <p>Die Produkte entlang der Diagonalen von links oben nach rechts unten sind</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-14">
-<span class="eqno">(7.14)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-14" title="Link to this equation">#</a></span>\[1\cdot 1\cdot 4 + 2\cdot 0\cdot 0 + 0\cdot 2\cdot 0 = 4,\]</div>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-8">
+<span class="eqno">(7.8)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-8" title="Link to this equation">#</a></span>\[1\cdot 1\cdot 4 + 2\cdot 0\cdot 0 + 0\cdot 2\cdot 0 = 4,\]</div>
 <p>die Produkte entlang der Diagonalen von rechts oben nach links unten sind</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-15">
-<span class="eqno">(7.15)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-15" title="Link to this equation">#</a></span>\[0\cdot 1\cdot 0 + 1\cdot 0\cdot 0 + 2\cdot 2\cdot 4 = 16.\]</div>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-9">
+<span class="eqno">(7.9)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-9" title="Link to this equation">#</a></span>\[0\cdot 1\cdot 0 + 1\cdot 0\cdot 0 + 2\cdot 2\cdot 4 = 16.\]</div>
 <p>Damit ist</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-16">
-<span class="eqno">(7.16)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-16" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = 4 - 16 = -12.\]</div>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-10">
+<span class="eqno">(7.10)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-10" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = 4 - 16 = -12.\]</div>
 <div class="warning admonition">
 <p class="admonition-title">Achtung</p>
-<p>Die Regel von Sarrus gilt <strong>nur</strong> für <span class="math notranslate nohighlight">\((3\times 3)\)</span>-Matrizen. Für größere Matrizen verwendet man den Laplaceschen Entwicklungssatz aus dem nächsten Abschnitt.</p>
+<p>Die Regel von Sarrus gilt <strong>nur</strong> für <span class="math notranslate nohighlight">\((3\times 3)\)</span>-Matrizen. Für größere Matrizen verwendet man den Laplaceschen Entwicklungssatz, den wir weiter unten kennenlernen.</p>
 </div>
+<p>Besonders wichtig ist der Fall, dass die Determinante null ist. Dann ist der
+Spat platt: Die Spalten liegen in einer Ebene. Diesen Fall werden wir mehrfach
+nutzen. In Abschnitt 7.2 sehen wir, dass eine Matrix genau dann invertierbar
+ist, wenn ihre Determinante nicht null ist. In Abschnitt 7.5 bestimmen wir die
+Eigenwerte einer Matrix mithilfe einer Determinante.</p>
+</section>
+<section id="determinante-von-2-times-2-matrizen">
+<h2>Determinante von <span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrizen<a class="headerlink" href="#determinante-von-2-times-2-matrizen" title="Link to this heading">#</a></h2>
+<p>Für eine <span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrix</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-11">
+<span class="eqno">(7.11)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-11" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A} = \begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix}\end{split}\]</div>
+<p>spannen die beiden Spalten in der Ebene ein Parallelogramm auf. Wir legen
+dieses Parallelogramm in die <span class="math notranslate nohighlight">\(1\)</span>-<span class="math notranslate nohighlight">\(2\)</span>-Ebene des Raums und setzen als dritten
+Vektor den Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_3\)</span> darauf. So entsteht ein Spat mit dem
+Parallelogramm als Grundfläche und der Höhe <span class="math notranslate nohighlight">\(1\)</span>. Sein Volumen ist deshalb gleich
+dem Flächeninhalt des Parallelogramms. Mit dem Vektorprodukt aus Abschnitt 4.5
+erhalten wir</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-12">
+<span class="eqno">(7.12)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-12" title="Link to this equation">#</a></span>\[\begin{split}\left(\begin{pmatrix} a \\ c \\ 0 \end{pmatrix}\times\begin{pmatrix} b \\ d \\ 0 \end{pmatrix}\right)\cdot\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \\ a\cdot d - c\cdot b \end{pmatrix}\cdot\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix} = a\cdot d - c\cdot b.\end{split}\]</div>
+<p>Diese Zahl ist die Determinante von <span class="math notranslate nohighlight">\(\mathbf{A}\)</span>:</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-13">
+<span class="eqno">(7.13)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-13" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = a\cdot d - c\cdot b.\]</div>
+<p>Die Determinante einer
+<span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrix ist also der orientierte Flächeninhalt des
+Parallelogramms, das ihre Spalten aufspannen.</p>
+<p>Manchmal werden auch zwei senkrechte Striche genommen, die die Matrixklammern
+ersetzen, um die Determinante einer Matrix zu kennzeichnen:</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-14">
+<span class="eqno">(7.14)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-14" title="Link to this equation">#</a></span>\[\begin{split}\left|\begin{matrix} a &amp; b \\ c &amp; d \end{matrix}\right|
+= a\cdot d - c\cdot b.\end{split}\]</div>
+<p>Wir betrachten ein Beispiel:</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-15">
+<span class="eqno">(7.15)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-15" title="Link to this equation">#</a></span>\[\begin{split}\det\begin{pmatrix} 2 &amp; 3 \\ 1 &amp; 5 \end{pmatrix} =
+\left|\begin{matrix} 2 &amp; 3 \\ 1 &amp; 5 \end{matrix}\right| =
+2\cdot 5 - 1\cdot 3 = 7.\end{split}\]</div>
 </section>
 <section id="determinante-von-n-times-n-matrizen">
 <h2>Determinante von <span class="math notranslate nohighlight">\((n\times n)\)</span>-Matrizen<a class="headerlink" href="#determinante-von-n-times-n-matrizen" title="Link to this heading">#</a></h2>
-<p>Hat die Matrix eine höhere Dimension, wird die Determinante rekursiv aus den
-Determinanten von kleineren Teilmatrizen berechnet. Dazu verwenden wir den
+<p>Auch für größere quadratische Matrizen gibt die Determinante ein solches
+orientiertes Volumen an, nur dass wir es uns ab vier Dimensionen nicht mehr
+vorstellen können. Berechnet wird die Determinante dann rekursiv aus den
+Determinanten von kleineren Teilmatrizen. Dazu verwenden wir den
 sogenannten <strong>Laplaceschen Entwicklungssatz</strong>.</p>
 <p>Bei der Determinantenberechnung mit dem Laplaceschen Entwicklungssatz entwickeln
 wir die Determinante nach einer Zeile oder einer Spalte. Wenn wir die
 Determinante der Matrix <span class="math notranslate nohighlight">\(\mathbf{A}\in\mathbb{R}^{n\times n}\)</span> nach der i-ten
 Zeile entwickeln, gilt</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-17">
-<span class="eqno">(7.17)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-17" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = \sum_{j=1}^{n} a_{ij}\cdot
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-16">
+<span class="eqno">(7.16)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-16" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = \sum_{j=1}^{n} a_{ij}\cdot
 (-1)^{i+j}\cdot\det(\mathbf{A}_{ij}),\]</div>
 <p>wobei <span class="math notranslate nohighlight">\(\mathbf{A_{ij}}\)</span> diejenige Matrix ist, die entsteht, wenn die i-te Zeile
 und j-te Spalte gestrichen werden.</p>
 <p>Wird hingegen nach der j-ten Spalte entwickelt, lautet die Formel folgendermaßen:</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-18">
-<span class="eqno">(7.18)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-18" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = \sum_{i=1}^{n} a_{ij}\cdot
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-17">
+<span class="eqno">(7.17)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-17" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = \sum_{i=1}^{n} a_{ij}\cdot
 (-1)^{i+j}\cdot \det(\mathbf{A}_{ij}).\]</div>
 <p>Auch hier bezeichnet <span class="math notranslate nohighlight">\(\mathbf{A}_{ij}\)</span> die Untermatrix, die durch Streichen der
 i-ten Zeile und j-ten Spalte entsteht.</p>
@@ -690,15 +682,15 @@ notieren.</p>
 <li><p>Die Determinante der transponierten Marix ist gleich der Determinanten der
 ursprünglichen Matrix.</p></li>
 <li><p>Für quadratische Matrizen gleicher Dimension gilt:</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-19">
-<span class="eqno">(7.19)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-19" title="Link to this equation">#</a></span>\[\det(\mathbf{A}\cdot\mathbf{B}) = \det(\mathbf{A})\cdot\det(\mathbf{B}).\]</div>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-18">
+<span class="eqno">(7.18)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-18" title="Link to this equation">#</a></span>\[\det(\mathbf{A}\cdot\mathbf{B}) = \det(\mathbf{A})\cdot\det(\mathbf{B}).\]</div>
 </li>
 <li><p>Multipliziert man eine Zeile der Matrix mit einem Skalar, so wird auch die
 Determinante mit diesen Skalar multipliziert.</p></li>
 <li><p>Ist <span class="math notranslate nohighlight">\(s\)</span> ein Skalar und <span class="math notranslate nohighlight">\(\mathbf{A}\)</span> eine quadratische Matrix der Dimension
 <span class="math notranslate nohighlight">\((n\times n)\)</span>, dann gilt:</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-20">
-<span class="eqno">(7.20)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-20" title="Link to this equation">#</a></span>\[\det(s\cdot\mathbf{A}) = s^{n}\cdot\det(\mathbf{A}).\]</div>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec01-19">
+<span class="eqno">(7.19)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec01-19" title="Link to this equation">#</a></span>\[\det(s\cdot\mathbf{A}) = s^{n}\cdot\det(\mathbf{A}).\]</div>
 </li>
 <li><p>Hat die Matrix eine Zeile oder eine Spalte, die komplett aus Nullen besteht,
 dann ist die Determinante Null.</p></li>
@@ -796,8 +788,8 @@ Eigenvektoren von Matrizen zu berechnen.</p>
     <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lernziele">Lernziele</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#was-misst-die-determinante">Was misst die Determinante?</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#determinante-von-2-times-2-matrizen">Determinante von <span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrizen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#determinante-von-3-times-3-matrizen">Determinante von <span class="math notranslate nohighlight">\((3\times 3)\)</span>-Matrizen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#determinante-von-2-times-2-matrizen">Determinante von <span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrizen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#determinante-von-n-times-n-matrizen">Determinante von <span class="math notranslate nohighlight">\((n\times n)\)</span>-Matrizen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#eigenschaften-von-determinanten">Eigenschaften von Determinanten</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zusammenfassung-und-ausblick">Zusammenfassung und Ausblick</a></li>

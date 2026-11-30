@@ -11,8 +11,8 @@ Anwendungen hat, die sogenannte Determinante.
 :class: goals
 * Sie wissen, dass die Determinante das **orientierte Volumen** bzw. den
   **orientierten Flächeninhalt** angibt, den die Spalten der Matrix aufspannen.
-* Sie können die **Determinante** einer $(2\times 2)$-Matrix berechnen.
-* Sie können die Determinante einer $(3\times 3)$-Matrix mit der **Regel von Sarrus** berechnen.
+* Sie können die **Determinante** einer $(3\times 3)$-Matrix mit der **Regel von Sarrus** berechnen.
+* Sie können die Determinante einer $(2\times 2)$-Matrix berechnen.
 * Sie können die Determinante einer $(n\times n)$-Matrix mit $n>2$ berechnen,
   indem Sie den **Laplaceschen Entwicklungssatz** anwenden.
 ```
@@ -37,64 +37,11 @@ $$\det(\mathbf{A}) = \left(\vec{a}\times\vec{b}\right)\cdot\vec{c}.$$
 Die Determinante einer $(3\times 3)$-Matrix ist also das orientierte Volumen
 des Spats, den ihre Spalten aufspannen.
 
-Für eine $(2\times 2)$-Matrix
-
-$$\mathbf{A} = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$$
-
-spannen die beiden Spalten in der Ebene ein Parallelogramm auf. Wir legen
-dieses Parallelogramm in die $1$-$2$-Ebene des Raums und setzen als dritten
-Vektor den Einheitsvektor $\vec{e}_3$ darauf. So entsteht ein Spat mit dem
-Parallelogramm als Grundfläche und der Höhe $1$. Sein Volumen ist deshalb gleich
-dem Flächeninhalt des Parallelogramms. Mit dem Vektorprodukt aus Abschnitt 4.5
-erhalten wir
-
-$$\left(\begin{pmatrix} a \\ c \\ 0 \end{pmatrix}\times\begin{pmatrix} b \\ d \\ 0 \end{pmatrix}\right)\cdot\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \\ a\cdot d - c\cdot b \end{pmatrix}\cdot\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix} = a\cdot d - c\cdot b.$$
-
-Diese Zahl ist die Determinante von $\mathbf{A}$. Die Determinante einer
-$(2\times 2)$-Matrix ist also der orientierte Flächeninhalt des
-Parallelogramms, das ihre Spalten aufspannen.
-
-Auch für größere quadratische Matrizen gibt die Determinante ein solches
-orientiertes Volumen an, nur dass wir es uns ab vier Dimensionen nicht mehr
-vorstellen können. Die Rechenregeln für diesen allgemeinen Fall lernen wir
-weiter unten mit dem Laplaceschen Entwicklungssatz kennen.
-
-Besonders wichtig ist der Fall, dass die Determinante null ist. Dann ist das
-Parallelogramm bzw. der Spat platt: Die Spalten liegen auf einer Geraden bzw. in
-einer Ebene. Diesen Fall werden wir mehrfach nutzen. In Abschnitt 7.2 sehen wir,
-dass eine Matrix genau dann invertierbar ist, wenn ihre Determinante nicht null
-ist. In Abschnitt 7.5 bestimmen wir die Eigenwerte einer Matrix mithilfe einer
-Determinante.
-
-## Determinante von $(2\times 2)$-Matrizen
-
-Die Determinante gibt es nur für quadratische Matrizen. Für eine
-$(2\times 2)$-Matrix
-
-$$\mathbf{A} = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$$
-
-wird die Determinante durch den Ausdruck $a\cdot d - c\cdot b$ berechnet. Die
-Determinante ordnet jeder quadratischen Matrix eine reelle Zahl zu. Diese
-Eigenschaft ist also eine Funktion und wird in der Regel mit $\det$ abgekürzt.
-Es gilt also
-
-$$\det(\mathbf{A}) = a\cdot d - c\cdot b.$$
-
-Manchmal werden auch zwei senkrechte Striche genommen, die die Matrixklammern
-ersetzen, um die Determinante einer Matrix zu kennzeichnen:
-
-$$\left|\begin{matrix} a & b \\ c & d \end{matrix}\right|
-= a\cdot d - c\cdot b.$$
-
-Wir betrachten ein Beispiel:
-
-$$\det\begin{pmatrix} 2 & 3 \\ 1 & 5 \end{pmatrix} =
-\left|\begin{matrix} 2 & 3 \\ 1 & 5 \end{matrix}\right| =
-2\cdot 5 - 1\cdot 3 = 7.$$
-
 ## Determinante von $(3\times 3)$-Matrizen
 
-Für $(3\times 3)$-Matrizen gibt es ein einfaches Rechenschema, die **Regel von Sarrus**. Für die Matrix
+Die Determinante gibt es nur für quadratische Matrizen. Sie ordnet jeder
+quadratischen Matrix eine reelle Zahl zu und wird in der Regel mit $\det$
+abgekürzt. Für $(3\times 3)$-Matrizen gibt es ein einfaches Rechenschema, die **Regel von Sarrus**. Für die Matrix
 
 $$\mathbf{A} = \begin{pmatrix} a & b & c \\ d & e & f \\ g & h & i \end{pmatrix}$$
 
@@ -133,13 +80,56 @@ $$\det(\mathbf{A}) = 4 - 16 = -12.$$
 
 ```{admonition} Achtung
 :class: warning
-Die Regel von Sarrus gilt **nur** für $(3\times 3)$-Matrizen. Für größere Matrizen verwendet man den Laplaceschen Entwicklungssatz aus dem nächsten Abschnitt.
+Die Regel von Sarrus gilt **nur** für $(3\times 3)$-Matrizen. Für größere Matrizen verwendet man den Laplaceschen Entwicklungssatz, den wir weiter unten kennenlernen.
 ```
+
+Besonders wichtig ist der Fall, dass die Determinante null ist. Dann ist der
+Spat platt: Die Spalten liegen in einer Ebene. Diesen Fall werden wir mehrfach
+nutzen. In Abschnitt 7.2 sehen wir, dass eine Matrix genau dann invertierbar
+ist, wenn ihre Determinante nicht null ist. In Abschnitt 7.5 bestimmen wir die
+Eigenwerte einer Matrix mithilfe einer Determinante.
+
+## Determinante von $(2\times 2)$-Matrizen
+
+Für eine $(2\times 2)$-Matrix
+
+$$\mathbf{A} = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$$
+
+spannen die beiden Spalten in der Ebene ein Parallelogramm auf. Wir legen
+dieses Parallelogramm in die $1$-$2$-Ebene des Raums und setzen als dritten
+Vektor den Einheitsvektor $\vec{e}_3$ darauf. So entsteht ein Spat mit dem
+Parallelogramm als Grundfläche und der Höhe $1$. Sein Volumen ist deshalb gleich
+dem Flächeninhalt des Parallelogramms. Mit dem Vektorprodukt aus Abschnitt 4.5
+erhalten wir
+
+$$\left(\begin{pmatrix} a \\ c \\ 0 \end{pmatrix}\times\begin{pmatrix} b \\ d \\ 0 \end{pmatrix}\right)\cdot\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \\ a\cdot d - c\cdot b \end{pmatrix}\cdot\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix} = a\cdot d - c\cdot b.$$
+
+Diese Zahl ist die Determinante von $\mathbf{A}$:
+
+$$\det(\mathbf{A}) = a\cdot d - c\cdot b.$$
+
+Die Determinante einer
+$(2\times 2)$-Matrix ist also der orientierte Flächeninhalt des
+Parallelogramms, das ihre Spalten aufspannen.
+
+Manchmal werden auch zwei senkrechte Striche genommen, die die Matrixklammern
+ersetzen, um die Determinante einer Matrix zu kennzeichnen:
+
+$$\left|\begin{matrix} a & b \\ c & d \end{matrix}\right|
+= a\cdot d - c\cdot b.$$
+
+Wir betrachten ein Beispiel:
+
+$$\det\begin{pmatrix} 2 & 3 \\ 1 & 5 \end{pmatrix} =
+\left|\begin{matrix} 2 & 3 \\ 1 & 5 \end{matrix}\right| =
+2\cdot 5 - 1\cdot 3 = 7.$$
 
 ## Determinante von $(n\times n)$-Matrizen
 
-Hat die Matrix eine höhere Dimension, wird die Determinante rekursiv aus den
-Determinanten von kleineren Teilmatrizen berechnet. Dazu verwenden wir den
+Auch für größere quadratische Matrizen gibt die Determinante ein solches
+orientiertes Volumen an, nur dass wir es uns ab vier Dimensionen nicht mehr
+vorstellen können. Berechnet wird die Determinante dann rekursiv aus den
+Determinanten von kleineren Teilmatrizen. Dazu verwenden wir den
 sogenannten **Laplaceschen Entwicklungssatz**.
 
 Bei der Determinantenberechnung mit dem Laplaceschen Entwicklungssatz entwickeln
