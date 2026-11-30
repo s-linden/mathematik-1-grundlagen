@@ -538,7 +538,7 @@ berechnen.</p></li>
 eigenvektoren gleich. Eine quadratische Matrix <span class="math notranslate nohighlight">\(\mathbf{A} \in \mathbb{R}^{3
 \times 3}\)</span> hat einen Eigenvektor <span class="math notranslate nohighlight">\(\vec{v} \neq \vec{0}\)</span>, wenn gilt:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec06-1">
-<span class="eqno">(7.88)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-1" title="Link to this equation">#</a></span>\[
+<span class="eqno">(7.94)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-1" title="Link to this equation">#</a></span>\[
 \mathbf{A} \vec{v} = \lambda \vec{v}.
 \]</div>
 <p>Dabei ist <span class="math notranslate nohighlight">\(\lambda\)</span> ein Eigenwert von <span class="math notranslate nohighlight">\(\mathbf{A}\)</span> und <span class="math notranslate nohighlight">\(\vec{v}\)</span> ist der
@@ -552,14 +552,14 @@ Eigenwerte einer <span class="math notranslate nohighlight">\((3\times 3)\)</spa
 Determinante der Matrix <span class="math notranslate nohighlight">\(\mathbf{A} - \lambda \mathbf{E}\)</span>, wobei <span class="math notranslate nohighlight">\(\mathbf{E}\)</span>
 die Einheitsmatrix ist:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec06-2">
-<span class="eqno">(7.89)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-2" title="Link to this equation">#</a></span>\[ \det(\mathbf{A} - \lambda \mathbf{E}) = 0. \]</div>
+<span class="eqno">(7.95)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-2" title="Link to this equation">#</a></span>\[ \det(\mathbf{A} - \lambda \mathbf{E}) = 0. \]</div>
 <p>Für eine Matrix</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec06-3">
-<span class="eqno">(7.90)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-3" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A} = \begin{pmatrix} a_{11} &amp; a_{12} &amp; a_{13} \\ a_{21} &amp; a_{22} &amp;
+<span class="eqno">(7.96)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-3" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A} = \begin{pmatrix} a_{11} &amp; a_{12} &amp; a_{13} \\ a_{21} &amp; a_{22} &amp;
 a_{23} \\ a_{31} &amp; a_{32} &amp; a_{33} \end{pmatrix}\end{split}\]</div>
 <p>ergibt sich die charakteristische Gleichung</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec06-4">
-<span class="eqno">(7.91)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-4" title="Link to this equation">#</a></span>\[\begin{split} \det \begin{pmatrix} a_{11} - \lambda &amp; a_{12} &amp; a_{13} \\ a_{21} &amp; a_{22} -
+<span class="eqno">(7.97)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-4" title="Link to this equation">#</a></span>\[\begin{split} \det \begin{pmatrix} a_{11} - \lambda &amp; a_{12} &amp; a_{13} \\ a_{21} &amp; a_{22} -
 \lambda &amp; a_{23} \\ a_{31} &amp; a_{32} &amp; a_{33} - \lambda \end{pmatrix} = 0. \end{split}\]</div>
 <p>Diese Gleichung ist ein <strong>Polynom dritten Grades</strong> für <span class="math notranslate nohighlight">\(\lambda\)</span>, dessen
 Lösungen die Eigenwerte der Matrix <span class="math notranslate nohighlight">\( \mathbf{A}\)</span> sind. Der einzige Unterschied
@@ -568,15 +568,15 @@ charakteristische Gleichung mit einem Polynom dritten anstatt zweiten Grades
 gebildet wird.</p>
 <p>Gegeben sei beispielhaft die Matrix</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec06-5">
-<span class="eqno">(7.92)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-5" title="Link to this equation">#</a></span>\[\begin{split} \mathbf{A} = \begin{pmatrix} 5 &amp; -1 &amp; 2 \\ -1 &amp; 5 &amp; 2 \\ 2 &amp; 2 &amp; 2
+<span class="eqno">(7.98)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-5" title="Link to this equation">#</a></span>\[\begin{split} \mathbf{A} = \begin{pmatrix} 5 &amp; -1 &amp; 2 \\ -1 &amp; 5 &amp; 2 \\ 2 &amp; 2 &amp; 2
 \end{pmatrix}. \end{split}\]</div>
 <p>Die charakteristische Gleichung lautet:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec06-6">
-<span class="eqno">(7.93)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-6" title="Link to this equation">#</a></span>\[\begin{split} \det\begin{pmatrix} 5 - \lambda &amp; -1 &amp; 2 \\ -1 &amp; 5 - \lambda &amp; 2 \\ 2 &amp; 2 &amp; 2
+<span class="eqno">(7.99)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-6" title="Link to this equation">#</a></span>\[\begin{split} \det\begin{pmatrix} 5 - \lambda &amp; -1 &amp; 2 \\ -1 &amp; 5 - \lambda &amp; 2 \\ 2 &amp; 2 &amp; 2
 - \lambda \end{pmatrix} = 0.\end{split}\]</div>
 <p>Die Berechnung der Determinante ergibt:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec06-7">
-<span class="eqno">(7.94)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-7" title="Link to this equation">#</a></span>\[ -\lambda^3+12\lambda^2-36\lambda = 0 \]</div>
+<span class="eqno">(7.100)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-7" title="Link to this equation">#</a></span>\[ -\lambda^3+12\lambda^2-36\lambda = 0 \]</div>
 <p>Es liegt ein Polynom dritten Grades vor, dessen Nullstellen <span class="math notranslate nohighlight">\(\lambda_1 = 6\)</span>,
 <span class="math notranslate nohighlight">\(\lambda_2 = 6\)</span> und <span class="math notranslate nohighlight">\(\lambda_3 = 0\)</span> die Lösung der charakteristischen Gleichung
 und damit die gesuchten Eigenwerte sind.</p>
@@ -584,10 +584,10 @@ und damit die gesuchten Eigenwerte sind.</p>
 <p class="admonition-title">Determinante und Eigenwerte</p>
 <p>Die Determinante einer Matrix ist das Produkt ihrer Eigenwerte. Mehrfache Eigenwerte werden dabei entsprechend oft gezählt. Für eine <span class="math notranslate nohighlight">\((3\times 3)\)</span>-Matrix gilt also</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec06-8">
-<span class="eqno">(7.95)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-8" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = \lambda_1\cdot\lambda_2\cdot\lambda_3.\]</div>
+<span class="eqno">(7.101)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-8" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = \lambda_1\cdot\lambda_2\cdot\lambda_3.\]</div>
 <p>Im Beispiel ist <span class="math notranslate nohighlight">\(\det(\mathbf{A}) = 6\cdot 6\cdot 0 = 0\)</span>. Das bestätigt die Regel von Sarrus:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec06-9">
-<span class="eqno">(7.96)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-9" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = 5\cdot 5\cdot 2 + (-1)\cdot 2\cdot 2 + 2\cdot(-1)\cdot 2 - 2\cdot 5\cdot 2 - 5\cdot 2\cdot 2 - (-1)\cdot(-1)\cdot 2 = 50 - 4 - 4 - 20 - 20 - 2 = 0.\]</div>
+<span class="eqno">(7.102)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-9" title="Link to this equation">#</a></span>\[\det(\mathbf{A}) = 5\cdot 5\cdot 2 + (-1)\cdot 2\cdot 2 + 2\cdot(-1)\cdot 2 - 2\cdot 5\cdot 2 - 5\cdot 2\cdot 2 - (-1)\cdot(-1)\cdot 2 = 50 - 4 - 4 - 20 - 20 - 2 = 0.\]</div>
 <p>Daraus folgt auch: Eine Matrix ist genau dann invertierbar, wenn keiner ihrer Eigenwerte null ist. Die Matrix <span class="math notranslate nohighlight">\(\mathbf{A}\)</span> aus dem Beispiel ist also nicht invertierbar.</p>
 </div>
 </section>
@@ -596,7 +596,7 @@ und damit die gesuchten Eigenwerte sind.</p>
 <p>Sobald die Eigenwerte <span class="math notranslate nohighlight">\(\lambda_1, \lambda_2, \lambda_3\)</span> gefunden sind, können
 die zugehörigen Eigenvektoren durch Lösen des Gleichungssystems</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec06-10">
-<span class="eqno">(7.97)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-10" title="Link to this equation">#</a></span>\[
+<span class="eqno">(7.103)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-10" title="Link to this equation">#</a></span>\[
 (\mathbf{A} - \lambda \mathbf{E})\cdot\vec{v} = \vec{0}
 \]</div>
 <p>bestimmt werden. Für jeden Eigenwert <span class="math notranslate nohighlight">\(\lambda\)</span> ergibt dieses System eine oder
@@ -604,21 +604,21 @@ mehrere Lösungen, die die Eigenvektoren der Matrix darstellen.</p>
 <p>Kehren wir zurück zu dem obigen Beispiel. Für den Eigenwert <span class="math notranslate nohighlight">\(\lambda_1 = 6\)</span>
 lösen wir das Gleichungssystem:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec06-11">
-<span class="eqno">(7.98)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-11" title="Link to this equation">#</a></span>\[ (\mathbf{A} - 6 \mathbf{E}) \cdot \vec{v} = \vec{0}. \]</div>
+<span class="eqno">(7.104)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-11" title="Link to this equation">#</a></span>\[ (\mathbf{A} - 6 \mathbf{E}) \cdot \vec{v} = \vec{0}. \]</div>
 <p>Die Matrix <span class="math notranslate nohighlight">\(\mathbf{A} - 6 \mathbf{E}\)</span> lautet:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec06-12">
-<span class="eqno">(7.99)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-12" title="Link to this equation">#</a></span>\[\begin{split} \mathbf{A} - 6 \mathbf{E} = \begin{pmatrix} -1 &amp; -1 &amp; 2 \\ -1 &amp; -1 &amp; 2 \\ 2 &amp;
+<span class="eqno">(7.105)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-12" title="Link to this equation">#</a></span>\[\begin{split} \mathbf{A} - 6 \mathbf{E} = \begin{pmatrix} -1 &amp; -1 &amp; 2 \\ -1 &amp; -1 &amp; 2 \\ 2 &amp;
 2 &amp; -4 \end{pmatrix}.\end{split}\]</div>
 <p>Durch Lösen des linearen Gleichungssystems erhalten wir den Eigenvektor</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec06-13">
-<span class="eqno">(7.100)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-13" title="Link to this equation">#</a></span>\[\begin{split}\vec{v}_1 = \begin{pmatrix} 2 \\ 0 \\ 1 \end{pmatrix}.\end{split}\]</div>
+<span class="eqno">(7.106)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-13" title="Link to this equation">#</a></span>\[\begin{split}\vec{v}_1 = \begin{pmatrix} 2 \\ 0 \\ 1 \end{pmatrix}.\end{split}\]</div>
 <p>Wir haben diesmal darauf verzichtet, die Menge alle Eigenvektoren mit einem
 Parameter darszustellen, sondern stattdessen einen Repräsentanten gewählt. Alle
 weiteren Eigenvektoren zu <span class="math notranslate nohighlight">\(\lambda_1 = 6\)</span> sind Vielfache von <span class="math notranslate nohighlight">\(\vec{v}_1\)</span>.</p>
 <p>Für <span class="math notranslate nohighlight">\(\lambda_2 = 6\)</span> und <span class="math notranslate nohighlight">\(\lambda_3 = 0\)</span> führen wir ähnliche Berechnungen durch
 und erhalten die Eigenvektoren</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec06-14">
-<span class="eqno">(7.101)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-14" title="Link to this equation">#</a></span>\[\begin{split}\vec{v}_2 = \begin{pmatrix} -1 \\ 1 \\ 0 \end{pmatrix}
+<span class="eqno">(7.107)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec06-14" title="Link to this equation">#</a></span>\[\begin{split}\vec{v}_2 = \begin{pmatrix} -1 \\ 1 \\ 0 \end{pmatrix}
 \; \text{ und } \;
 \vec{v}_3 = \begin{pmatrix} -1 \\ -1 \\ 2 \end{pmatrix}.\end{split}\]</div>
 <p>Ein weiteres Beispiel wird in dem folgenden Video vorgerechnet.</p>

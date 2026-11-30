@@ -181,8 +181,15 @@ selbst hat auch wiederum Eigenschaften und Besonderheiten, die wir hier
 notieren.
 
 1. Die Determinante der Einheitmatrix ist Eins.
-2. Die Determinante der transponierten Marix ist gleich der Determinanten der
-   ursprünglichen Matrix.
+2. Die Determinante der transponierten Matrix ist gleich der Determinanten der
+   ursprünglichen Matrix:
+
+   $$\det(\mathbf{A}^{T}) = \det(\mathbf{A}).$$
+
+   Da die Zeilen von $\mathbf{A}$ die Spalten von $\mathbf{A}^{T}$ sind,
+   spannen deshalb auch die Zeilenvektoren von $\mathbf{A}$ einen Spat mit dem
+   orientierten Volumen $\det(\mathbf{A})$ auf. Im Allgemeinen ist das ein
+   anderer Spat als der aus den Spalten, er hat aber dasselbe Volumen.
 3. Für quadratische Matrizen gleicher Dimension gilt:
 
    $$\det(\mathbf{A}\cdot\mathbf{B}) = \det(\mathbf{A})\cdot\det(\mathbf{B}).$$

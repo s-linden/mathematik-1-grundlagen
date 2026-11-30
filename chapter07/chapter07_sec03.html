@@ -505,7 +505,7 @@
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#orthogonale-matrix">Orthogonale Matrix</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#eigenschaften-von-orthogonalen-matrizen">Eigenschaften von orthogonalen Matrizen</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#langen-und-winkeltreue">Längen- und Winkeltreue</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#determinante-orthogonaler-matrizen-ist-eins">Determinante orthogonaler Matrizen ist Eins</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#determinante-orthogonaler-matrizen-ist-pm-1">Determinante orthogonaler Matrizen ist <span class="math notranslate nohighlight">\(\pm 1\)</span></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#invertierbarkeit">Invertierbarkeit</a></li>
 </ul>
 </li>
@@ -542,7 +542,7 @@ Anwendungsmöglichkeiten erläutert.</p>
 <p>Eine quadratische Matrix <span class="math notranslate nohighlight">\(\mathbf{Q}\in\mathbb{R}^{n\times n}\)</span> heißt orthogonal,
 wenn sie die Bedingung erfüllt:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec03-1">
-<span class="eqno">(7.33)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-1" title="Link to this equation">#</a></span>\[\mathbf{Q}^{T}\cdot\mathbf{Q} = \mathbf{Q}\cdot\mathbf{Q}^{T} = \mathbf{E},\]</div>
+<span class="eqno">(7.34)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-1" title="Link to this equation">#</a></span>\[\mathbf{Q}^{T}\cdot\mathbf{Q} = \mathbf{Q}\cdot\mathbf{Q}^{T} = \mathbf{E},\]</div>
 <p>wobei <span class="math notranslate nohighlight">\(\mathbf{Q}^{T}\)</span> die Transponierte von <span class="math notranslate nohighlight">\(\mathbf{Q}\)</span> ist. Mit <span class="math notranslate nohighlight">\(\mathbf{E}\)</span>
 bezeichnen wir wie üblich die Einheitsmatrix.</p>
 <p>Eine orthogonale Matrix hat die Eigenschaft, dass ihre Zeilen- und
@@ -550,34 +550,34 @@ Spaltenvektoren paarweise orthonormal sind, d.h. sie sind orthogonal zueinander
 und haben jeweils die Länge 1.</p>
 <p>Ein Beispiel für eine orthogonale Matrix ist</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec03-2">
-<span class="eqno">(7.34)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-2" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A} = \begin{pmatrix} 0 &amp; 1 \\ -1 &amp; 0 \end{pmatrix}.\end{split}\]</div>
+<span class="eqno">(7.35)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-2" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A} = \begin{pmatrix} 0 &amp; 1 \\ -1 &amp; 0 \end{pmatrix}.\end{split}\]</div>
 <p>Um zu überprüfen, ob <span class="math notranslate nohighlight">\(\mathbf{A}\)</span> orthogonal ist, müssen wir die Definition
 anwenden und zeigen, dass <span class="math notranslate nohighlight">\(\mathbf{A}^{T}\cdot\mathbf{A}=\mathbf{E}\)</span> gilt. Wir
 berechnen zunächst die transponierte Matrix:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec03-3">
-<span class="eqno">(7.35)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-3" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A}^T = \begin{pmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{pmatrix}.\end{split}\]</div>
+<span class="eqno">(7.36)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-3" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A}^T = \begin{pmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{pmatrix}.\end{split}\]</div>
 <p>Dann multiplizieren wir <span class="math notranslate nohighlight">\(\mathbf{A}^{T}\)</span> mit <span class="math notranslate nohighlight">\(\mathbf{A}\)</span>:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec03-4">
-<span class="eqno">(7.36)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-4" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A}^{T}\cdot\mathbf{A} = \begin{pmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{pmatrix}
+<span class="eqno">(7.37)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-4" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A}^{T}\cdot\mathbf{A} = \begin{pmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{pmatrix}
 \cdot \begin{pmatrix} 0 &amp; 1 \\ -1 &amp; 0 \end{pmatrix}.\end{split}\]</div>
 <p>Das ergibt</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec03-5">
-<span class="eqno">(7.37)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-5" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A}^T \cdot\mathbf{A} =
+<span class="eqno">(7.38)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-5" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A}^T \cdot\mathbf{A} =
 \begin{pmatrix} (0 \cdot 0 + (-1) \cdot (-1)) &amp; (0 \cdot 1 + (-1) \cdot 0) \\
 (1 \cdot 0 + 0 \cdot (-1)) &amp; (1 \cdot 1 + 0 \cdot 0) \end{pmatrix}
 = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix}.\end{split}\]</div>
 <p>Das Ergebnis ist die Einheitsmatrix der Dimension <span class="math notranslate nohighlight">\((2\times 2)\)</span>. Ein weiteres sehr
 bekanntes Beispiel einer orthogonalen Matrix ist die <span class="math notranslate nohighlight">\((2\times 2)\)</span>-Rotationsmatrix</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec03-6">
-<span class="eqno">(7.38)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-6" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}(\varphi) =
+<span class="eqno">(7.39)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-6" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}(\varphi) =
 \begin{pmatrix}\cos(\varphi)&amp;-\sin(\varphi) \\ \sin(\varphi)&amp;\cos(\varphi)\end{pmatrix},\end{split}\]</div>
 <p>die für jeden Winkel <span class="math notranslate nohighlight">\(\varphi\)</span> orthogonal ist. Wir bilden zuerst die Transponierte:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec03-7">
-<span class="eqno">(7.39)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-7" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}^T(\varphi) =
+<span class="eqno">(7.40)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-7" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}^T(\varphi) =
 \begin{pmatrix} \cos(\varphi) &amp; \sin(\varphi) \\ -\sin(\varphi) &amp; \cos(\varphi) \end{pmatrix}.\end{split}\]</div>
 <p>Das ergibt</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec03-8">
-<span class="eqno">(7.40)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-8" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}^T(\varphi)\cdot \mathbf{R}(\varphi) =
+<span class="eqno">(7.41)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-8" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}^T(\varphi)\cdot \mathbf{R}(\varphi) =
 \begin{pmatrix} \cos^2(\varphi) + \sin^2(\varphi) &amp; \cos(\varphi)(-\sin(\varphi))
 + \sin(\varphi) \cos(\varphi) \\ (-\sin(\varphi))\cos(\varphi) + \cos(\varphi)\sin(\varphi)
 &amp; \sin^2(\varphi) + \cos^2(\varphi) \end{pmatrix}.\end{split}\]</div>
@@ -590,7 +590,7 @@ bekanntes Beispiel einer orthogonalen Matrix ist die <span class="math notransla
 </ul>
 <p>Somit erhalten wir erneut die <span class="math notranslate nohighlight">\((2\times 2)\)</span>-Einheitsmatrix</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec03-9">
-<span class="eqno">(7.41)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-9" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}^T(\varphi)\cdot \mathbf{R}(\varphi) =
+<span class="eqno">(7.42)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-9" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}^T(\varphi)\cdot \mathbf{R}(\varphi) =
 \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix}.\end{split}\]</div>
 </section>
 <section id="eigenschaften-von-orthogonalen-matrizen">
@@ -600,27 +600,57 @@ bekanntes Beispiel einer orthogonalen Matrix ist die <span class="math notransla
 <p>Wird eine orthogonale Matrix <span class="math notranslate nohighlight">\(\mathbf{Q}\)</span> mit einem Vektor multipliziert, ändert
 sich seine Länge nicht. Es gilt also</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec03-10">
-<span class="eqno">(7.42)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-10" title="Link to this equation">#</a></span>\[\|\mathbf{Q}\cdot\vec{x}\| = \|\vec{x}\|.\]</div>
+<span class="eqno">(7.43)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-10" title="Link to this equation">#</a></span>\[\left|\mathbf{Q}\cdot\vec{x}\right| = \left|\vec{x}\right|.\]</div>
 <p>Auch der Winkel zwischen zwei Vektoren bleibt erhalten. Es gilt</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec03-11">
-<span class="eqno">(7.43)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-11" title="Link to this equation">#</a></span>\[\left(\mathbf{Q}\cdot\vec{x}\right) \cdot \left(\mathbf{Q}\cdot\vec{y}\right)
+<span class="eqno">(7.44)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-11" title="Link to this equation">#</a></span>\[\left(\mathbf{Q}\cdot\vec{x}\right) \cdot \left(\mathbf{Q}\cdot\vec{y}\right)
 = \vec{x}\cdot\vec{y}.\]</div>
 <p>Gemäß der geometrischen Interpretation des Skalarproduktes bleibt der Winkel
 also gleich. Diese Eigenschaften von orthogonalen Matrizen werden ausgenutzt, um
 Drehungen und Spiegelungen zu beschreiben.</p>
 </section>
-<section id="determinante-orthogonaler-matrizen-ist-eins">
-<h3>Determinante orthogonaler Matrizen ist Eins<a class="headerlink" href="#determinante-orthogonaler-matrizen-ist-eins" title="Link to this heading">#</a></h3>
-<p>Die Determinante einer orthogonalen Matrix ist immer <span class="math notranslate nohighlight">\(\pm 1\)</span>. Eine Determinante
-von <span class="math notranslate nohighlight">\(1\)</span> bedeutet, dass die Transformation eine Drehung ist, während <span class="math notranslate nohighlight">\(−1\)</span> auf
-eine Spiegelung hinweist.</p>
+<section id="determinante-orthogonaler-matrizen-ist-pm-1">
+<h3>Determinante orthogonaler Matrizen ist <span class="math notranslate nohighlight">\(\pm 1\)</span><a class="headerlink" href="#determinante-orthogonaler-matrizen-ist-pm-1" title="Link to this heading">#</a></h3>
+<p>Die Determinante einer orthogonalen Matrix ist immer <span class="math notranslate nohighlight">\(\pm 1\)</span>. Das können wir mit
+der Bedeutung der Determinante als orientiertes Volumen aus Abschnitt 7.1
+begründen.</p>
+<p>Wie oben erwähnt, sind die Spaltenvektoren einer orthogonalen Matrix paarweise
+orthonormal: Sie stehen senkrecht aufeinander und haben jeweils die Länge <span class="math notranslate nohighlight">\(1\)</span>.
+Dasselbe gilt für die Zeilenvektoren. Wir sehen uns das am Beispiel der
+<span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrix</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec03-12">
+<span class="eqno">(7.45)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-12" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{Q} = \begin{pmatrix} 0 &amp; 1 \\ 1 &amp; 0 \end{pmatrix}\end{split}\]</div>
+<p>an. Ihre Spaltenvektoren sind</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec03-13">
+<span class="eqno">(7.46)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-13" title="Link to this equation">#</a></span>\[\begin{split}\vec{q}_1 = \begin{pmatrix} 0 \\ 1 \end{pmatrix} \qquad\text{und}\qquad \vec{q}_2 = \begin{pmatrix} 1 \\ 0 \end{pmatrix}.\end{split}\]</div>
+<p>Beide haben die Länge <span class="math notranslate nohighlight">\(1\)</span>,</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec03-14">
+<span class="eqno">(7.47)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-14" title="Link to this equation">#</a></span>\[\left|\vec{q}_1\right| = \sqrt{0^2+1^2} = 1, \qquad \left|\vec{q}_2\right| = \sqrt{1^2+0^2} = 1,\]</div>
+<p>und sie stehen senkrecht aufeinander, denn</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec03-15">
+<span class="eqno">(7.48)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-15" title="Link to this equation">#</a></span>\[\vec{q}_1\cdot\vec{q}_2 = 0\cdot 1 + 1\cdot 0 = 0.\]</div>
+<p>Die Zeilenvektoren <span class="math notranslate nohighlight">\(\begin{pmatrix} 0 &amp; 1 \end{pmatrix}\)</span> und
+<span class="math notranslate nohighlight">\(\begin{pmatrix} 1 &amp; 0 \end{pmatrix}\)</span> sind hier dieselben Vektoren, nur als
+Zeilen geschrieben. Für sie gilt also dasselbe.</p>
+<p>Die beiden Spalten spannen damit ein Quadrat mit der Kantenlänge <span class="math notranslate nohighlight">\(1\)</span> auf. Sein
+Flächeninhalt ist <span class="math notranslate nohighlight">\(1\)</span>. Da die Determinante der orientierte Flächeninhalt ist,
+kann sie nur <span class="math notranslate nohighlight">\(1\)</span> oder <span class="math notranslate nohighlight">\(-1\)</span> sein. Tatsächlich ist</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec03-16">
+<span class="eqno">(7.49)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-16" title="Link to this equation">#</a></span>\[\det(\mathbf{Q}) = 0\cdot 0 - 1\cdot 1 = -1.\]</div>
+<p>Allgemein spannen die Spalten einer orthogonalen <span class="math notranslate nohighlight">\((n\times n)\)</span>-Matrix ein
+Quadrat bzw. einen Würfel mit der Kantenlänge <span class="math notranslate nohighlight">\(1\)</span> auf, dessen Volumen <span class="math notranslate nohighlight">\(1\)</span> ist.
+Die Determinante kann sich davon nur im Vorzeichen unterscheiden. Eine
+Determinante von <span class="math notranslate nohighlight">\(1\)</span> bedeutet, dass die Transformation eine Drehung ist, während
+<span class="math notranslate nohighlight">\(-1\)</span> auf eine Spiegelung hinweist. Die Matrix <span class="math notranslate nohighlight">\(\mathbf{Q}\)</span> aus dem Beispiel
+vertauscht die beiden Komponenten eines Vektors. Sie spiegelt ihn also an der
+Winkelhalbierenden des <span class="math notranslate nohighlight">\(1\)</span>-<span class="math notranslate nohighlight">\(2\)</span>-Koordinatensystems.</p>
 </section>
 <section id="invertierbarkeit">
 <h3>Invertierbarkeit<a class="headerlink" href="#invertierbarkeit" title="Link to this heading">#</a></h3>
 <p>Jede orthogonale Matrix ist invertierbar, und ihre Inverse ist gleich ihrer
 Transponierten:</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec03-12">
-<span class="eqno">(7.44)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-12" title="Link to this equation">#</a></span>\[\mathbf{A}^{-1} = \mathbf{A}^{T}.\]</div>
+<div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec03-17">
+<span class="eqno">(7.50)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec03-17" title="Link to this equation">#</a></span>\[\mathbf{Q}^{-1} = \mathbf{Q}^{T}.\]</div>
 <p>Diese Eigenschaft und auch die anderen werden in dem folgenden Video demonstriert.</p>
 <details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
 <summary class="sd-summary-title sd-card-header">
@@ -711,7 +741,7 @@ aber die Matrizenschreibweise benutzen.</p>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#orthogonale-matrix">Orthogonale Matrix</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#eigenschaften-von-orthogonalen-matrizen">Eigenschaften von orthogonalen Matrizen</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#langen-und-winkeltreue">Längen- und Winkeltreue</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#determinante-orthogonaler-matrizen-ist-eins">Determinante orthogonaler Matrizen ist Eins</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#determinante-orthogonaler-matrizen-ist-pm-1">Determinante orthogonaler Matrizen ist <span class="math notranslate nohighlight">\(\pm 1\)</span></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#invertierbarkeit">Invertierbarkeit</a></li>
 </ul>
 </li>

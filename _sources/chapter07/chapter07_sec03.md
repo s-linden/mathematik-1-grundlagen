@@ -86,7 +86,7 @@ $$\mathbf{R}^T(\varphi)\cdot \mathbf{R}(\varphi) =
 Wird eine orthogonale Matrix $\mathbf{Q}$ mit einem Vektor multipliziert, ändert
 sich seine Länge nicht. Es gilt also
 
-$$\|\mathbf{Q}\cdot\vec{x}\| = \|\vec{x}\|.$$
+$$\left|\mathbf{Q}\cdot\vec{x}\right| = \left|\vec{x}\right|.$$
 
 Auch der Winkel zwischen zwei Vektoren bleibt erhalten. Es gilt
 
@@ -97,18 +97,55 @@ Gemäß der geometrischen Interpretation des Skalarproduktes bleibt der Winkel
 also gleich. Diese Eigenschaften von orthogonalen Matrizen werden ausgenutzt, um
 Drehungen und Spiegelungen zu beschreiben.
 
-### Determinante orthogonaler Matrizen ist Eins
+### Determinante orthogonaler Matrizen ist $\pm 1$
 
-Die Determinante einer orthogonalen Matrix ist immer $\pm 1$. Eine Determinante
-von $1$ bedeutet, dass die Transformation eine Drehung ist, während $−1$ auf
-eine Spiegelung hinweist.
+Die Determinante einer orthogonalen Matrix ist immer $\pm 1$. Das können wir mit
+der Bedeutung der Determinante als orientiertes Volumen aus Abschnitt 7.1
+begründen.
+
+Wie oben erwähnt, sind die Spaltenvektoren einer orthogonalen Matrix paarweise
+orthonormal: Sie stehen senkrecht aufeinander und haben jeweils die Länge $1$.
+Dasselbe gilt für die Zeilenvektoren. Wir sehen uns das am Beispiel der
+$(2\times 2)$-Matrix
+
+$$\mathbf{Q} = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$$
+
+an. Ihre Spaltenvektoren sind
+
+$$\vec{q}_1 = \begin{pmatrix} 0 \\ 1 \end{pmatrix} \qquad\text{und}\qquad \vec{q}_2 = \begin{pmatrix} 1 \\ 0 \end{pmatrix}.$$
+
+Beide haben die Länge $1$,
+
+$$\left|\vec{q}_1\right| = \sqrt{0^2+1^2} = 1, \qquad \left|\vec{q}_2\right| = \sqrt{1^2+0^2} = 1,$$
+
+und sie stehen senkrecht aufeinander, denn
+
+$$\vec{q}_1\cdot\vec{q}_2 = 0\cdot 1 + 1\cdot 0 = 0.$$
+
+Die Zeilenvektoren $\begin{pmatrix} 0 & 1 \end{pmatrix}$ und
+$\begin{pmatrix} 1 & 0 \end{pmatrix}$ sind hier dieselben Vektoren, nur als
+Zeilen geschrieben. Für sie gilt also dasselbe.
+
+Die beiden Spalten spannen damit ein Quadrat mit der Kantenlänge $1$ auf. Sein
+Flächeninhalt ist $1$. Da die Determinante der orientierte Flächeninhalt ist,
+kann sie nur $1$ oder $-1$ sein. Tatsächlich ist
+
+$$\det(\mathbf{Q}) = 0\cdot 0 - 1\cdot 1 = -1.$$
+
+Allgemein spannen die Spalten einer orthogonalen $(n\times n)$-Matrix ein
+Quadrat bzw. einen Würfel mit der Kantenlänge $1$ auf, dessen Volumen $1$ ist.
+Die Determinante kann sich davon nur im Vorzeichen unterscheiden. Eine
+Determinante von $1$ bedeutet, dass die Transformation eine Drehung ist, während
+$-1$ auf eine Spiegelung hinweist. Die Matrix $\mathbf{Q}$ aus dem Beispiel
+vertauscht die beiden Komponenten eines Vektors. Sie spiegelt ihn also an der
+Winkelhalbierenden des $1$-$2$-Koordinatensystems.
 
 ### Invertierbarkeit
 
 Jede orthogonale Matrix ist invertierbar, und ihre Inverse ist gleich ihrer
 Transponierten:
 
-   $$\mathbf{A}^{-1} = \mathbf{A}^{T}.$$
+$$\mathbf{Q}^{-1} = \mathbf{Q}^{T}.$$
 
 Diese Eigenschaft und auch die anderen werden in dem folgenden Video demonstriert.
 
