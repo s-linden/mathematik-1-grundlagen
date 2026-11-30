@@ -70,7 +70,9 @@ quadratisch und alle Elemente außerhalb der Hauptdiagonalen sind Null. Damit
 eine Diagonalmatrix zu einer Einheitsmatrix wird, müssen zusätzlich alle
 Elemente auf der Hauptdiagonalen gleich der Zahl Eins sein. Oft wird sie mit
 einem großen, fettgedruckten E oder I gekennzeichnet. An den Variablennamen wird
-als tiefgestelltes Zeichen die Dimension der Matrix geschrieben. Und da die
+als tiefgestelltes Zeichen die Dimension der Matrix geschrieben. Wenn die
+Dimension der Einheitsmatrix aus dem Zusammenhang erkennbar ist, kann darauf
+verzichtet werden. Und da die
 Matrix quadratisch sein muss, reicht auch nur die Anzahl der Zeilen, wie die
 folgenden Beispiele zeigen. Die Einheitsmatrix der Dimension $(2\times 2)$ ist
 
