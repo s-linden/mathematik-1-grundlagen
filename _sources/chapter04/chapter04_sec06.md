@@ -28,9 +28,8 @@ einfachsten ist es, hier ein Bild zu betrachten.
 width: 50%
 name: spat
 ---
-Spat (Quelle: Ag2gaeh, [Wikimedia
-Commons](https://de.wikipedia.org/wiki/Spatprodukt#/media/Datei:Parallelepiped2.svg);
-Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
+Spat, der von den Vektoren $\vec{a}$, $\vec{b}$ und $\vec{c}$ aufgespannt wird
+(Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
 
 ## Spatprodukt

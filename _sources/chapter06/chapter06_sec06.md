@@ -40,13 +40,13 @@ $\mathbf{A}^{t}$. Der Vorgang des Zeilen-Spalten-Tauschens wird
 Transponieren wir $\mathbf{A}^{T}$ erneut, erhalten wir die ursprüngliche Matrix
 $\mathbf{A}$, wie die folgende Animation zeigt.
 
-```{figure} pics/Matrix_transpose.gif
+```{figure} pics/transponieren.gif
 ---
-width: 25%
+width: 35%
 name: Matrix_transpose
 ---
-Transponieren einer Matrix (Quelle: Lucas Vieira, [Wikimedia
-Commons](https://commons.wikimedia.org/w/index.php?curid=50327598); Lizenz: gemeinfrei)
+Transponieren durch Spiegeln an der Hauptdiagonalen: Die Zeilen von $\mathbf{A}$ werden zu den Spalten von $\mathbf{A}^{T}$
+(Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
 
 ```{dropdown} Video "Transponierte Matrizen" von Mathematische Methoden

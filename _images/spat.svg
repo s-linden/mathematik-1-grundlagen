@@ -1,188 +1,289 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Creator: fig2dev Version 3.2 Patchlevel 5e -->
-
-<!-- CreationDate: Sun Nov 14 17:36:51 2021 -->
-
-<!-- Magnification: 1.050 -->
-
-<svg
-   xmlns:dc="http://purl.org/dc/elements/1.1/"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   width="327.76276"
-   height="209.43425"
-   viewBox="-46 2464 4338.8101 2743.8922"
-   id="svg3052"
-   version="1.1"
-   inkscape:version="0.48.5 r10040"
-   sodipodi:docname="parallelep-0.svg">
-  <metadata
-     id="metadata3098">
-    <rdf:RDF>
-      <cc:Work
-         rdf:about="">
-        <dc:format>image/svg+xml</dc:format>
-        <dc:type
-           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-      </cc:Work>
-    </rdf:RDF>
-  </metadata>
-  <defs
-     id="defs3096" />
-  <sodipodi:namedview
-     pagecolor="#ffffff"
-     bordercolor="#666666"
-     borderopacity="1"
-     objecttolerance="10"
-     gridtolerance="10"
-     guidetolerance="10"
-     inkscape:pageopacity="0"
-     inkscape:pageshadow="2"
-     inkscape:window-width="1172"
-     inkscape:window-height="571"
-     id="namedview3094"
-     showgrid="false"
-     units="mm"
-     fit-margin-top="1"
-     fit-margin-left="1"
-     fit-margin-right="1"
-     fit-margin-bottom="1"
-     inkscape:zoom="1.821256"
-     inkscape:cx="163.88138"
-     inkscape:cy="105.11781"
-     inkscape:window-x="0"
-     inkscape:window-y="0"
-     inkscape:window-maximized="0"
-     inkscape:current-layer="svg3052" />
-  <g
-     style="fill:none;stroke-width:0.025in"
-     id="g3054"
-     transform="translate(24.905074,10.807852)">
-    <!-- Line -->
-    <polygon
-       points="1985,2507 1985,2507 1061,2906 3259,3182 4187,2784 "
-       style="fill:#d9ddff;stroke:#ffffff;stroke-width:8;stroke-linecap:butt;stroke-linejoin:miter"
-       id="polygon3056" />
-    <!-- Line -->
-    <polygon
-       points="934,4329 934,4329 10,4728 2208,5004 3137,4606 "
-       style="fill:#d9ddff;stroke:#ffffff;stroke-width:8;stroke-linecap:butt;stroke-linejoin:miter"
-       id="polygon3058" />
-    <!-- Line -->
-    <polygon
-       points="1980,2514 1980,2514 1048,2913 16,4718 931,4320 "
-       style="fill:#d2ffd9;stroke:#ffffff;stroke-width:8;stroke-linecap:butt;stroke-linejoin:miter"
-       id="polygon3060" />
-    <!-- Line -->
-    <polygon
-       points="928,4327 928,4327 3143,4597 4194,2787 1971,2509 "
-       style="fill:#ffe0e0;stroke:#ffffff;stroke-width:8;stroke-linecap:butt;stroke-linejoin:miter"
-       id="polygon3062" />
-    <!-- Line -->
-    <!--  polyline  -->
-    <polyline
-       points="2218,5002 0,4726 "
-       style="stroke:#00b000;stroke-width:48;stroke-linecap:butt;stroke-linejoin:round"
-       id="polyline3064" />
-    <!-- Line -->
-    <!--  polyline  -->
-    <polyline
-       points="1048,2910 0,4726 "
-       style="stroke:#0000ff;stroke-width:48;stroke-linecap:butt;stroke-linejoin:round"
-       id="polyline3066" />
-    <!-- Line -->
-    <!--  polyline  -->
-    <polyline
-       points="3147,4602 2218,5002 "
-       style="stroke:#d10000;stroke-width:48;stroke-linecap:butt;stroke-linejoin:round"
-       id="polyline3068" />
-    <!-- Line -->
-    <!--  polyline  -->
-    <polyline
-       points="3147,4602 4197,2786 "
-       style="stroke:#0000ff;stroke-width:48;stroke-linecap:butt;stroke-linejoin:round"
-       id="polyline3070" />
-    <!-- Line -->
-    <!--  polyline  -->
-    <polyline
-       points="1977,2510 4197,2786 "
-       style="stroke:#00b000;stroke-width:48;stroke-linecap:butt;stroke-linejoin:round"
-       id="polyline3072" />
-    <!-- Line -->
-    <!--  polyline  -->
-    <polyline
-       points="1048,2910 1977,2510 "
-       style="stroke:#d10000;stroke-width:48;stroke-linecap:butt;stroke-linejoin:round"
-       id="polyline3074" />
-    <!-- Line -->
-    <!--  polyline  -->
-    <polyline
-       points="928,4326 3147,4602 "
-       style="stroke:#00b000;stroke-width:16;stroke-linecap:butt;stroke-linejoin:round"
-       id="polyline3076" />
-    <!-- Line -->
-    <!--  polyline  -->
-    <polyline
-       points="0,4726 928,4326 "
-       style="stroke:#d10000;stroke-width:16;stroke-linecap:butt;stroke-linejoin:round"
-       id="polyline3078" />
-    <!-- Line -->
-    <!--  polyline  -->
-    <polyline
-       points="928,4326 1977,2510 "
-       style="stroke:#0000ff;stroke-width:16;stroke-linecap:butt;stroke-linejoin:round"
-       id="polyline3080" />
-    <!-- Line -->
-    <!--  polyline  -->
-    <polyline
-       points="3268,3186 1048,2910 "
-       style="stroke:#00b000;stroke-width:48;stroke-linecap:butt;stroke-linejoin:round"
-       id="polyline3082" />
-    <!-- Line -->
-    <!--  polyline  -->
-    <polyline
-       points="2218,5002 3268,3186 "
-       style="stroke:#0000ff;stroke-width:48;stroke-linecap:butt;stroke-linejoin:round"
-       id="polyline3084" />
-    <!-- Text -->
-    <text
-       xml:space="preserve"
-       x="922"
-       y="5161"
-       font-style="italic"
-       font-weight="normal"
-       font-size="328"
-       id="text3086"
-       style="font-size:328px;font-style:italic;font-weight:normal;text-anchor:start;fill:#00b000;font-family:Times">a</text>
-    <!-- Text -->
-    <text
-       xml:space="preserve"
-       x="497"
-       y="4340"
-       font-style="italic"
-       font-weight="normal"
-       font-size="328"
-       id="text3088"
-       style="font-size:328px;font-style:italic;font-weight:normal;text-anchor:start;fill:#d10000;font-family:Times">b</text>
-    <!-- Text -->
-    <text
-       xml:space="preserve"
-       x="305"
-       y="3749"
-       font-style="italic"
-       font-weight="normal"
-       font-size="328"
-       id="text3090"
-       style="font-size:328px;font-style:italic;font-weight:normal;text-anchor:start;fill:#0000b0;font-family:Times">c</text>
-    <!-- Line -->
-    <!--  polyline  -->
-    <polyline
-       points="4197,2786 3268,3186 "
-       style="stroke:#d10000;stroke-width:48;stroke-linecap:butt;stroke-linejoin:round"
-       id="polyline3092" />
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="315.72pt" height="208.646836pt" viewBox="0 0 315.72 208.646836" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T14:05:12.486138</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 208.646836 
+L 315.72 208.646836 
+L 315.72 0 
+L 0 0 
+L 0 208.646836 
+z
+" style="fill: none"/>
   </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 32.31 170.415 
+L 199.71 170.415 
+L 262.485 124.38 
+L 300.15 15.57 
+L 132.75 15.57 
+L 69.975 61.605 
+z
+" clip-path="url(#p2080065c88)" style="fill: #e8f0f7"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 199.71 170.415 
+L 262.485 124.38 
+" clip-path="url(#p2080065c88)" style="fill: none; stroke: #888888; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 199.71 170.415 
+L 237.375 61.605 
+" clip-path="url(#p2080065c88)" style="fill: none; stroke: #888888; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 69.975 61.605 
+L 237.375 61.605 
+" clip-path="url(#p2080065c88)" style="fill: none; stroke: #888888; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 69.975 61.605 
+L 132.75 15.57 
+" clip-path="url(#p2080065c88)" style="fill: none; stroke: #888888; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 237.375 61.605 
+L 300.15 15.57 
+" clip-path="url(#p2080065c88)" style="fill: none; stroke: #888888; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 132.75 15.57 
+L 300.15 15.57 
+" clip-path="url(#p2080065c88)" style="fill: none; stroke: #888888; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 262.485 124.38 
+L 300.15 15.57 
+" clip-path="url(#p2080065c88)" style="fill: none; stroke: #888888; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 95.085 124.38 
+L 262.485 124.38 
+" clip-path="url(#p2080065c88)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #888888"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 95.085 124.38 
+L 132.75 15.57 
+" clip-path="url(#p2080065c88)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #888888"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 32.31 170.415 
+Q 116.01 170.415 197.250325 170.415 
+" style="fill: none; stroke: #005a94; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 190.050325 166.815 
+L 197.250325 170.415 
+L 190.050325 174.015 
+z
+" style="fill: #005a94; stroke: #005a94; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 32.31 170.415 
+Q 63.6975 147.3975 93.101506 125.834562 
+" style="fill: none; stroke: #c00000; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 85.166481 127.189323 
+L 93.101506 125.834562 
+L 89.424299 132.995439 
+z
+" style="fill: #c00000; stroke: #c00000; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 32.31 170.415 
+Q 51.1425 116.01 69.170414 63.929358 
+" style="fill: none; stroke: #2e7d32; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 63.413268 69.55566 
+L 69.170414 63.929358 
+L 70.217168 71.910856 
+z
+" style="fill: #2e7d32; stroke: #2e7d32; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <!-- $\vec{a}$ -->
+    <g style="fill: #005a94" transform="translate(111.505 197.34625) scale(0.17 -0.17)">
+     <defs>
+      <path id="Cmmi10-6e" d="M 1281 3809 
+Q 1231 3809 1198 3846 
+Q 1166 3884 1166 3938 
+Q 1166 3984 1198 4023 
+Q 1231 4063 1281 4063 
+L 3547 4063 
+Q 3378 4291 3378 4441 
+Q 3378 4497 3417 4533 
+Q 3456 4569 3506 4569 
+Q 3613 4569 3634 4469 
+Q 3697 4194 3938 4044 
+Q 4000 4003 4000 3938 
+Q 4000 3859 3938 3828 
+Q 3575 3647 3353 3347 
+Q 3328 3303 3256 3303 
+Q 3209 3303 3168 3340 
+Q 3128 3378 3128 3431 
+Q 3128 3547 3438 3809 
+L 1281 3809 
+z
+" transform="scale(0.015625)"/>
+      <path id="Cmmi10-79" d="M 1113 -72 
+Q 709 -72 476 233 
+Q 244 538 244 953 
+Q 244 1363 456 1803 
+Q 669 2244 1030 2536 
+Q 1391 2828 1806 2828 
+Q 1997 2828 2147 2725 
+Q 2297 2622 2381 2444 
+Q 2453 2700 2663 2700 
+Q 2744 2700 2798 2651 
+Q 2853 2603 2853 2522 
+Q 2853 2503 2851 2493 
+Q 2850 2484 2847 2472 
+L 2400 684 
+Q 2356 494 2356 372 
+Q 2356 97 2541 97 
+Q 2741 97 2845 351 
+Q 2950 606 3022 941 
+Q 3034 978 3072 978 
+L 3150 978 
+Q 3175 978 3190 956 
+Q 3206 934 3206 916 
+Q 3094 469 2961 198 
+Q 2828 -72 2528 -72 
+Q 2313 -72 2147 54 
+Q 1981 181 1941 391 
+Q 1528 -72 1113 -72 
+z
+M 1119 97 
+Q 1350 97 1567 270 
+Q 1784 444 1941 678 
+Q 1947 684 1947 697 
+L 2291 2088 
+L 2297 2106 
+Q 2259 2334 2132 2498 
+Q 2006 2663 1791 2663 
+Q 1575 2663 1389 2486 
+Q 1203 2309 1075 2069 
+Q 950 1813 836 1366 
+Q 722 919 722 672 
+Q 722 450 817 273 
+Q 913 97 1119 97 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Cmmi10-6e" transform="translate(-7.022949 5.609375)"/>
+     <use xlink:href="#Cmmi10-79" transform="translate(0 0.53125)"/>
+    </g>
+   </g>
+   <g id="text_2">
+    <!-- $\vec{b}$ -->
+    <g style="fill: #c00000" transform="translate(73.323 162.5613) scale(0.17 -0.17)">
+     <defs>
+      <path id="Cmmi10-4b" d="M 1106 -72 
+Q 719 -72 503 231 
+Q 288 534 288 941 
+Q 288 1000 317 1173 
+Q 347 1347 347 1388 
+L 966 3872 
+Q 991 3981 997 4044 
+Q 997 4147 581 4147 
+Q 519 4147 519 4231 
+Q 522 4247 533 4287 
+Q 544 4328 561 4350 
+Q 578 4372 609 4372 
+L 1472 4441 
+Q 1550 4441 1550 4359 
+L 1075 2472 
+Q 1438 2828 1806 2828 
+Q 2078 2828 2273 2684 
+Q 2469 2541 2566 2306 
+Q 2663 2072 2663 1806 
+Q 2663 1497 2542 1167 
+Q 2422 838 2209 555 
+Q 1997 272 1712 100 
+Q 1428 -72 1106 -72 
+z
+M 1119 97 
+Q 1338 97 1528 280 
+Q 1719 463 1838 691 
+Q 1966 947 2077 1386 
+Q 2188 1825 2188 2088 
+Q 2188 2316 2092 2489 
+Q 1997 2663 1791 2663 
+Q 1559 2663 1348 2492 
+Q 1138 2322 978 2088 
+L 800 1363 
+Q 697 959 691 716 
+Q 691 475 795 286 
+Q 900 97 1119 97 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Cmmi10-6e" transform="translate(-13.48877 30.609375)"/>
+     <use xlink:href="#Cmmi10-4b" transform="translate(0 0.328125)"/>
+    </g>
+   </g>
+   <g id="text_3">
+    <!-- $\vec{c}$ -->
+    <g style="fill: #2e7d32" transform="translate(37.385 122.194082) scale(0.17 -0.17)">
+     <defs>
+      <path id="Cmmi10-7f" d="M 750 763 
+Q 750 484 892 290 
+Q 1034 97 1300 97 
+Q 1681 97 2032 272 
+Q 2384 447 2606 756 
+Q 2625 775 2656 775 
+Q 2688 775 2720 739 
+Q 2753 703 2753 672 
+Q 2753 647 2741 634 
+Q 2506 306 2109 117 
+Q 1713 -72 1288 -72 
+Q 981 -72 747 73 
+Q 513 219 384 462 
+Q 256 706 256 1013 
+Q 256 1444 497 1869 
+Q 738 2294 1138 2561 
+Q 1538 2828 1978 2828 
+Q 2266 2828 2495 2689 
+Q 2725 2550 2725 2278 
+Q 2725 2103 2623 1979 
+Q 2522 1856 2350 1856 
+Q 2247 1856 2176 1920 
+Q 2106 1984 2106 2088 
+Q 2106 2238 2215 2344 
+Q 2325 2450 2472 2450 
+L 2484 2450 
+Q 2409 2559 2267 2611 
+Q 2125 2663 1972 2663 
+Q 1597 2663 1315 2342 
+Q 1034 2022 892 1576 
+Q 750 1131 750 763 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Cmmi10-6e" transform="translate(-13.415527 5.609375)"/>
+     <use xlink:href="#Cmmi10-7f" transform="translate(0 0.53125)"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2080065c88">
+   <rect x="7.2" y="7.2" width="301.32" height="192.51"/>
+  </clipPath>
+ </defs>
 </svg>
