@@ -47,8 +47,8 @@ folgende Rechnung zeigt:
 $$\begin{aligned}
 z^2
 &= \left( 3e^{\frac{\pi}{4}\mathrm{i}} \right) \cdot \left( 3e^{\frac{\pi}{4}\mathrm{i}} \right)\\
-&= 3^2 \cdot e^{\left(\frac{\pi}{4}+\frac{\pi}{4}\right)\mathrm{i}} \\
-&= 9 \, e^{\frac{\pi}{2} \mathrm{i}} \\
+&= 3^2 \cdot \mathrm{e}^{\left(\frac{\pi}{4}+\frac{\pi}{4}\right)\mathrm{i}} \\
+&= 9 \, \mathrm{e}^{\frac{\pi}{2} \mathrm{i}} \\
 &= 9\mathrm{i}.
 \end{aligned}$$
 
@@ -57,8 +57,8 @@ Für die 3. Potenz erhalten wir
 $$\begin{aligned}
 z^3
 &= \left( 3e^{\frac{\pi}{4}\mathrm{i}} \right) \cdot \left( 3e^{\frac{\pi}{4}\mathrm{i}} \right)\cdot \left( 3e^{\frac{\pi}{4}\mathrm{i}} \right)\\
-&= 3^3 \cdot e^{\left(\frac{\pi}{4}+\frac{\pi}{4}+\frac{\pi}{4}\right)\mathrm{i}} \\
-&= 27 \, e^{\frac{3}{4}\pi \mathrm{i}} \\
+&= 3^3 \cdot \mathrm{e}^{\left(\frac{\pi}{4}+\frac{\pi}{4}+\frac{\pi}{4}\right)\mathrm{i}} \\
+&= 27 \, \mathrm{e}^{\frac{3}{4}\pi \mathrm{i}} \\
 &\approx -19.0919 + 19.0919 \, \mathrm{i}.
 \end{aligned}$$
 
@@ -67,8 +67,8 @@ Und die 4. Potenz ist zufälligerweise rein reell:
 $$\begin{aligned}
 z^4
 &= \left( 3e^{\frac{\pi}{4}\mathrm{i}} \right) \cdot \left( 3e^{\frac{\pi}{4}\mathrm{i}} \right) \cdot \left( 3e^{\frac{\pi}{4}\mathrm{i}} \right) \cdot \left( 3e^{\frac{\pi}{4}\mathrm{i}} \right)\\
-&= 3^4 \cdot e^{\left(\frac{\pi}{4}+\frac{\pi}{4}+\frac{\pi}{4}+\frac{\pi}{4}\right)\mathrm{i}} \\
-&= 81 \cdot e^{\pi \mathrm{i}} \\
+&= 3^4 \cdot \mathrm{e}^{\left(\frac{\pi}{4}+\frac{\pi}{4}+\frac{\pi}{4}+\frac{\pi}{4}\right)\mathrm{i}} \\
+&= 81 \cdot \mathrm{e}^{\pi \mathrm{i}} \\
 &= 81 \cdot (-1) \\
 &= -81.
 \end{aligned}$$
@@ -79,10 +79,10 @@ Rechenregel.
 ```{admonition} Wie wird eine komplexe Zahl potenziert?
 :class: note
 Für jeden ganzzahligen Exponenten $n$ wird die n-te Potenz einer komplexen Zahl
-$z = r e^{\varphi\,\mathrm{i}}$ berechnet, indem der Betrag $r$ mit $n$ potenziert
+$z = r \mathrm{e}^{\varphi\,\mathrm{i}}$ berechnet, indem der Betrag $r$ mit $n$ potenziert
 wird und das Argument $\varphi$ mit $n$ multipliziert wird:
 
-$$z^n = \big(r e^{\varphi\,\mathrm{i}}\big)^n = r^n e^{n\, \varphi \, \mathrm{i}}.$$
+$$z^n = \big(r \mathrm{e}^{\varphi\,\mathrm{i}}\big)^n = r^n \mathrm{e}^{n\, \varphi \, \mathrm{i}}.$$
 ```
 
 Wie geht man vor, wenn die komplexe Zahl in Normalform oder trigonometrischer
@@ -121,21 +121,21 @@ zwei Lösungen geben. Eine komplexe quadratische Gleichung hat immer zwei
 Lösungen. Zuerst wandeln wir die komplexe Zahl von der Normalform in die
 Exponentialform um:
 
-$$z^2 = 3 + 4\mathrm{i} = 5 \, e^{53.130^{\circ}\mathrm{i}}.$$
+$$z^2 = 3 + 4\mathrm{i} = 5 \, \mathrm{e}^{53.130^{\circ}\mathrm{i}}.$$
 
 Bei der Berechnung der 2. Potenz müssen wir den Betrag quadrieren und das
-Argument mit 2 multiplizieren, um auf $5 \, e^{53.13^{\circ}\mathrm{i}}$ zu
+Argument mit 2 multiplizieren, um auf $5 \, \mathrm{e}^{53.13^{\circ}\mathrm{i}}$ zu
 kommen. Diesen Prozess kehren wir jetzt um. Wir ziehen aus dem Betrag 5 die
 Wurzel und teilen das Argument $53.13^{\circ}$ durch 2:
 
-$$z_1 = \sqrt{5} \, e^{\frac{53.13^{\circ}}{2}\mathrm{i}}.$$
+$$z_1 = \sqrt{5} \, \mathrm{e}^{\frac{53.13^{\circ}}{2}\mathrm{i}}.$$
 
 Zur Kontrolle berechnen wir $z_1^2$:
 
 $$\begin{aligned}
-z_1^2 &= \sqrt{5} \, e^{\frac{53.13^{\circ}}{2}\mathrm{i}} \cdot \sqrt{5} \, e^{\frac{53.13^{\circ}}{2}\mathrm{i}}\\
-&= \sqrt{5}\cdot\sqrt{5}\, e^{\left( \frac{53.13^{\circ}}{2} +  \frac{53.13^{\circ}}{2} \right) \mathrm{i}} \\
-&= 5 e^{53.13^{\circ}\mathrm{i}}.
+z_1^2 &= \sqrt{5} \, \mathrm{e}^{\frac{53.13^{\circ}}{2}\mathrm{i}} \cdot \sqrt{5} \, \mathrm{e}^{\frac{53.13^{\circ}}{2}\mathrm{i}}\\
+&= \sqrt{5}\cdot\sqrt{5}\, \mathrm{e}^{\left( \frac{53.13^{\circ}}{2} +  \frac{53.13^{\circ}}{2} \right) \mathrm{i}} \\
+&= 5 \mathrm{e}^{53.13^{\circ}\mathrm{i}}.
 \end{aligned}$$
 
 Und die zweite Lösung? Wenn wir auf das Argument der ersten Lösung $\varphi_1 =
@@ -143,17 +143,17 @@ Und die zweite Lösung? Wenn wir auf das Argument der ersten Lösung $\varphi_1 
 erhalten wir die zweite Lösung. Testen wir, ob das stimmt.
 
 $$\begin{aligned}
-z_2^2 &= \sqrt{5} \, e^{206.565^{\circ}\mathrm{i}} \cdot \sqrt{5} \,  e^{206.565^{\circ}\mathrm{i}}\\
-&= \sqrt{5}\cdot\sqrt{5}\, e^{\left( 206.565^{\circ} +  206.565^{\circ} \right) \mathrm{i}} \\
-&= 5 e^{413.13^{\circ}\mathrm{i}}.
+z_2^2 &= \sqrt{5} \, \mathrm{e}^{206.565^{\circ}\mathrm{i}} \cdot \sqrt{5} \,  \mathrm{e}^{206.565^{\circ}\mathrm{i}}\\
+&= \sqrt{5}\cdot\sqrt{5}\, \mathrm{e}^{\left( 206.565^{\circ} +  206.565^{\circ} \right) \mathrm{i}} \\
+&= 5 \mathrm{e}^{413.13^{\circ}\mathrm{i}}.
 \end{aligned}$$
 
-Zunächst sieht es nicht so aus, als ob $z_2 = 5 \, e^{53.130^{\circ}\mathrm{i}}$
+Zunächst sieht es nicht so aus, als ob $z_2 = 5 \, \mathrm{e}^{53.130^{\circ}\mathrm{i}}$
 gelte. Aber das Argument $413.13^{\circ}$ ist ja größer als $360^{\circ}$.
 Ziehen wir die $360^{\circ}$ ab, um ein Argument zwischen $0^{\circ}$ und
 $360^{\circ}$ zu erhalten, landen wir wieder bei
 
-$$z_2^{2} =  5 e^{53.13^{\circ}\mathrm{i}} = 3 + 4\mathrm{i}.$$
+$$z_2^{2} =  5 \mathrm{e}^{53.13^{\circ}\mathrm{i}} = 3 + 4\mathrm{i}.$$
 
 Also ist auch $z_2$ eine Lösung der quadratischen Gleichung.
 
@@ -163,12 +163,12 @@ und teilen das Argument durch 5. Die anderen vier Wurzeln berechnen wir dann,
 indem wir $360^{\circ}$ durch 5 teilen und jetzt viermal hintereinander auf das
 Argument der ersten berechneten Wurzel $72^{\circ}$ addieren.
 
-Die n-ten Wurzeln einer komplexen Zahl $r\, e^{\varphi \, \mathrm{i}}$ lassen
+Die n-ten Wurzeln einer komplexen Zahl $r\, \mathrm{e}^{\varphi \, \mathrm{i}}$ lassen
 sich folgendermaßen berechnen. Die erste n-te Wurzel erhalten wir, indem wir die
 n-te Wurzel des Betrages $r$ berechnen und das Argument $\varphi$ durch $n$
 teilen:
 
-$$z_1 = \sqrt[n]{r} e^{\frac{\varphi}{n}\, \mathrm{i}}.$$
+$$z_1 = \sqrt[n]{r} \mathrm{e}^{\frac{\varphi}{n}\, \mathrm{i}}.$$
 
 Für die weiteren n-ten Wurzeln wird $\Delta\varphi = \frac{360^{\circ}}{n}$ zu
 dem Argument der ersten Lösung $\frac{\varphi}{n}$ addiert. Das Argument der 2.
@@ -195,9 +195,9 @@ Gradmaß, sondern im Bogenmaß angegeben ist, wird $\Delta\varphi =
 
 ```{admonition} Wie werden die n-ten Wurzeln einer komplexen Zahl berechnet?
 :class: note
-Die n-ten Wurzeln einer komplexen Zahl $z = r\, e^{\varphi\, \mathrm{i}}$ lauten
+Die n-ten Wurzeln einer komplexen Zahl $z = r\, \mathrm{e}^{\varphi\, \mathrm{i}}$ lauten
 
-$$z_k = \sqrt[n]{r} \, e^{\left(\frac{\varphi}{n}+(k-1)\cdot\Delta\varphi\right)\mathrm{i}}$$
+$$z_k = \sqrt[n]{r} \, \mathrm{e}^{\left(\frac{\varphi}{n}+(k-1)\cdot\Delta\varphi\right)\mathrm{i}}$$
 
 mit $\Delta\varphi=\frac{360^{\circ}}{n} = \frac{2\pi}{n}$ und $k = 1, \ldots,
 n$.
