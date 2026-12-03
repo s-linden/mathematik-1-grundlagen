@@ -29,7 +29,7 @@ f(x)=\cot(x) &\Rightarrow f'(x)=-\frac{1}{\sin^2(x)} \\
 \end{aligned}$$
 * Sie können die Exponentialfunktion ableiten, d.h. 
 
-$$f(x)=e^{x}=\exp(x) \Rightarrow f'(x)=e^{x}=\exp(x).$$
+$$f(x)=\mathrm{e}^{x}=\exp(x) \Rightarrow f'(x)=\mathrm{e}^{x}=\exp(x).$$
 
 * Sie können die Logarithmusfunktion ableiten, d.h. 
 
@@ -133,7 +133,7 @@ f(x)=\cot(x) &\Rightarrow f'(x)=-\frac{1}{\sin^2(x)} \\
 Am einfachsten lässt sich die Exponentialfunktion ableiten, sie bleibt sie
 selbst.
 
-$$f(x)=e^{x}=\exp(x) \Rightarrow f'(x)=e^{x}=\exp(x).$$
+$$f(x)=\mathrm{e}^{x}=\exp(x) \Rightarrow f'(x)=\mathrm{e}^{x}=\exp(x).$$
 
 Zum Abschluss der Liste mit den wichtigsten Ableitungsfunktionen notieren wir
 noch die Ableitung der Logarithmsfunktion:

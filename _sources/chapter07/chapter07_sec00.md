@@ -1,4 +1,4 @@
-# 7. Anwendungen von Matrizen
+# 7. Matrizen als Abbildungen
 
 Themen:
 

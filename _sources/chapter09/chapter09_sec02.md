@@ -31,16 +31,16 @@ $a$.«
 
 In technischen Systemen, wie Feder-Dämpfer-Systemen, treten oft Schwingungen
 auf, deren Amplitude mit der Zeit abnimmt. Die Amplitudenfolge $a_n = A_0 \cdot
-e^{-kn}$ beschreibt die Abnahme der Schwingung, wobei $A_0$ die Anfangsamplitude
+\mathrm{e}^{-kn}$ beschreibt die Abnahme der Schwingung, wobei $A_0$ die Anfangsamplitude
 ist und $k$ der Dämpfungskoeffizient.
 
 Für $A_0 = 10$ und $k = 0.2$ ergibt sich:
 
-- $a_1 = 10 \cdot e^{-0.2} \approx 8.19$
-- $a_2 = 10 \cdot e^{-0.4} \approx 6.70$
-- $a_3 = 10 \cdot e^{-0.6} \approx 5.49$
-- $a_4 = 10 \cdot e^{-0.8} \approx 4.49$
-- $a_5 = 10 \cdot e^{-1} \approx 3.68$
+- $a_1 = 10 \cdot \mathrm{e}^{-0.2} \approx 8.19$
+- $a_2 = 10 \cdot \mathrm{e}^{-0.4} \approx 6.70$
+- $a_3 = 10 \cdot \mathrm{e}^{-0.6} \approx 5.49$
+- $a_4 = 10 \cdot \mathrm{e}^{-0.8} \approx 4.49$
+- $a_5 = 10 \cdot \mathrm{e}^{-1} \approx 3.68$
 
 Die Amplitudenfolge lautet: $10, 8.19, 6.70, 5.49, 4.49, 3.68 \dots$.
 

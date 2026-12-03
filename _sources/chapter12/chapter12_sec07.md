@@ -55,9 +55,9 @@ Integrieren Sie.
 
 **h)** $\displaystyle \int(x-1)(x^2-4)\,dx$
 
-**i)** $\displaystyle \int e^x\,dx$
+**i)** $\displaystyle \int \mathrm{e}^x\,dx$
 
-**j)** $\displaystyle \int e^{-2x}\,dx$
+**j)** $\displaystyle \int \mathrm{e}^{-2x}\,dx$
 
 **k)** $\displaystyle \int a^x\,dx$ mit $a\in\mathbb{R}^{+}\setminus\{1\}$
 ```
@@ -81,9 +81,9 @@ Integrieren Sie.
 
 **h)** $\displaystyle \int(x-1)(x^2-4)\,dx=\frac{x^4}{4}-\frac{x^3}{3}-2x^2+4x+C$
 
-**i)** $\displaystyle \int e^x\,dx=e^x+C$
+**i)** $\displaystyle \int \mathrm{e}^x\,dx=\mathrm{e}^x+C$
 
-**j)** $\displaystyle \int e^{-2x}\,dx=-\frac{1}{2}e^{-2x}+C$
+**j)** $\displaystyle \int \mathrm{e}^{-2x}\,dx=-\frac{1}{2}\mathrm{e}^{-2x}+C$
 
 **k)** $\displaystyle \int a^x\,dx=\frac{1}{\ln a}\,a^x+C$
 
@@ -92,7 +92,7 @@ Integrieren Sie.
 
 $$
 \begin{aligned}
-\int a^x\,dx&=\int e^{x\ln a}\,dx=\frac{1}{\ln a}\,e^{x\ln a}+C=\frac{1}{\ln a}\,a^x+C
+\int a^x\,dx&=\int \mathrm{e}^{x\ln a}\,dx=\frac{1}{\ln a}\,\mathrm{e}^{x\ln a}+C=\frac{1}{\ln a}\,a^x+C
 \end{aligned}
 $$
 ```
@@ -118,7 +118,7 @@ Integrieren Sie mit der Substitutionsregel.
 
 **h)** $\displaystyle \int\frac{x}{\sqrt{x^2+1}}\,dx$
 
-**i)** $\displaystyle \int e^x\sqrt{1+e^x}\,dx$
+**i)** $\displaystyle \int \mathrm{e}^x\sqrt{1+\mathrm{e}^x}\,dx$
 
 **j)** $\displaystyle \int a^x\sqrt{1+a^x}\,dx$ mit $a\in\mathbb{R}^{+}\setminus\{1\}$
 ```
@@ -142,7 +142,7 @@ Integrieren Sie mit der Substitutionsregel.
 
 **h)** $\displaystyle \int\frac{x}{\sqrt{x^2+1}}\,dx=\sqrt{x^2+1}+C$
 
-**i)** $\displaystyle \int e^x\sqrt{1+e^x}\,dx=\frac{2}{3}(1+e^x)^{3/2}+C$
+**i)** $\displaystyle \int \mathrm{e}^x\sqrt{1+\mathrm{e}^x}\,dx=\frac{2}{3}(1+\mathrm{e}^x)^{3/2}+C$
 
 **j)** $\displaystyle \int a^x\sqrt{1+a^x}\,dx=\frac{1}{\ln a}\cdot\frac{2}{3}\left(1+a^x\right)^{3/2}+C$
 
@@ -230,8 +230,8 @@ $$
 
 $$
 \begin{aligned}
-\int e^x\sqrt{1+e^x}\,dx\quad&\text{mit}\quad z=1+e^x,\ dz=e^x\,dx \\
-&=\int\sqrt{z}\,dz=\frac{2}{3}z^{3/2}+C=\frac{2}{3}(1+e^x)^{3/2}+C
+\int \mathrm{e}^x\sqrt{1+\mathrm{e}^x}\,dx\quad&\text{mit}\quad z=1+\mathrm{e}^x,\ dz=\mathrm{e}^x\,dx \\
+&=\int\sqrt{z}\,dz=\frac{2}{3}z^{3/2}+C=\frac{2}{3}(1+\mathrm{e}^x)^{3/2}+C
 \end{aligned}
 $$
 

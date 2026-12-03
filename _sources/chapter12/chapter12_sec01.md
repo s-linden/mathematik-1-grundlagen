@@ -64,7 +64,7 @@ Stammfunktionen auswendig kennen.
 * $f(x) = a \Rightarrow F(x) = ax + c$
 * $f(x) = x^{n} \Rightarrow F(x) = \frac{1}{n+1} x^{n+1} + c$ ($n$ muss ungleich -1 sein)
 * $f(x) = x^{-1}=\frac{1}{x} \Rightarrow F(x) = |\ln(x)| + c$
-* $f(x) = e^{x} \Rightarrow F(x)=e^{x}+c$
+* $f(x) = \mathrm{e}^{x} \Rightarrow F(x)=\mathrm{e}^{x}+c$
 * $f(x) = \sin(x) \Rightarrow F(x)=-\cos(x)+c$
 * $f(x) = \cos(x) \Rightarrow F(x)=\sin(x)+c$
 * $f(x)=\frac{1}{1+x^2} \Rightarrow F(x) = \arctan(x) + c$

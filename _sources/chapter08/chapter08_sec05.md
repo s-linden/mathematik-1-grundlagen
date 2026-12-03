@@ -14,7 +14,7 @@ Darstellung leicht gelingt.
 :class: goals
 * Sie kennen die **eulersche Formel**
 
-    $$e^{\varphi \mathrm{i}} = \cos(\varphi) + \sin(\varphi)\,\mathrm{i}$$
+    $$\mathrm{e}^{\varphi \mathrm{i}} = \cos(\varphi) + \sin(\varphi)\,\mathrm{i}$$
 
   auswendig.
 * Sie können eine komplexe Zahl in der **Exponentialform** darstellen.
@@ -34,14 +34,14 @@ Der Mathematiker [Leonhard Euler](https://de.wikipedia.org/wiki/Leonhard_Euler)
 hat herausgefunden, dass für alle Argumente $\varphi$ die sogenannte **eulersche
 Formel**
 
-$$e^{\varphi \mathrm{i}} = \cos(\varphi) + \sin(\varphi)\,\mathrm{i}$$
+$$\mathrm{e}^{\varphi \mathrm{i}} = \cos(\varphi) + \sin(\varphi)\,\mathrm{i}$$
 
 gilt. Mit der eulerschen Formel folgt sofort, dass eine komplexe Zahl in
 trigonometrischer Form als
 
 $$\begin{aligned}
 z &= r \, \left( \cos(\varphi) + \sin(\varphi) \, \mathrm{i}\right) \\
-  &= r \, e^{\varphi  \mathrm{i}} \\
+  &= r \, \mathrm{e}^{\varphi  \mathrm{i}} \\
 \end{aligned}$$
 
 geschrieben werden kann. Diese Darstellung mit der komplexen Exponentialfunktion
@@ -52,7 +52,7 @@ wird **Exponentialform** genannt.
 Die Exponentialform ist eine alternative Schreibweise einer komplexen Zahl
 $z$. In Exponentialform wird eine komplexe Zahl geschrieben als
 
-$$z = r \, e^{\varphi  \mathrm{i}}.$$
+$$z = r \, \mathrm{e}^{\varphi  \mathrm{i}}.$$
 
 Dabei ist $r$ der Betrag der komplexen Zahl (also $r = |z|$) und $\varphi$ ihr 
 Argument.
@@ -64,19 +64,19 @@ Liegen zwei komplexe Zahlen in der Exponentialform vor, so können für die
 Multiplikation und Division die Potenzgesetze genutzt werden. Lautet die erste
 komplexe Zahl
 
-$$z_1 = r_1 \, e^{\varphi_1 \mathrm{i}}$$
+$$z_1 = r_1 \, \mathrm{e}^{\varphi_1 \mathrm{i}}$$
 
 und die zweite komplexe Zahl
 
-$$z_2 = r_2 \, e^{\varphi_2 \mathrm{i}},$$
+$$z_2 = r_2 \, \mathrm{e}^{\varphi_2 \mathrm{i}},$$
 
 dann werden für ihr Produkt die Beträge multipliziert und die Argumente addiert:
 
-$$z_1 \cdot z_2 = r_1 \, r_2 \; e^{(\varphi_1 + \varphi_2) \, \mathrm{i}}.$$
+$$z_1 \cdot z_2 = r_1 \, r_2 \; \mathrm{e}^{(\varphi_1 + \varphi_2) \, \mathrm{i}}.$$
 
 Für die Division gilt dann
 
-$$\frac{z_1}{z_2} = \frac{r_1}{r_2} \; e^{(\varphi_1 - \varphi_2) \, \mathrm{i}}.$$
+$$\frac{z_1}{z_2} = \frac{r_1}{r_2} \; \mathrm{e}^{(\varphi_1 - \varphi_2) \, \mathrm{i}}.$$
 
 Die Potenzgesetze werden wir auch für das Potenzieren einer komplexen Zahl
 ausnutzen, wie wir im nächsten Kapitel lernen werden. Zunächst halten wir noch
@@ -86,11 +86,11 @@ und den trigonometrischen Funktionen fest.
 ## Trigonometrische Funktionen und die komplexe Exponentialfunktion
 
 Mit einem kleinen Rechentrick können wir aus den beiden komplexen Zahlen
-$e^{\varphi \, \mathrm{i}}$ und $e^{- \varphi \, \mathrm{i}}$ den Kosinus
+$\mathrm{e}^{\varphi \, \mathrm{i}}$ und $\mathrm{e}^{- \varphi \, \mathrm{i}}$ den Kosinus
 erzeugen. Wir addieren die beiden und wechseln in die trigonomterische Form:
 
 $$
-e^{\varphi \, \mathrm{i}} + e^{-\varphi \, \mathrm{i}}
+\mathrm{e}^{\varphi \, \mathrm{i}} + \mathrm{e}^{-\varphi \, \mathrm{i}}
 = \cos(\varphi) + \sin(\varphi) \, \mathrm{i} + \cos(-\varphi) + \sin(-\varphi) \, \mathrm{i} $$
 
 Da die Kosinus-Funktion gerade ist, gilt aber
@@ -103,15 +103,15 @@ $$\sin(-\varphi) = - \sin(\varphi).$$
 
 Daher wird aus der Summe insgesamt
 
-$$e^{\varphi \, \mathrm{i}} + e^{-\varphi \, \mathrm{i}}  = 2\cdot\cos(\varphi).$$
+$$\mathrm{e}^{\varphi \, \mathrm{i}} + \mathrm{e}^{-\varphi \, \mathrm{i}}  = 2\cdot\cos(\varphi).$$
 
 Das können wir noch auf beiden Seiten durch 2 teilen und erhalten
 
-$$\frac{1}{2} \big( e^{\varphi \, \mathrm{i}} + e^{-\varphi \, \mathrm{i}} \big) =\cos(\varphi).$$
+$$\frac{1}{2} \big( \mathrm{e}^{\varphi \, \mathrm{i}} + \mathrm{e}^{-\varphi \, \mathrm{i}} \big) =\cos(\varphi).$$
 
 Ein ähnliche Rechnung können wir für
 
-$$e^{\varphi \, \mathrm{i}} - e^{-\varphi \, \mathrm{i}} = 2 \, \mathrm{i} \, \sin(\varphi)$$
+$$\mathrm{e}^{\varphi \, \mathrm{i}} - \mathrm{e}^{-\varphi \, \mathrm{i}} = 2 \, \mathrm{i} \, \sin(\varphi)$$
 
 durchführen. Insgesamt erhalten wir die beiden folgenden Darstellungen der
 Kosinus- und Sinus-Funktion.
@@ -121,8 +121,8 @@ Kosinus- und Sinus-Funktion.
 Der Kosinus und der Sinus lässt sich folgendermaßen durch komplexe Exponentialfunktionen darstellen:
 
 $$\begin{aligned}
-\cos(\varphi) &= \frac{1}{2} \big( e^{\varphi \, \mathrm{i}} + e^{-\varphi \, \mathrm{i}} \big), \\
-\sin(\varphi) &= \frac{1}{2\mathrm{i}} \big( e^{\varphi \, \mathrm{i}} - e^{-\varphi \, \mathrm{i}} \big).
+\cos(\varphi) &= \frac{1}{2} \big( \mathrm{e}^{\varphi \, \mathrm{i}} + \mathrm{e}^{-\varphi \, \mathrm{i}} \big), \\
+\sin(\varphi) &= \frac{1}{2\mathrm{i}} \big( \mathrm{e}^{\varphi \, \mathrm{i}} - \mathrm{e}^{-\varphi \, \mathrm{i}} \big).
 \end{aligned}$$
 ```
 

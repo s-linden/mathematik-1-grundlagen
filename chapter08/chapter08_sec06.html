@@ -243,7 +243,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../chapter06/chapter06_sec07.html">Übungen zum Selbststudium</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../chapter07/chapter07_sec00.html">7. Anwendungen von Matrizen</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../chapter07/chapter07_sec00.html">7. Matrizen als Abbildungen</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../chapter07/chapter07_sec01.html">7.1 Determinanten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../chapter07/chapter07_sec02.html">7.2 Inverse Matrizen</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../chapter07/chapter07_sec03.html">7.3 Orthogonale Matrizen</a></li>
@@ -563,8 +563,8 @@ folgende Rechnung zeigt:</p>
 <span class="eqno">(8.72)<a class="headerlink" href="#equation-auto-chapter08-chapter08-sec06-3" title="Link to this equation">#</a></span>\[\begin{split}\begin{aligned}
 z^2
 &amp;= \left( 3e^{\frac{\pi}{4}\mathrm{i}} \right) \cdot \left( 3e^{\frac{\pi}{4}\mathrm{i}} \right)\\
-&amp;= 3^2 \cdot e^{\left(\frac{\pi}{4}+\frac{\pi}{4}\right)\mathrm{i}} \\
-&amp;= 9 \, e^{\frac{\pi}{2} \mathrm{i}} \\
+&amp;= 3^2 \cdot \mathrm{e}^{\left(\frac{\pi}{4}+\frac{\pi}{4}\right)\mathrm{i}} \\
+&amp;= 9 \, \mathrm{e}^{\frac{\pi}{2} \mathrm{i}} \\
 &amp;= 9\mathrm{i}.
 \end{aligned}\end{split}\]</div>
 <p>Für die 3. Potenz erhalten wir</p>
@@ -572,8 +572,8 @@ z^2
 <span class="eqno">(8.73)<a class="headerlink" href="#equation-auto-chapter08-chapter08-sec06-4" title="Link to this equation">#</a></span>\[\begin{split}\begin{aligned}
 z^3
 &amp;= \left( 3e^{\frac{\pi}{4}\mathrm{i}} \right) \cdot \left( 3e^{\frac{\pi}{4}\mathrm{i}} \right)\cdot \left( 3e^{\frac{\pi}{4}\mathrm{i}} \right)\\
-&amp;= 3^3 \cdot e^{\left(\frac{\pi}{4}+\frac{\pi}{4}+\frac{\pi}{4}\right)\mathrm{i}} \\
-&amp;= 27 \, e^{\frac{3}{4}\pi \mathrm{i}} \\
+&amp;= 3^3 \cdot \mathrm{e}^{\left(\frac{\pi}{4}+\frac{\pi}{4}+\frac{\pi}{4}\right)\mathrm{i}} \\
+&amp;= 27 \, \mathrm{e}^{\frac{3}{4}\pi \mathrm{i}} \\
 &amp;\approx -19.0919 + 19.0919 \, \mathrm{i}.
 \end{aligned}\end{split}\]</div>
 <p>Und die 4. Potenz ist zufälligerweise rein reell:</p>
@@ -581,8 +581,8 @@ z^3
 <span class="eqno">(8.74)<a class="headerlink" href="#equation-auto-chapter08-chapter08-sec06-5" title="Link to this equation">#</a></span>\[\begin{split}\begin{aligned}
 z^4
 &amp;= \left( 3e^{\frac{\pi}{4}\mathrm{i}} \right) \cdot \left( 3e^{\frac{\pi}{4}\mathrm{i}} \right) \cdot \left( 3e^{\frac{\pi}{4}\mathrm{i}} \right) \cdot \left( 3e^{\frac{\pi}{4}\mathrm{i}} \right)\\
-&amp;= 3^4 \cdot e^{\left(\frac{\pi}{4}+\frac{\pi}{4}+\frac{\pi}{4}+\frac{\pi}{4}\right)\mathrm{i}} \\
-&amp;= 81 \cdot e^{\pi \mathrm{i}} \\
+&amp;= 3^4 \cdot \mathrm{e}^{\left(\frac{\pi}{4}+\frac{\pi}{4}+\frac{\pi}{4}+\frac{\pi}{4}\right)\mathrm{i}} \\
+&amp;= 81 \cdot \mathrm{e}^{\pi \mathrm{i}} \\
 &amp;= 81 \cdot (-1) \\
 &amp;= -81.
 \end{aligned}\end{split}\]</div>
@@ -591,10 +591,10 @@ Rechenregel.</p>
 <div class="note admonition">
 <p class="admonition-title">Wie wird eine komplexe Zahl potenziert?</p>
 <p>Für jeden ganzzahligen Exponenten <span class="math notranslate nohighlight">\(n\)</span> wird die n-te Potenz einer komplexen Zahl
-<span class="math notranslate nohighlight">\(z = r e^{\varphi\,\mathrm{i}}\)</span> berechnet, indem der Betrag <span class="math notranslate nohighlight">\(r\)</span> mit <span class="math notranslate nohighlight">\(n\)</span> potenziert
+<span class="math notranslate nohighlight">\(z = r \mathrm{e}^{\varphi\,\mathrm{i}}\)</span> berechnet, indem der Betrag <span class="math notranslate nohighlight">\(r\)</span> mit <span class="math notranslate nohighlight">\(n\)</span> potenziert
 wird und das Argument <span class="math notranslate nohighlight">\(\varphi\)</span> mit <span class="math notranslate nohighlight">\(n\)</span> multipliziert wird:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter08-chapter08-sec06-6">
-<span class="eqno">(8.75)<a class="headerlink" href="#equation-auto-chapter08-chapter08-sec06-6" title="Link to this equation">#</a></span>\[z^n = \big(r e^{\varphi\,\mathrm{i}}\big)^n = r^n e^{n\, \varphi \, \mathrm{i}}.\]</div>
+<span class="eqno">(8.75)<a class="headerlink" href="#equation-auto-chapter08-chapter08-sec06-6" title="Link to this equation">#</a></span>\[z^n = \big(r \mathrm{e}^{\varphi\,\mathrm{i}}\big)^n = r^n \mathrm{e}^{n\, \varphi \, \mathrm{i}}.\]</div>
 </div>
 <p>Wie geht man vor, wenn die komplexe Zahl in Normalform oder trigonometrischer
 Form vorliegt? In Normalform können die Klammern einfach ausmultipliziert
@@ -632,47 +632,47 @@ zwei Lösungen geben. Eine komplexe quadratische Gleichung hat immer zwei
 Lösungen. Zuerst wandeln wir die komplexe Zahl von der Normalform in die
 Exponentialform um:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter08-chapter08-sec06-8">
-<span class="eqno">(8.77)<a class="headerlink" href="#equation-auto-chapter08-chapter08-sec06-8" title="Link to this equation">#</a></span>\[z^2 = 3 + 4\mathrm{i} = 5 \, e^{53.130^{\circ}\mathrm{i}}.\]</div>
+<span class="eqno">(8.77)<a class="headerlink" href="#equation-auto-chapter08-chapter08-sec06-8" title="Link to this equation">#</a></span>\[z^2 = 3 + 4\mathrm{i} = 5 \, \mathrm{e}^{53.130^{\circ}\mathrm{i}}.\]</div>
 <p>Bei der Berechnung der 2. Potenz müssen wir den Betrag quadrieren und das
-Argument mit 2 multiplizieren, um auf <span class="math notranslate nohighlight">\(5 \, e^{53.13^{\circ}\mathrm{i}}\)</span> zu
+Argument mit 2 multiplizieren, um auf <span class="math notranslate nohighlight">\(5 \, \mathrm{e}^{53.13^{\circ}\mathrm{i}}\)</span> zu
 kommen. Diesen Prozess kehren wir jetzt um. Wir ziehen aus dem Betrag 5 die
 Wurzel und teilen das Argument <span class="math notranslate nohighlight">\(53.13^{\circ}\)</span> durch 2:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter08-chapter08-sec06-9">
-<span class="eqno">(8.78)<a class="headerlink" href="#equation-auto-chapter08-chapter08-sec06-9" title="Link to this equation">#</a></span>\[z_1 = \sqrt{5} \, e^{\frac{53.13^{\circ}}{2}\mathrm{i}}.\]</div>
+<span class="eqno">(8.78)<a class="headerlink" href="#equation-auto-chapter08-chapter08-sec06-9" title="Link to this equation">#</a></span>\[z_1 = \sqrt{5} \, \mathrm{e}^{\frac{53.13^{\circ}}{2}\mathrm{i}}.\]</div>
 <p>Zur Kontrolle berechnen wir <span class="math notranslate nohighlight">\(z_1^2\)</span>:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter08-chapter08-sec06-10">
 <span class="eqno">(8.79)<a class="headerlink" href="#equation-auto-chapter08-chapter08-sec06-10" title="Link to this equation">#</a></span>\[\begin{split}\begin{aligned}
-z_1^2 &amp;= \sqrt{5} \, e^{\frac{53.13^{\circ}}{2}\mathrm{i}} \cdot \sqrt{5} \, e^{\frac{53.13^{\circ}}{2}\mathrm{i}}\\
-&amp;= \sqrt{5}\cdot\sqrt{5}\, e^{\left( \frac{53.13^{\circ}}{2} +  \frac{53.13^{\circ}}{2} \right) \mathrm{i}} \\
-&amp;= 5 e^{53.13^{\circ}\mathrm{i}}.
+z_1^2 &amp;= \sqrt{5} \, \mathrm{e}^{\frac{53.13^{\circ}}{2}\mathrm{i}} \cdot \sqrt{5} \, \mathrm{e}^{\frac{53.13^{\circ}}{2}\mathrm{i}}\\
+&amp;= \sqrt{5}\cdot\sqrt{5}\, \mathrm{e}^{\left( \frac{53.13^{\circ}}{2} +  \frac{53.13^{\circ}}{2} \right) \mathrm{i}} \\
+&amp;= 5 \mathrm{e}^{53.13^{\circ}\mathrm{i}}.
 \end{aligned}\end{split}\]</div>
 <p>Und die zweite Lösung? Wenn wir auf das Argument der ersten Lösung <span class="math notranslate nohighlight">\(\varphi_1 =
 \frac{53.13^{\circ}}{2} = 26.565^{\circ}\)</span> den Winkel <span class="math notranslate nohighlight">\(180^{\circ}\)</span> addieren,
 erhalten wir die zweite Lösung. Testen wir, ob das stimmt.</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter08-chapter08-sec06-11">
 <span class="eqno">(8.80)<a class="headerlink" href="#equation-auto-chapter08-chapter08-sec06-11" title="Link to this equation">#</a></span>\[\begin{split}\begin{aligned}
-z_2^2 &amp;= \sqrt{5} \, e^{206.565^{\circ}\mathrm{i}} \cdot \sqrt{5} \,  e^{206.565^{\circ}\mathrm{i}}\\
-&amp;= \sqrt{5}\cdot\sqrt{5}\, e^{\left( 206.565^{\circ} +  206.565^{\circ} \right) \mathrm{i}} \\
-&amp;= 5 e^{413.13^{\circ}\mathrm{i}}.
+z_2^2 &amp;= \sqrt{5} \, \mathrm{e}^{206.565^{\circ}\mathrm{i}} \cdot \sqrt{5} \,  \mathrm{e}^{206.565^{\circ}\mathrm{i}}\\
+&amp;= \sqrt{5}\cdot\sqrt{5}\, \mathrm{e}^{\left( 206.565^{\circ} +  206.565^{\circ} \right) \mathrm{i}} \\
+&amp;= 5 \mathrm{e}^{413.13^{\circ}\mathrm{i}}.
 \end{aligned}\end{split}\]</div>
-<p>Zunächst sieht es nicht so aus, als ob <span class="math notranslate nohighlight">\(z_2 = 5 \, e^{53.130^{\circ}\mathrm{i}}\)</span>
+<p>Zunächst sieht es nicht so aus, als ob <span class="math notranslate nohighlight">\(z_2 = 5 \, \mathrm{e}^{53.130^{\circ}\mathrm{i}}\)</span>
 gelte. Aber das Argument <span class="math notranslate nohighlight">\(413.13^{\circ}\)</span> ist ja größer als <span class="math notranslate nohighlight">\(360^{\circ}\)</span>.
 Ziehen wir die <span class="math notranslate nohighlight">\(360^{\circ}\)</span> ab, um ein Argument zwischen <span class="math notranslate nohighlight">\(0^{\circ}\)</span> und
 <span class="math notranslate nohighlight">\(360^{\circ}\)</span> zu erhalten, landen wir wieder bei</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter08-chapter08-sec06-12">
-<span class="eqno">(8.81)<a class="headerlink" href="#equation-auto-chapter08-chapter08-sec06-12" title="Link to this equation">#</a></span>\[z_2^{2} =  5 e^{53.13^{\circ}\mathrm{i}} = 3 + 4\mathrm{i}.\]</div>
+<span class="eqno">(8.81)<a class="headerlink" href="#equation-auto-chapter08-chapter08-sec06-12" title="Link to this equation">#</a></span>\[z_2^{2} =  5 \mathrm{e}^{53.13^{\circ}\mathrm{i}} = 3 + 4\mathrm{i}.\]</div>
 <p>Also ist auch <span class="math notranslate nohighlight">\(z_2\)</span> eine Lösung der quadratischen Gleichung.</p>
 <p>Dieses Vorgehen zur Berechnung der Wurzeln behalten wir bei. Wenn die fünfte
 Wurzel gezogen werden soll, ziehen wir zuerst die 5.-te Wurzel aus dem Betrag
 und teilen das Argument durch 5. Die anderen vier Wurzeln berechnen wir dann,
 indem wir <span class="math notranslate nohighlight">\(360^{\circ}\)</span> durch 5 teilen und jetzt viermal hintereinander auf das
 Argument der ersten berechneten Wurzel <span class="math notranslate nohighlight">\(72^{\circ}\)</span> addieren.</p>
-<p>Die n-ten Wurzeln einer komplexen Zahl <span class="math notranslate nohighlight">\(r\, e^{\varphi \, \mathrm{i}}\)</span> lassen
+<p>Die n-ten Wurzeln einer komplexen Zahl <span class="math notranslate nohighlight">\(r\, \mathrm{e}^{\varphi \, \mathrm{i}}\)</span> lassen
 sich folgendermaßen berechnen. Die erste n-te Wurzel erhalten wir, indem wir die
 n-te Wurzel des Betrages <span class="math notranslate nohighlight">\(r\)</span> berechnen und das Argument <span class="math notranslate nohighlight">\(\varphi\)</span> durch <span class="math notranslate nohighlight">\(n\)</span>
 teilen:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter08-chapter08-sec06-13">
-<span class="eqno">(8.82)<a class="headerlink" href="#equation-auto-chapter08-chapter08-sec06-13" title="Link to this equation">#</a></span>\[z_1 = \sqrt[n]{r} e^{\frac{\varphi}{n}\, \mathrm{i}}.\]</div>
+<span class="eqno">(8.82)<a class="headerlink" href="#equation-auto-chapter08-chapter08-sec06-13" title="Link to this equation">#</a></span>\[z_1 = \sqrt[n]{r} \mathrm{e}^{\frac{\varphi}{n}\, \mathrm{i}}.\]</div>
 <p>Für die weiteren n-ten Wurzeln wird <span class="math notranslate nohighlight">\(\Delta\varphi = \frac{360^{\circ}}{n}\)</span> zu
 dem Argument der ersten Lösung <span class="math notranslate nohighlight">\(\frac{\varphi}{n}\)</span> addiert. Das Argument der 2.
 Lösung ist also</p>
@@ -694,9 +694,9 @@ Gradmaß, sondern im Bogenmaß angegeben ist, wird <span class="math notranslate
 \frac{2\pi}{n}\)</span> addiert.</p>
 <div class="note admonition">
 <p class="admonition-title">Wie werden die n-ten Wurzeln einer komplexen Zahl berechnet?</p>
-<p>Die n-ten Wurzeln einer komplexen Zahl <span class="math notranslate nohighlight">\(z = r\, e^{\varphi\, \mathrm{i}}\)</span> lauten</p>
+<p>Die n-ten Wurzeln einer komplexen Zahl <span class="math notranslate nohighlight">\(z = r\, \mathrm{e}^{\varphi\, \mathrm{i}}\)</span> lauten</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter08-chapter08-sec06-17">
-<span class="eqno">(8.86)<a class="headerlink" href="#equation-auto-chapter08-chapter08-sec06-17" title="Link to this equation">#</a></span>\[z_k = \sqrt[n]{r} \, e^{\left(\frac{\varphi}{n}+(k-1)\cdot\Delta\varphi\right)\mathrm{i}}\]</div>
+<span class="eqno">(8.86)<a class="headerlink" href="#equation-auto-chapter08-chapter08-sec06-17" title="Link to this equation">#</a></span>\[z_k = \sqrt[n]{r} \, \mathrm{e}^{\left(\frac{\varphi}{n}+(k-1)\cdot\Delta\varphi\right)\mathrm{i}}\]</div>
 <p>mit <span class="math notranslate nohighlight">\(\Delta\varphi=\frac{360^{\circ}}{n} = \frac{2\pi}{n}\)</span> und <span class="math notranslate nohighlight">\(k = 1, \ldots,
 n\)</span>.</p>
 </div>
@@ -818,7 +818,7 @@ Zahlen hier erst einmal beendet. Im nächsten Kapitel steigen wir mit dem Thema
   
   <div class="footer-item">
     <p class="component-author">
-By <a href="https://orcid.org/my-orcid?orcid=0000-0002-4539-8599">Dr. Sebastian Linden</a>
+By <a href="https://orcid.org/my-orcid?orcid=0000-0002-4539-8599" target="_blank" rel="noopener">Dr. Sebastian Linden</a>
 </p>
   </div>
   
