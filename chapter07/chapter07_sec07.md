@@ -345,7 +345,11 @@ Den Eigenvektor erhält man aus $(\mathbf{A}-4\mathbf{E})\vec{v}=\vec{0}$:
 
 $$\begin{pmatrix} -3 & 2 & 0 \\ 2 & -3 & 0 \\ 0 & 0 & 0 \end{pmatrix}\begin{pmatrix} x \\ y \\ z \end{pmatrix}=\begin{pmatrix} 0 \\ 0 \\ 0 \end{pmatrix}\qquad\Leftrightarrow\qquad\begin{array}{lrcll} & -3x+2y & = & 0 & \text{ (I)} \\ & 2x-3y & = & 0 & \text{ (II)} \\ & 0 & = & 0 & \text{ (III)} \end{array}$$
 
-Aus (I) folgt $y=\frac{3}{2}x$. Eingesetzt in (II): $2x-\frac{9}{2}x=-\frac{5}{2}x=0$, also $x=0$ und damit $y=0$. Für $z$ gibt es keine Bedingung, $z$ ist frei wählbar. Mit $z=1$ erhält man
+Aus (I) folgt $y=\frac{3}{2}x$. Eingesetzt in (II): $2x-\frac{9}{2}x=-\frac{5}{2}x=0$, also $x=0$ und damit $y=0$. Für $z$ gibt es keine Bedingung, $z$ ist frei wählbar. Wir setzen $z=t$ mit einem Parameter $t$ und erhalten
+
+$$\vec{w}_{3}=\begin{pmatrix} 0 \\ 0 \\ t \end{pmatrix}.$$
+
+Einen einzelnen Eigenvektor erhält man durch eine Wahl von $t$. Zum Beispiel für $t=1$ erhält man
 
 $$\vec{w}_{3}=\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix}.$$
 
