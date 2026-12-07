@@ -291,11 +291,13 @@ $$\vec{w}_{1}=\begin{pmatrix} 1 \\ 1 \\ 0 \end{pmatrix}\qquad\text{und}\qquad\ve
 **d)** Der dritte Eigenwert ist $\lambda_{3}=4$, ein zugehöriger Eigenvektor ist $\vec{w}_{3}=\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix}$.
 
 ````{dropdown} Lösungsweg a)
-Die dritte Zeile enthält zwei Nullen. Deshalb lohnt sich die Entwicklung nach der 3. Zeile, denn dann bleibt nur ein Summand übrig:
+Wir berechnen die Determinante mit der Regel von Sarrus. Dazu schreiben wir die ersten beiden Spalten noch einmal rechts neben die Matrix:
 
-$$\det(\mathbf{A})=4\cdot(+1)\cdot\begin{vmatrix} 1 & 2 \\ 2 & 1 \end{vmatrix}=4\cdot\left( 1\cdot1-2\cdot2 \right)=4\cdot(-3)=-12$$
+$$\begin{matrix} 1 & 2 & 0 & 1 & 2 \\ 2 & 1 & 0 & 2 & 1 \\ 0 & 0 & 4 & 0 & 0 \end{matrix}$$
 
-Das Vorzeichen $(+1)$ ergibt sich aus dem Schachbrettmuster: Das Element steht in Zeile 3 und Spalte 3, also $(-1)^{3+3}=+1$.
+Die Produkte entlang der drei Hauptdiagonalen (von links oben nach rechts unten) werden addiert, die Produkte entlang der drei Nebendiagonalen (von links unten nach rechts oben) werden abgezogen:
+
+$$\det(\mathbf{A})=1\cdot1\cdot4+2\cdot0\cdot0+0\cdot2\cdot0-0\cdot1\cdot0-0\cdot0\cdot1-4\cdot2\cdot2=4+0+0-0-0-16=-12$$
 
 Eine quadratische Matrix ist genau dann invertierbar, wenn ihre Determinante ungleich null ist. Wegen $\det(\mathbf{A})=-12\neq 0$ ist $\mathbf{A}$ invertierbar.
 
