@@ -92,6 +92,8 @@ $$
 \mathbf{A}^{2}-\mathbf{B}^{2}&=\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}\cdot\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}-\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}\cdot\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}=\begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}-\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}=\begin{pmatrix} 0 & 2 \\ 0 & 0 \end{pmatrix}
 \end{aligned}
 $$
+
+Die binomischen Formeln gelten also für Matrizen im Allgemeinen nicht.
 ```
 ````
 
@@ -186,6 +188,10 @@ analog.
 
 Im Allgemeinen ist $\mathbf{A}\cdot{\mathbf{A}}^{T}\neq{\mathbf{A}}^{T}\cdot\mathbf{A}$.
 
+Um zu zeigen, dass die Gleichung nicht allgemein gilt, genügt ein Gegenbeispiel, siehe d).
+
+Man kann es aber auch begründen: Der Eintrag an der Stelle $(i,j)$ von $\mathbf{A}\cdot{\mathbf{A}}^{T}$ ist das Skalarprodukt der $i$-ten und $j$-ten Zeile von $\mathbf{A}$, der von ${\mathbf{A}}^{T}\cdot\mathbf{A}$ das Skalarprodukt der $i$-ten und $j$-ten Spalte. Zeilen und Spalten einer Matrix haben aber im Allgemeinen verschiedene Längen und Winkel zueinander, siehe d).
+
 **d)** Test mit $\mathbf{A}=\begin{pmatrix} 1 & 2 \\ 1 & 0 \end{pmatrix}$:
 
 $$
@@ -237,32 +243,40 @@ Hinweis: Die Aufgabe ist aufwendig, aber eine gute Übung zum Lösen von Gleichu
 $$h=\frac{1}{3},\quad k=\frac{2}{3},\quad l=\frac{1}{3},\quad m=\frac{1}{6}$$
 
 ```{dropdown} Lösungsweg
+Damit $\mathbf{A}\neq\mathbf{0}$, muss $h\neq0$ sein. Damit $\mathbf{B}\neq\mathbf{0}$, dürfen $k$, $l$ und $m$ nicht alle gleich $0$ sein.
+
 $$\mathbf{A}^{2}=\mathbf{A}:\qquad \begin{pmatrix} h & h & h \\ h & h & h \\ h & h & h \end{pmatrix}\cdot\begin{pmatrix} h & h & h \\ h & h & h \\ h & h & h \end{pmatrix}=\begin{pmatrix} h & h & h \\ h & h & h \\ h & h & h \end{pmatrix}$$
 
 $$\begin{array}{lrcl} \Rightarrow & h^{2}+h^{2}+h^{2} & = & h \\ \Rightarrow & 3h^{2} & = & h \\ \Rightarrow & 3h & = & 1 \\ \Rightarrow & h & = & \frac{1}{3} \end{array}$$
 
+Dabei darf durch $h$ geteilt werden, da $h\neq0$.
+
 $$\mathbf{B}^{2}=\mathbf{B}:\qquad \begin{pmatrix} k & -l & -l \\ -l & m & m \\ -l & m & m \end{pmatrix}\cdot\begin{pmatrix} k & -l & -l \\ -l & m & m \\ -l & m & m \end{pmatrix}=\begin{pmatrix} k & -l & -l \\ -l & m & m \\ -l & m & m \end{pmatrix}$$
 
-$$\begin{aligned}\Rightarrow\quad k^{2}+l^{2}+l^{2}&=k\quad\Rightarrow\quad k^{2}+2l^{2}=k && \text{(I)} \\ \Rightarrow\quad l^{2}+m^{2}+m^{2}&=m\quad\Rightarrow\quad l^{2}+2m^{2}=m && \text{(II)} \end{aligned}$$
+$$\begin{aligned}\Rightarrow\quad k^{2}+l^{2}+l^{2}&=k\quad\Rightarrow\quad k^{2}+2l^{2}=k && \text{(I)} \\ \Rightarrow\quad l^{2}+m^{2}+m^{2}&=m\quad\Rightarrow\quad l^{2}+2m^{2}=m && \text{(II)} \\ \Rightarrow\quad k\cdot(-l)+(-l)\cdot m+(-l)\cdot m&=-l\quad\Rightarrow\quad -kl-2lm=-l && \text{(III)} \end{aligned}$$
 
-$$\mathbf{A}\cdot\mathbf{B}=\mathbf{0}:\qquad \begin{pmatrix} \\tfrac{1}{3} & \\tfrac{1}{3} & \\tfrac{1}{3} \\ \\tfrac{1}{3} & \\tfrac{1}{3} & \\tfrac{1}{3} \\ \\tfrac{1}{3} & \\tfrac{1}{3} & \\tfrac{1}{3} \end{pmatrix}\cdot\begin{pmatrix} k & -l & -l \\ -l & m & m \\ -l & m & m \end{pmatrix}=\mathbf{0}$$
+$$\mathbf{A}\cdot\mathbf{B}=\mathbf{0}:\qquad \begin{pmatrix} \tfrac{1}{3} & \tfrac{1}{3} & \tfrac{1}{3} \\ \tfrac{1}{3} & \tfrac{1}{3} & \tfrac{1}{3} \\ \tfrac{1}{3} & \tfrac{1}{3} & \tfrac{1}{3} \end{pmatrix}\cdot\begin{pmatrix} k & -l & -l \\ -l & m & m \\ -l & m & m \end{pmatrix}=\mathbf{0}$$
 
-$$\begin{array}{lrcll} \Rightarrow & \frac{1}{3}k-\frac{1}{3}l-\frac{1}{3}l & = & 0 & \\ \Rightarrow & k-2l & = & 0 & \\ \Rightarrow & k & = & 2l & \text{(III)} \end{array}$$
+$$\begin{array}{lrcll} \Rightarrow & \frac{1}{3}k-\frac{1}{3}l-\frac{1}{3}l & = & 0 & \\ \Rightarrow & k-2l & = & 0 & \\ \Rightarrow & k & = & 2l & \text{(IV)} \end{array}$$
 
-$$\begin{array}{lrcll} \Rightarrow & -\frac{1}{3}l+\frac{1}{3}m+\frac{1}{3}m & = & 0 & \\ \Rightarrow & -l+2m & = & 0 & \\ \Rightarrow & l & = & 2m & \text{(IV)} \end{array}$$
+$$\begin{array}{lrcll} \Rightarrow & -\frac{1}{3}l+\frac{1}{3}m+\frac{1}{3}m & = & 0 & \\ \Rightarrow & -l+2m & = & 0 & \\ \Rightarrow & l & = & 2m & \text{(V)} \end{array}$$
 
-(III) in (I) einsetzen:
+Wäre $l=0$, so wäre mit (IV) und (V) auch $k=m=0$, also $\mathbf{B}=\mathbf{0}$. Also ist $l\neq0$ und damit auch $k\neq0$ und $m\neq0$. Im Folgenden darf also durch $l$ und $m$ geteilt werden.
+
+(IV) in (I) einsetzen:
 
 $$\begin{array}{lrcl} \Rightarrow & {(2l)}^{2}+2l^{2} & = & 2l \\ \Rightarrow & 6l^{2} & = & 2l \\ \Rightarrow & 3l & = & 1 \\ \Rightarrow & l & = & \frac{1}{3} \end{array}$$
 
-$$\text{(III) }\Rightarrow\quad k=2\cdot\frac{1}{3}=\frac{2}{3}$$
+$$\text{(IV) }\Rightarrow\quad k=2\cdot\frac{1}{3}=\frac{2}{3}$$
 
-(IV) in (II) einsetzen:
+(V) in (II) einsetzen:
 
 $$\begin{array}{lrcl} \Rightarrow & {(2m)}^{2}+2m^{2} & = & m \\ \Rightarrow & 6m^{2} & = & m \\ \Rightarrow & 6m & = & 1 \\ \Rightarrow & m & = & \frac{1}{6} \end{array}$$
 
 Damit:
 
 $$h=\frac{1}{3},\quad k=\frac{2}{3},\quad l=\frac{1}{3},\quad m=\frac{1}{6}$$
+
+Probe mit (III): Wegen $l\neq0$ ist (III) gleichbedeutend mit $k+2m=1$, und tatsächlich ist $\frac{2}{3}+2\cdot\frac{1}{6}=1$. Die übrigen Einträge von $\mathbf{B}^{2}=\mathbf{B}$ liefern keine weiteren Gleichungen, da $\mathbf{B}$ symmetrisch ist und die zweite und dritte Zeile von $\mathbf{B}$ übereinstimmen.
 ```
 ````
