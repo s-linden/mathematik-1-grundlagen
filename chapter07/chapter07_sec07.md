@@ -89,7 +89,7 @@ $$\vec{a}_\mathrm{rot}=\begin{pmatrix} \sqrt{3} \\ 1 \\ 1 \end{pmatrix}.$$
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-**a)** $\displaystyle\mathbf{R}^{-1}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}$
+**a)** $\displaystyle\mathbf{R}_{30^\circ}^{-1}=\frac{1}{2}\begin{pmatrix} \sqrt{3} & 1 & 0 \\ -1 & \sqrt{3} & 0 \\ 0 & 0 & 2 \end{pmatrix}$
 
 **b)** $\displaystyle\vec{a}=\begin{pmatrix} 2 \\ 0 \\ 1 \end{pmatrix}$
 
@@ -98,19 +98,19 @@ $$\vec{a}_\mathrm{rot}=\begin{pmatrix} \sqrt{3} \\ 1 \\ 1 \end{pmatrix}.$$
 
 Zurückdrehen heißt, um den Winkel $-\varphi=-30^\circ$ um die $3$-Achse zu drehen. Wir setzen also $-\varphi$ in die Rotationsmatrix ein und nutzen $\cos(-\varphi)=\cos\varphi$ und $\sin(-\varphi)=-\sin\varphi$:
 
-$$\mathbf{R}^{-1}=\begin{pmatrix} \cos(-\varphi) & -\sin(-\varphi) & 0 \\ \sin(-\varphi) & \cos(-\varphi) & 0 \\ 0 & 0 & 1 \end{pmatrix}=\begin{pmatrix} \cos\varphi & \sin\varphi & 0 \\ -\sin\varphi & \cos\varphi & 0 \\ 0 & 0 & 1 \end{pmatrix}.$$
+$$\mathbf{R}_{30^\circ}^{-1}=\begin{pmatrix} \cos(-\varphi) & -\sin(-\varphi) & 0 \\ \sin(-\varphi) & \cos(-\varphi) & 0 \\ 0 & 0 & 1 \end{pmatrix}=\begin{pmatrix} \cos\varphi & \sin\varphi & 0 \\ -\sin\varphi & \cos\varphi & 0 \\ 0 & 0 & 1 \end{pmatrix}.$$
 
 Mit $\cos 30^\circ=\frac{\sqrt{3}}{2}$ und $\sin 30^\circ=\frac{1}{2}$ erhalten wir
 
-$$\mathbf{R}^{-1}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}.$$
+$$\mathbf{R}_{30^\circ}^{-1}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}.$$
 
-Alternativer Lösungsweg: Rotationsmatrizen sind orthogonal. Für orthogonale Matrizen ist die Inverse gleich der Transponierten, also $\mathbf{R}^{-1}=\mathbf{R}^T$. Wir vertauschen deshalb Zeilen und Spalten von $\mathbf{R}$:
+Alternativer Lösungsweg: Rotationsmatrizen sind orthogonal. Für orthogonale Matrizen ist die Inverse gleich der Transponierten, also $\mathbf{R}_{30^\circ}^{-1}=\mathbf{R}_{30^\circ}^T$. Wir vertauschen deshalb Zeilen und Spalten von $\mathbf{R}$:
 
-$$\mathbf{R}^{-1}=\mathbf{R}^T=\begin{pmatrix} \cos\varphi & \sin\varphi & 0 \\ -\sin\varphi & \cos\varphi & 0 \\ 0 & 0 & 1 \end{pmatrix}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}.$$
+$$\mathbf{R}_{30^\circ}^{-1}=\mathbf{R}_{30^\circ}^T=\begin{pmatrix} \cos\varphi & \sin\varphi & 0 \\ -\sin\varphi & \cos\varphi & 0 \\ 0 & 0 & 1 \end{pmatrix}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}.$$
 
 **b)**
 
-$$\vec{a}=\mathbf{R}^{-1}\cdot\vec{a}_\mathrm{rot}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}\cdot\begin{pmatrix} \sqrt{3} \\ 1 \\ 1 \end{pmatrix}=\begin{pmatrix} \frac{\sqrt{3}}{2}\cdot\sqrt{3}+\frac{1}{2}\cdot 1+0\cdot 1 \\ -\frac{1}{2}\cdot\sqrt{3}+\frac{\sqrt{3}}{2}\cdot 1+0\cdot 1 \\ 0\cdot\sqrt{3}+0\cdot 1+1\cdot 1 \end{pmatrix}=\begin{pmatrix} \frac{3}{2}+\frac{1}{2} \\ 0 \\ 1 \end{pmatrix}=\begin{pmatrix} 2 \\ 0 \\ 1 \end{pmatrix}$$
+$$\vec{a}=\mathbf{R}_{30^\circ}^{-1}\cdot\vec{a}_\mathrm{rot}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}\cdot\begin{pmatrix} \sqrt{3} \\ 1 \\ 1 \end{pmatrix}=\begin{pmatrix} \frac{\sqrt{3}}{2}\cdot\sqrt{3}+\frac{1}{2}\cdot 1+0\cdot 1 \\ -\frac{1}{2}\cdot\sqrt{3}+\frac{\sqrt{3}}{2}\cdot 1+0\cdot 1 \\ 0\cdot\sqrt{3}+0\cdot 1+1\cdot 1 \end{pmatrix}=\begin{pmatrix} \frac{3}{2}+\frac{1}{2} \\ 0 \\ 1 \end{pmatrix}=\begin{pmatrix} 2 \\ 0 \\ 1 \end{pmatrix}$$
 ```
 ````
 
