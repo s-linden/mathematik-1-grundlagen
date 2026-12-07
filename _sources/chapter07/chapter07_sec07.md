@@ -89,7 +89,7 @@ $$\vec{a}_\mathrm{rot}=\begin{pmatrix} \sqrt{3} \\ 1 \\ 1 \end{pmatrix}.$$
 ````{admonition} Lösung
 :class: miniexercise, toggle
 
-**a)** $\displaystyle\mathbf{R}^{-1}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}$
+**a)** $\displaystyle\mathbf{R}_{30^\circ}^{-1}=\frac{1}{2}\begin{pmatrix} \sqrt{3} & 1 & 0 \\ -1 & \sqrt{3} & 0 \\ 0 & 0 & 2 \end{pmatrix}$
 
 **b)** $\displaystyle\vec{a}=\begin{pmatrix} 2 \\ 0 \\ 1 \end{pmatrix}$
 
@@ -98,19 +98,19 @@ $$\vec{a}_\mathrm{rot}=\begin{pmatrix} \sqrt{3} \\ 1 \\ 1 \end{pmatrix}.$$
 
 Zurückdrehen heißt, um den Winkel $-\varphi=-30^\circ$ um die $3$-Achse zu drehen. Wir setzen also $-\varphi$ in die Rotationsmatrix ein und nutzen $\cos(-\varphi)=\cos\varphi$ und $\sin(-\varphi)=-\sin\varphi$:
 
-$$\mathbf{R}^{-1}=\begin{pmatrix} \cos(-\varphi) & -\sin(-\varphi) & 0 \\ \sin(-\varphi) & \cos(-\varphi) & 0 \\ 0 & 0 & 1 \end{pmatrix}=\begin{pmatrix} \cos\varphi & \sin\varphi & 0 \\ -\sin\varphi & \cos\varphi & 0 \\ 0 & 0 & 1 \end{pmatrix}.$$
+$$\mathbf{R}_{30^\circ}^{-1}=\begin{pmatrix} \cos(-\varphi) & -\sin(-\varphi) & 0 \\ \sin(-\varphi) & \cos(-\varphi) & 0 \\ 0 & 0 & 1 \end{pmatrix}=\begin{pmatrix} \cos\varphi & \sin\varphi & 0 \\ -\sin\varphi & \cos\varphi & 0 \\ 0 & 0 & 1 \end{pmatrix}.$$
 
 Mit $\cos 30^\circ=\frac{\sqrt{3}}{2}$ und $\sin 30^\circ=\frac{1}{2}$ erhalten wir
 
-$$\mathbf{R}^{-1}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}.$$
+$$\mathbf{R}_{30^\circ}^{-1}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}.$$
 
-Alternativer Lösungsweg: Rotationsmatrizen sind orthogonal. Für orthogonale Matrizen ist die Inverse gleich der Transponierten, also $\mathbf{R}^{-1}=\mathbf{R}^T$. Wir vertauschen deshalb Zeilen und Spalten von $\mathbf{R}$:
+Alternativer Lösungsweg: Rotationsmatrizen sind orthogonal. Für orthogonale Matrizen ist die Inverse gleich der Transponierten, also $\mathbf{R}_{30^\circ}^{-1}=\mathbf{R}_{30^\circ}^T$. Wir vertauschen deshalb Zeilen und Spalten von $\mathbf{R}$:
 
-$$\mathbf{R}^{-1}=\mathbf{R}^T=\begin{pmatrix} \cos\varphi & \sin\varphi & 0 \\ -\sin\varphi & \cos\varphi & 0 \\ 0 & 0 & 1 \end{pmatrix}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}.$$
+$$\mathbf{R}_{30^\circ}^{-1}=\mathbf{R}_{30^\circ}^T=\begin{pmatrix} \cos\varphi & \sin\varphi & 0 \\ -\sin\varphi & \cos\varphi & 0 \\ 0 & 0 & 1 \end{pmatrix}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}.$$
 
 **b)**
 
-$$\vec{a}=\mathbf{R}^{-1}\cdot\vec{a}_\mathrm{rot}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}\cdot\begin{pmatrix} \sqrt{3} \\ 1 \\ 1 \end{pmatrix}=\begin{pmatrix} \frac{\sqrt{3}}{2}\cdot\sqrt{3}+\frac{1}{2}\cdot 1+0\cdot 1 \\ -\frac{1}{2}\cdot\sqrt{3}+\frac{\sqrt{3}}{2}\cdot 1+0\cdot 1 \\ 0\cdot\sqrt{3}+0\cdot 1+1\cdot 1 \end{pmatrix}=\begin{pmatrix} \frac{3}{2}+\frac{1}{2} \\ 0 \\ 1 \end{pmatrix}=\begin{pmatrix} 2 \\ 0 \\ 1 \end{pmatrix}$$
+$$\vec{a}=\mathbf{R}_{30^\circ}^{-1}\cdot\vec{a}_\mathrm{rot}=\begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix}\cdot\begin{pmatrix} \sqrt{3} \\ 1 \\ 1 \end{pmatrix}=\begin{pmatrix} \frac{\sqrt{3}}{2}\cdot\sqrt{3}+\frac{1}{2}\cdot 1+0\cdot 1 \\ -\frac{1}{2}\cdot\sqrt{3}+\frac{\sqrt{3}}{2}\cdot 1+0\cdot 1 \\ 0\cdot\sqrt{3}+0\cdot 1+1\cdot 1 \end{pmatrix}=\begin{pmatrix} \frac{3}{2}+\frac{1}{2} \\ 0 \\ 1 \end{pmatrix}=\begin{pmatrix} 2 \\ 0 \\ 1 \end{pmatrix}$$
 ```
 ````
 
@@ -291,11 +291,13 @@ $$\vec{w}_{1}=\begin{pmatrix} 1 \\ 1 \\ 0 \end{pmatrix}\qquad\text{und}\qquad\ve
 **d)** Der dritte Eigenwert ist $\lambda_{3}=4$, ein zugehöriger Eigenvektor ist $\vec{w}_{3}=\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix}$.
 
 ````{dropdown} Lösungsweg a)
-Die dritte Zeile enthält zwei Nullen. Deshalb lohnt sich die Entwicklung nach der 3. Zeile, denn dann bleibt nur ein Summand übrig:
+Wir berechnen die Determinante mit der Regel von Sarrus. Dazu schreiben wir die ersten beiden Spalten noch einmal rechts neben die Matrix:
 
-$$\det(\mathbf{A})=4\cdot(+1)\cdot\begin{vmatrix} 1 & 2 \\ 2 & 1 \end{vmatrix}=4\cdot\left( 1\cdot1-2\cdot2 \right)=4\cdot(-3)=-12$$
+$$\begin{matrix} 1 & 2 & 0 & 1 & 2 \\ 2 & 1 & 0 & 2 & 1 \\ 0 & 0 & 4 & 0 & 0 \end{matrix}$$
 
-Das Vorzeichen $(+1)$ ergibt sich aus dem Schachbrettmuster: Das Element steht in Zeile 3 und Spalte 3, also $(-1)^{3+3}=+1$.
+Die Produkte entlang der drei Hauptdiagonalen (von links oben nach rechts unten) werden addiert, die Produkte entlang der drei Nebendiagonalen (von links unten nach rechts oben) werden abgezogen:
+
+$$\det(\mathbf{A})=1\cdot1\cdot4+2\cdot0\cdot0+0\cdot2\cdot0-0\cdot1\cdot0-0\cdot0\cdot1-4\cdot2\cdot2=4+0+0-0-0-16=-12$$
 
 Eine quadratische Matrix ist genau dann invertierbar, wenn ihre Determinante ungleich null ist. Wegen $\det(\mathbf{A})=-12\neq 0$ ist $\mathbf{A}$ invertierbar.
 
