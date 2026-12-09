@@ -519,16 +519,22 @@
 <summary class="sd-summary-title sd-card-header">
 <span class="sd-summary-text">Lösungsweg</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
 <p class="sd-card-text"><strong>a)</strong></p>
-<p class="sd-card-text">Entwicklung nach 3. Zeile:</p>
+<p class="sd-card-text">Mit der Regel von Sarrus (Hauptdiagonalen addieren, Nebendiagonalen abziehen):</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec07-1">
-<span class="eqno">(7.109)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec07-1" title="Link to this equation">#</a></span>\[\begin{split}\det(\mathbf{A})=1\cdot(+1)\begin{vmatrix} 2 &amp; 1 \\ 1 &amp; 0 \end{vmatrix}+5\cdot(+1)\begin{vmatrix} 4 &amp; 2 \\ -2 &amp; 1 \end{vmatrix}=1\left( 2\cdot0-1\cdot1 \right)+5\left( 4\cdot1-(-2)\cdot2 \right)=-1+20+20=39\end{split}\]</div>
+<span class="eqno">(7.109)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec07-1" title="Link to this equation">#</a></span>\[\begin{split}
+\begin{aligned}
+\det(\mathbf{A})&amp;=4\cdot1\cdot5+2\cdot0\cdot1+1\cdot(-2)\cdot0-1\cdot1\cdot1-0\cdot0\cdot4-5\cdot(-2)\cdot2 \\
+&amp;=20+0+0-1-0+20=39
+\end{aligned}
+\end{split}\]</div>
 <p class="sd-card-text"><strong>b)</strong></p>
-<p class="sd-card-text">Zum Beispiel Entwicklung nach der 1. Spalte:</p>
+<p class="sd-card-text">Mit der Regel von Sarrus:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec07-2">
 <span class="eqno">(7.110)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec07-2" title="Link to this equation">#</a></span>\[\begin{split}
 \begin{aligned}
-\det(\mathbf{B})&amp;=(-1)\cdot(+1)\cdot\begin{vmatrix} 1 &amp; 1 \\ 18 &amp; 8 \end{vmatrix}+(1)\cdot(-1)\begin{vmatrix} 3 &amp; 1 \\ 18 &amp; 8 \end{vmatrix}+(-2)\cdot(+1)\cdot\begin{vmatrix} 3 &amp; 1 \\ 1 &amp; 1 \end{vmatrix} \\
-&amp;=-(1\cdot8-18\cdot1)-(3\cdot8-18\cdot1)-2(3\cdot1-1\cdot1)=10-6-4=0
+\det(\mathbf{B})&amp;=(-1)\cdot1\cdot8+3\cdot1\cdot(-2)+1\cdot1\cdot18 \\
+&amp;\quad-(-2)\cdot1\cdot1-18\cdot1\cdot(-1)-8\cdot1\cdot3 \\
+&amp;=-8-6+18+2+18-24=0
 \end{aligned}
 \end{split}\]</div>
 </div>
@@ -750,11 +756,18 @@
 </details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
 <summary class="sd-summary-title sd-card-header">
 <span class="sd-summary-text">Lösungsweg d)</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
-<p class="sd-card-text"><strong>Weg 1: Über das charakteristische Polynom.</strong> Die Eigenwerte sind die Nullstellen von <span class="math notranslate nohighlight">\(\det(\mathbf{A}-\lambda\mathbf{E})\)</span>. Auch hier hilft die Entwicklung nach der 3. Zeile:</p>
+<p class="sd-card-text"><strong>Weg 1: Über das charakteristische Polynom.</strong> Die Eigenwerte sind die Nullstellen von <span class="math notranslate nohighlight">\(\det(\mathbf{A}-\lambda\mathbf{E})\)</span>. Wir berechnen sie wie in a) mit der Regel von Sarrus:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec07-34">
 <span class="eqno">(7.142)<a class="headerlink" href="#equation-auto-chapter07-chapter07-sec07-34" title="Link to this equation">#</a></span>\[\begin{split}
-\det(\mathbf{A}-\lambda\mathbf{E})=\begin{vmatrix} 1-\lambda &amp; 2 &amp; 0 \\ 2 &amp; 1-\lambda &amp; 0 \\ 0 &amp; 0 &amp; 4-\lambda \end{vmatrix}=(4-\lambda)\cdot\left[ (1-\lambda)^{2}-4 \right]
+\begin{aligned}
+\det(\mathbf{A}-\lambda\mathbf{E})&amp;=\begin{vmatrix} 1-\lambda &amp; 2 &amp; 0 \\ 2 &amp; 1-\lambda &amp; 0 \\ 0 &amp; 0 &amp; 4-\lambda \end{vmatrix} \\
+&amp;=(1-\lambda)\cdot(1-\lambda)\cdot(4-\lambda)+2\cdot0\cdot0+0\cdot2\cdot0 \\
+&amp;\quad-0\cdot(1-\lambda)\cdot0-0\cdot0\cdot(1-\lambda)-(4-\lambda)\cdot2\cdot2 \\
+&amp;=(1-\lambda)^{2}\cdot(4-\lambda)-4\cdot(4-\lambda) \\
+&amp;=(4-\lambda)\cdot\left[ (1-\lambda)^{2}-4 \right]
+\end{aligned}
 \end{split}\]</div>
+<p class="sd-card-text">Im letzten Schritt haben wir den gemeinsamen Faktor <span class="math notranslate nohighlight">\((4-\lambda)\)</span> ausgeklammert.</p>
 <p class="sd-card-text">Die eckige Klammer müssen wir gar nicht weiter ausrechnen: Für <span class="math notranslate nohighlight">\(\lambda=4\)</span> ist der erste Faktor <span class="math notranslate nohighlight">\(4-\lambda=0\)</span>, also ist die ganze Determinante null. Damit ist <span class="math notranslate nohighlight">\(\lambda=4\)</span> ein Eigenwert. Setzt man den quadratischen Term in der eckigen Klammer null, erhält man die beiden Eigenwerte <span class="math notranslate nohighlight">\(3\)</span> und <span class="math notranslate nohighlight">\(-1\)</span>, die wir schon aus b) kennen. Der dritte Eigenwert ist also <span class="math notranslate nohighlight">\(\lambda_{3}=4\)</span>.</p>
 <p class="sd-card-text">Den Eigenvektor erhält man aus <span class="math notranslate nohighlight">\((\mathbf{A}-4\mathbf{E})\vec{v}=\vec{0}\)</span>:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter07-chapter07-sec07-35">

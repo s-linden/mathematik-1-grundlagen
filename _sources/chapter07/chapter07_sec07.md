@@ -19,18 +19,24 @@ Berechnen Sie die Determinanten der folgenden Matrizen:
 ```{dropdown} Lösungsweg
 **a)**
 
-Entwicklung nach 3. Zeile:
-
-$$\det(\mathbf{A})=1\cdot(+1)\begin{vmatrix} 2 & 1 \\ 1 & 0 \end{vmatrix}+5\cdot(+1)\begin{vmatrix} 4 & 2 \\ -2 & 1 \end{vmatrix}=1\left( 2\cdot0-1\cdot1 \right)+5\left( 4\cdot1-(-2)\cdot2 \right)=-1+20+20=39$$
-
-**b)**
-
-Zum Beispiel Entwicklung nach der 1. Spalte:
+Mit der Regel von Sarrus (Hauptdiagonalen addieren, Nebendiagonalen abziehen):
 
 $$
 \begin{aligned}
-\det(\mathbf{B})&=(-1)\cdot(+1)\cdot\begin{vmatrix} 1 & 1 \\ 18 & 8 \end{vmatrix}+(1)\cdot(-1)\begin{vmatrix} 3 & 1 \\ 18 & 8 \end{vmatrix}+(-2)\cdot(+1)\cdot\begin{vmatrix} 3 & 1 \\ 1 & 1 \end{vmatrix} \\
-&=-(1\cdot8-18\cdot1)-(3\cdot8-18\cdot1)-2(3\cdot1-1\cdot1)=10-6-4=0
+\det(\mathbf{A})&=4\cdot1\cdot5+2\cdot0\cdot1+1\cdot(-2)\cdot0-1\cdot1\cdot1-0\cdot0\cdot4-5\cdot(-2)\cdot2 \\
+&=20+0+0-1-0+20=39
+\end{aligned}
+$$
+
+**b)**
+
+Mit der Regel von Sarrus:
+
+$$
+\begin{aligned}
+\det(\mathbf{B})&=(-1)\cdot1\cdot8+3\cdot1\cdot(-2)+1\cdot1\cdot18 \\
+&\quad-(-2)\cdot1\cdot1-18\cdot1\cdot(-1)-8\cdot1\cdot3 \\
+&=-8-6+18+2+18-24=0
 \end{aligned}
 $$
 ```
@@ -330,11 +336,19 @@ Das ist kein Zufall: $\mathbf{A}$ ist symmetrisch ($\mathbf{A}^{T}=\mathbf{A}$).
 ````
 
 ````{dropdown} Lösungsweg d)
-**Weg 1: Über das charakteristische Polynom.** Die Eigenwerte sind die Nullstellen von $\det(\mathbf{A}-\lambda\mathbf{E})$. Auch hier hilft die Entwicklung nach der 3. Zeile:
+**Weg 1: Über das charakteristische Polynom.** Die Eigenwerte sind die Nullstellen von $\det(\mathbf{A}-\lambda\mathbf{E})$. Wir berechnen sie wie in a) mit der Regel von Sarrus:
 
 $$
-\det(\mathbf{A}-\lambda\mathbf{E})=\begin{vmatrix} 1-\lambda & 2 & 0 \\ 2 & 1-\lambda & 0 \\ 0 & 0 & 4-\lambda \end{vmatrix}=(4-\lambda)\cdot\left[ (1-\lambda)^{2}-4 \right]
+\begin{aligned}
+\det(\mathbf{A}-\lambda\mathbf{E})&=\begin{vmatrix} 1-\lambda & 2 & 0 \\ 2 & 1-\lambda & 0 \\ 0 & 0 & 4-\lambda \end{vmatrix} \\
+&=(1-\lambda)\cdot(1-\lambda)\cdot(4-\lambda)+2\cdot0\cdot0+0\cdot2\cdot0 \\
+&\quad-0\cdot(1-\lambda)\cdot0-0\cdot0\cdot(1-\lambda)-(4-\lambda)\cdot2\cdot2 \\
+&=(1-\lambda)^{2}\cdot(4-\lambda)-4\cdot(4-\lambda) \\
+&=(4-\lambda)\cdot\left[ (1-\lambda)^{2}-4 \right]
+\end{aligned}
 $$
+
+Im letzten Schritt haben wir den gemeinsamen Faktor $(4-\lambda)$ ausgeklammert.
 
 Die eckige Klammer müssen wir gar nicht weiter ausrechnen: Für $\lambda=4$ ist der erste Faktor $4-\lambda=0$, also ist die ganze Determinante null. Damit ist $\lambda=4$ ein Eigenwert. Setzt man den quadratischen Term in der eckigen Klammer null, erhält man die beiden Eigenwerte $3$ und $-1$, die wir schon aus b) kennen. Der dritte Eigenwert ist also $\lambda_{3}=4$.
 
