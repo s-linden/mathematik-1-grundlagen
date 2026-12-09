@@ -336,7 +336,7 @@ $$
 \det(\mathbf{A}-\lambda\mathbf{E})=\begin{vmatrix} 1-\lambda & 2 & 0 \\ 2 & 1-\lambda & 0 \\ 0 & 0 & 4-\lambda \end{vmatrix}=(4-\lambda)\cdot\left[ (1-\lambda)^{2}-4 \right]
 $$
 
-Die eckige Klammer müssen wir gar nicht weiter ausrechnen: Für $\lambda=4$ ist der erste Faktor $4-\lambda=0$, also ist die ganze Determinante null. Damit ist $\lambda=4$ ein Eigenwert. Die Eigenwerte $3$ und $-1$ kennen wir schon aus b), der dritte Eigenwert ist also $\lambda_{3}=4$.
+Die eckige Klammer müssen wir gar nicht weiter ausrechnen: Für $\lambda=4$ ist der erste Faktor $4-\lambda=0$, also ist die ganze Determinante null. Damit ist $\lambda=4$ ein Eigenwert. Setzt man den quadratischen Term in der eckigen Klammer null, erhält man die beiden Eigenwerte $3$ und $-1$, die wir schon aus b) kennen. Der dritte Eigenwert ist also $\lambda_{3}=4$.
 
 Den Eigenvektor erhält man aus $(\mathbf{A}-4\mathbf{E})\vec{v}=\vec{0}$:
 
